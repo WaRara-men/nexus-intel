@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T17:58:54.409527",
+  "last_updated": "2026-11-28T23:31:52.110364",
   "items": [
     {
       "id": 162,
@@ -13,7 +13,7 @@
       "translated_title": "WoW: Forever Hotfixes - November 25, 2026 — World of Warcraft - Blizzard News"
     },
     {
-      "id": 9,
+      "id": 11,
       "category": "AI/IT",
       "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
       "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
@@ -24,7 +24,7 @@
       "translated_title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks"
     },
     {
-      "id": 10,
+      "id": 12,
       "category": "AI/IT",
       "title": "FCC approves SpaceX plan to put AI data centers in space",
       "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
@@ -35,7 +35,7 @@
       "translated_title": "FCC approves SpaceX plan to put AI data centers in space"
     },
     {
-      "id": 11,
+      "id": 13,
       "category": "AI/IT",
       "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
       "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
@@ -46,7 +46,7 @@
       "translated_title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work"
     },
     {
-      "id": 12,
+      "id": 14,
       "category": "AI/IT",
       "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
       "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
@@ -57,7 +57,7 @@
       "translated_title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it"
     },
     {
-      "id": 13,
+      "id": 15,
       "category": "AI/IT",
       "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
       "summary": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
@@ -68,7 +68,7 @@
       "translated_title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America"
     },
     {
-      "id": 14,
+      "id": 16,
       "category": "AI/IT",
       "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
       "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel",
@@ -79,7 +79,7 @@
       "translated_title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’"
     },
     {
-      "id": 15,
+      "id": 17,
       "category": "AI/IT",
       "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
       "summary": "The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers.",
@@ -90,7 +90,7 @@
       "translated_title": "1Password said hackers broke into its internal systems, but customer passwords are safe"
     },
     {
-      "id": 16,
+      "id": 18,
       "category": "AI/IT",
       "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
       "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional develop",
@@ -101,7 +101,7 @@
       "translated_title": "Want to buy your kid an AI toy this Christmas? Not in New York"
     },
     {
-      "id": 17,
+      "id": 19,
       "category": "AI/IT",
       "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
       "summary": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the difference.",
@@ -112,7 +112,7 @@
       "translated_title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers"
     },
     {
-      "id": 18,
+      "id": 20,
       "category": "AI/IT",
       "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
       "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
@@ -121,28 +121,6 @@
       "importance": 3,
       "source_name": "TechCrunch",
       "translated_title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs"
-    },
-    {
-      "id": 19,
-      "category": "AI/IT",
-      "title": "X’s latest update for creators focuses on vertical video",
-      "summary": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
-      "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
-      "published_at": "Wed, 25 Nov 2026 17:28:29 +0000",
-      "importance": 1,
-      "source_name": "TechCrunch",
-      "translated_title": "X’s latest update for creators focuses on vertical video"
-    },
-    {
-      "id": 20,
-      "category": "AI/IT",
-      "title": "WhatsApp now lets you schedule messages in group and individual chats",
-      "summary": "Users can schedule messages from 10 minutes later to after 14 days.",
-      "url": "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/",
-      "published_at": "Wed, 25 Nov 2026 16:57:51 +0000",
-      "importance": 1,
-      "source_name": "TechCrunch",
-      "translated_title": "WhatsApp now lets you schedule messages in group and individual chats"
     },
     {
       "id": 21,
@@ -154,6 +132,17 @@
       "importance": 3,
       "source_name": "IEEE Robotics",
       "translated_title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage"
+    },
+    {
+      "id": 217,
+      "category": "Global",
+      "title": "As U.S. Infrastructure Crumbles, ABC’s ‘World News Tonight’ Posts Highest Week-Long Daily Ratings Since COVID - Variety",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0xaaW5mY0p6Zy1NTWtXZGZoOGUwc1A0TFFsZmJwcjluWmdsTEM3RnpPcVUySkhnVF8tUW5qRlQ4blRiQnhHRE1OOEZtZkM2YlZrR3FhZE5NUW9GeV9wMThuNndkMmJKVWRWeUdPU2",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0xaaW5mY0p6Zy1NTWtXZGZoOGUwc1A0TFFsZmJwcjluWmdsTEM3RnpPcVUySkhnVF8tUW5qRlQ4blRiQnhHRE1OOEZtZkM2YlZrR3FhZE5NUW9GeV9wMThuNndkMmJKVWRWeUdPU2NjVWk2M0NIUTQxTnFGRDUzaFpYaXE5dTJVT2c3VWN2MEwzV0d0OHJr?oc=5",
+      "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "As U.S. Infrastructure Crumbles, ABC’s ‘World News Tonight’ Posts Highest Week-Long Daily Ratings Since COVID - Variety"
     },
     {
       "id": 46,
@@ -211,7 +200,7 @@
       "translated_title": "Barbara Mazzolai Wants to Build a New Field of Robotics"
     },
     {
-      "id": 156,
+      "id": 155,
       "category": "Global",
       "title": "World News in Brief: Ebola cases double in DR Congo, chemical exposure starts before birth, Türk concern over EU-Rwanda transfer plan - UN News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BTWZTYmx4RTFoNDhITjEyN3k1VUwyQ0xWN0c1eUh4Qk5TRlFodS1obi0zVk8xQ1YydmpTTVRxcE82Qm5lc0Q3VVVUcVZ0UG9UUlRTcElucw?oc=5\" target=\"_blank\">World New",
@@ -244,7 +233,7 @@
       "translated_title": "Q&A: Mars Perseverance Rover Sets a Distance Record"
     },
     {
-      "id": 214,
+      "id": 204,
       "category": "Global",
       "title": "World News in Brief: Ending cholera by 2030 ‘within reach’, Haiti displacement and hunger, US human rights review rescheduled | UN News - UN News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JZllVQ0lMc2V2YmY0ODBfMXBWM3ktRkplU2h4X19QUFJGMlY5QXNTdjVKTEd2RFhZNmlNVDVLREF3TzNhUUs1NUZhM0tSek45dERmYk03Yw?oc=5\" target=\"_blank\">World New",
@@ -255,18 +244,7 @@
       "translated_title": "World News in Brief: Ending cholera by 2030 ‘within reach’, Haiti displacement and hunger, US human rights review rescheduled | UN News - UN News"
     },
     {
-      "id": 212,
-      "category": "Global",
-      "title": "Ukrainian Foreign Minister Says Military Action Was Never Directed Against Libya - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmxtMEpHSm1fVURNQzhjN1h1WHhscFd4Tl9JYU1Ma1M2cHhSaGoyR3NLNjBVOHJPRm15b2pQWmZubHFyTFFkOERNazY2V2c5VzJPZ0JkbnBncEFTQ180eklZRTJ3M0dROEE0NlRtYk",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmxtMEpHSm1fVURNQzhjN1h1WHhscFd4Tl9JYU1Ma1M2cHhSaGoyR3NLNjBVOHJPRm15b2pQWmZubHFyTFFkOERNazY2V2c5VzJPZ0JkbnBncEFTQ180eklZRTJ3M0dROEE0NlRtYkYxbmtLc0pSM0VPUVhxUEVfN0t4b0Q2RTdNbkcxMDljd1JKZ0JvN0h0amZHeG1lSnM1TEtxWjgwYUJfZnpONk1pU2E2aEpkTmNxTnpCbV9VLTBfb3NDTFBnWTFfSnI2czA?oc=5",
-      "published_at": "Thu, 26 Nov 2026 23:38:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Ukrainian Foreign Minister Says Military Action Was Never Directed Against Libya - U.S. News & World Report"
-    },
-    {
-      "id": 187,
+      "id": 185,
       "category": "Global",
       "title": "France's Macron Says Le Pen Should Be Less Arrogant After She Criticises EU Budget Talks - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeUpLVFo0NEFuYndLc0FhUEU4R0pBXy1HMUZfZnFWSUFIaGlUaE9hNUlvRnRlREZUajhmdk1wcHJTMkotb1VnMXdxRW42OVdvQkdwU0N5VDZuNUZHVEFOaFBMRDBvakFIUlVoUGNNRT",
@@ -277,7 +255,7 @@
       "translated_title": "France's Macron Says Le Pen Should Be Less Arrogant After She Criticises EU Budget Talks - U.S. News & World Report"
     },
     {
-      "id": 4,
+      "id": 6,
       "category": "AI/IT",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
@@ -288,7 +266,7 @@
       "translated_title": "Nvidia hits pause on chip shipments to Southeast Asia"
     },
     {
-      "id": 5,
+      "id": 7,
       "category": "AI/IT",
       "title": "Is Alice Huang a spy or not?",
       "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
@@ -299,7 +277,7 @@
       "translated_title": "Is Alice Huang a spy or not?"
     },
     {
-      "id": 6,
+      "id": 8,
       "category": "AI/IT",
       "title": "X finally gets parental controls after 20 years",
       "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
@@ -310,7 +288,7 @@
       "translated_title": "X finally gets parental controls after 20 years"
     },
     {
-      "id": 189,
+      "id": 174,
       "category": "Global",
       "title": "Witnesses contacted as US probe into World Cup sell-off plan intensifies - Sky News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPU21kMnpUTWhTQnFCU3ItdG4wSTN2Z1RXcGpWZTQzVm1nOGFjOGR2aThJQlRNZllfdWhEeEt1QXpWT0lzMUNiZUxCaU1YQTJnNUJZSC12NUpFdjZCemZjWlV4T0wwSW80ZlFRSzhtOE",
@@ -321,7 +299,7 @@
       "translated_title": "Witnesses contacted as US probe into World Cup sell-off plan intensifies - Sky News"
     },
     {
-      "id": 183,
+      "id": 182,
       "category": "Global",
       "title": "Turkish Elections to Be Held in 2028, Ruling Alliance Agrees on Erdogan Candidacy, Vice President Says - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdm5Kd1d6UWVMdE9BeXRRbFlZbGM5dnpUeXExOXZ1cDU1UG9xR3VDNjFqeUZyWDJMdm0wZjFrQ2ZHUm9vQThjWHp2MEFobWZ6ZDgxbzMtWjdXS21yb3JaLWlRdFp1cGlBcjJsMW9IVF",
@@ -332,7 +310,7 @@
       "translated_title": "Turkish Elections to Be Held in 2028, Ruling Alliance Agrees on Erdogan Candidacy, Vice President Says - U.S. News & World Report"
     },
     {
-      "id": 184,
+      "id": 183,
       "category": "Global",
       "title": "Guinea-Bissau Delays Elections, Extending Military-Led Transition a Year After Coup - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVWRDX0NGMEdLelRoTUZ3dUVrLUVWT01mMURrUVlNSEhfaHpmeV85eEJ5em9rMTYzeEZZczNyZWRFREdJZzNsUzZXUVhsY1RfUldPWVlxaHQ4d3NaZTVZbUxRaG05WE1JM2lZZUM4b3",
@@ -343,7 +321,7 @@
       "translated_title": "Guinea-Bissau Delays Elections, Extending Military-Led Transition a Year After Coup - U.S. News & World Report"
     },
     {
-      "id": 7,
+      "id": 9,
       "category": "AI/IT",
       "title": "A month with the iPhone Duo has changed how I use my phone",
       "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
@@ -354,7 +332,7 @@
       "translated_title": "A month with the iPhone Duo has changed how I use my phone"
     },
     {
-      "id": 8,
+      "id": 10,
       "category": "AI/IT",
       "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
       "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
@@ -365,7 +343,7 @@
       "translated_title": "Grand Theft Auto VI proves why efficiency isn’t a virtue"
     },
     {
-      "id": 175,
+      "id": 176,
       "category": "Global",
       "title": "As France's Problems Multiply, So Do Its Presidential Hopefuls - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkM3b0RJQm10ejBjcUc2eFVMQm96TFlERmNqT0VsQnJEeDAyQTU1a1cxeFEwbE1UQldFeW1aQlh5Vm9IRVNlMVJ4YkRBVmNkSEJvN3NWUHprYW1WNnpkM2tPSE5haGQyU3JuRGNlNX",
@@ -374,50 +352,6 @@
       "importance": 1,
       "source_name": "Google News World",
       "translated_title": "As France's Problems Multiply, So Do Its Presidential Hopefuls - U.S. News & World Report"
-    },
-    {
-      "id": 133,
-      "category": "Global",
-      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5\" target=\"_blank\">NBC News - Breaking Headlines and Video Repor",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
-      "published_at": "Thu, 26 Nov 2026 14:12:08 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News"
-    },
-    {
-      "id": 190,
-      "category": "Global",
-      "title": "Serbia Presidential Election Set for December 27 - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3VBdmUwblU5SUxYSzBzQXEwSmcwdFRNNlpEZTFOa21sazllcmhySGZRcjBxTjhrYktMT0RSNGZXX2tVaU5sS0poV3J0a2hsa1J3UnhlM19EYmJOaTVnVUVyUXcyem5FUDFMaXNTS0",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3VBdmUwblU5SUxYSzBzQXEwSmcwdFRNNlpEZTFOa21sazllcmhySGZRcjBxTjhrYktMT0RSNGZXX2tVaU5sS0poV3J0a2hsa1J3UnhlM19EYmJOaTVnVUVyUXcyem5FUDFMaXNTS09TT2s5cV9rQmVlWTQ2TG9UeDMyQzljSmE0MkthVF9iX3ZZbUdRaVVLWEE5SG53N1FkRlFwTw?oc=5",
-      "published_at": "Thu, 26 Nov 2026 12:31:19 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Serbia Presidential Election Set for December 27 - U.S. News & World Report"
-    },
-    {
-      "id": 204,
-      "category": "Global",
-      "title": "Romanian Prosecutors Charge Hard-Right Opposition Leader With Inciting Violence - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1zYUQ3eWd4RHdrWVFJMXFkUHdrcUJBYVpLalUxTWdHajFMY2EzWDUwV1VNNUNRWTZrMmhCXzczVGdVU1ljMnExRHN5eWl5Z211RUVvZ2dLcVg4b1A5RjBFcG03MnpUOGZBaXNkYk",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1zYUQ3eWd4RHdrWVFJMXFkUHdrcUJBYVpLalUxTWdHajFMY2EzWDUwV1VNNUNRWTZrMmhCXzczVGdVU1ljMnExRHN5eWl5Z211RUVvZ2dLcVg4b1A5RjBFcG03MnpUOGZBaXNkYkp4SUpxMlg2em8yLThpQWFYU0ExQnp1LThMQmg2NzA4cXFJQVRtd2hoYngySzZLZ1pLcWU2Y2NsZ1ZvbndQZzJIZ3hUb09UUFl5UFZNWFQzbEFZUWZVcVprc2l3bVVDdw?oc=5",
-      "published_at": "Thu, 26 Nov 2026 12:06:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Romanian Prosecutors Charge Hard-Right Opposition Leader With Inciting Violence - U.S. News & World Report"
-    },
-    {
-      "id": 182,
-      "category": "Global",
-      "title": "World has six consecutive days 2C above preindustrial levels for first time - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0p3bVRkTGZLb0pMa3lYVjR0VFdtSld3VmRVN0FTa0FpT2MtMDRLUXBIYmpRc0NGRktDTEp4bVcxQnY3amZMbC0tdVdnVkcwU3JpaUlKenBaMlY3MXU5Z3lfcUF2Q0owa1RGdEFXbU",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0p3bVRkTGZLb0pMa3lYVjR0VFdtSld3VmRVN0FTa0FpT2MtMDRLUXBIYmpRc0NGRktDTEp4bVcxQnY3amZMbC0tdVdnVkcwU3JpaUlKenBaMlY3MXU5Z3lfcUF2Q0owa1RGdEFXbU1Rb1pRdmRpb3ZQNGNSZnJmS1hFdHRZeUNGRzdnN1lhb0gySS0tTjdNcVNoQk8yTGIyNi0xRmVNTmQtemxFSUY1enVqUHR0LVp0N1lV?oc=5",
-      "published_at": "Thu, 26 Nov 2026 02:30:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "World has six consecutive days 2C above preindustrial levels for first time - The Guardian"
     },
     {
       "id": 43,
@@ -431,7 +365,7 @@
       "translated_title": "Mexican EPICS in IEEE Team Builds Portable Educational Platform"
     },
     {
-      "id": 207,
+      "id": 197,
       "category": "Global",
       "title": "US test reactor cleared for operations - World Nuclear News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOUnFsMkRXSzFMd3g1VndhSzE2NzgydHhPRVBRRXRhQ2RxOUhZWFZmUkFtWkYtSHZNLWVHemtyRzBaYWxVRExFUzc0VVRMSEV2UU84dDJFZF81QkF6aW9KeU5VTno3N3IyYlpleDJ0WX",
@@ -464,7 +398,7 @@
       "translated_title": "This Disembodied Hand Is All the Robot You Need"
     },
     {
-      "id": 209,
+      "id": 203,
       "category": "Global",
       "title": "A constrained Trump is good news for the world economy - Bruegel",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNT25aWGZSdzNkRkxvVHpWVjNjOGhXaUMxRXUwT3ptdnFncjUtbUVsYU1xTnVDNG5GZ2xVZVBXTnJFMnJwQVBkVmVBaXV2N2RwZkNfblZCNTdzdkYyWS1TbzUxUDhEX3ZDWjJFZkU0bl",
@@ -475,7 +409,7 @@
       "translated_title": "A constrained Trump is good news for the world economy - Bruegel"
     },
     {
-      "id": 215,
+      "id": 210,
       "category": "Global",
       "title": "World News in Brief: Korea tensions mount, UN demands answers over staff death in Yemen, Guterres in Spain, Nepal alert ahead of COP31 | UN News - UN News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VMF80YThDRlY4d2dkNEpLSVYtZVg0M2tvUmNXZDVxalJKbUViaEZFeVdsbFJnYlkwd1JxczBHSHI5aTVadHpxZzBvR3dFT1M0VGJIM1ppUQ?oc=5\" target=\"_blank\">World New",
@@ -508,7 +442,392 @@
       "translated_title": "Why Skydio Built a Lopsided Drone"
     },
     {
+      "id": 101,
+      "category": "Product",
+      "title": "カセットテープ好き必見。回るリールを再現した機械式腕時計",
+      "summary": "日本発のデザインウォッチブランドTACSが、80年代のカセットテープを再現した機械式腕時計「Automatic Cassette TRACK B」を9万9000円で発売した。",
+      "url": "https://www.gizmodo.jp/article/2611-tacs-automatic-cassette-watch/",
+      "published_at": "Sat, 28 Nov 2026 23:00:00 GMT",
+      "importance": 1,
+      "source_name": "Gizmodo JP",
+      "translated_title": "カセットテープ好き必見。回るリールを再現した機械式腕時計"
+    },
+    {
       "id": 1,
+      "category": "AI/IT",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "published_at": "Sat, 28 Nov 2026 22:28:01 +0000",
+      "importance": 3,
+      "source_name": "TechCrunch",
+      "translated_title": "Iran reportedly used Starlink in military operations against U.S."
+    },
+    {
+      "id": 102,
+      "category": "Product",
+      "title": "Codexの余計な通信データが削減に。受信量は80％減、会話スレッドは7.48MB→930KB",
+      "summary": "OpenAIのAIコーディングエージェント「Codex」の改善が進んでいます。今回は、AIとのやり取りでCodexが受け取るデータが削減され、通信が効率化されました。CodexがAIから応答を受け取るときは、文章やコードのほかに、処理の進み…",
+      "url": "https://www.gizmodo.jp/article/2611-codex-reduces-network-traffic/",
+      "published_at": "Sat, 28 Nov 2026 22:00:00 GMT",
+      "importance": 3,
+      "source_name": "Gizmodo JP",
+      "translated_title": "Codexの余計な通信データが削減に。受信量は80％減、会話スレッドは7.48MB→930KB"
+    },
+    {
+      "id": 248,
+      "category": "News",
+      "title": "【ジャパンC予想】強豪外国勢迎える国際GI 東京2400mでスピードと持久力試される（netkeiba） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUFBIVWpxMDNDc1J5SXlnNDlUbENaWmNfVkhSYkQtX1JwY3oyUzRnT3FFVEpQb094VVpCRXFmaUdyblNHYnExbmdMVW11MUtLZTc1d2doSTZDNHRIVjVPb1MweUdta0hGTk",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUFBIVWpxMDNDc1J5SXlnNDlUbENaWmNfVkhSYkQtX1JwY3oyUzRnT3FFVEpQb094VVpCRXFmaUdyblNHYnExbmdMVW11MUtLZTc1d2doSTZDNHRIVjVPb1MweUdta0hGTk9aODRFZlBSbkNvMG1naTN5MjA4Zk0?oc=5",
+      "published_at": "Sat, 28 Nov 2026 21:37:47 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "【ジャパンC予想】強豪外国勢迎える国際GI 東京2400mでスピードと持久力試される（netkeiba） - Yahoo!ニュース"
+    },
+    {
+      "id": 246,
+      "category": "News",
+      "title": "令和ロマン・松井ケムリ、人気絶頂の影にあった“不安”とは “仕事仲間”が明かす慕われる理由（オリコン） - Yahoo!ニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE15aUhqbGFtanQ5X2wwVHNwQ2dzZ216eS1sVHhlRmljeHVqNjhZdHp0NjExeWxiUGVGZGxQQTZ4UkNfdkpZaTBDUVZ2d2dicnAyemdRamxnQWxkbFNyM1R4dHRPSGlSUWs5cEQ1RXdDcE",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15aUhqbGFtanQ5X2wwVHNwQ2dzZ216eS1sVHhlRmljeHVqNjhZdHp0NjExeWxiUGVGZGxQQTZ4UkNfdkpZaTBDUVZ2d2dicnAyemdRamxnQWxkbFNyM1R4dHRPSGlSUWs5cEQ1RXdDcEVkM1BtTFlCWjQ0Qkg4STA?oc=5",
+      "published_at": "Sat, 28 Nov 2026 21:06:11 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "令和ロマン・松井ケムリ、人気絶頂の影にあった“不安”とは “仕事仲間”が明かす慕われる理由（オリコン） - Yahoo!ニュース"
+    },
+    {
+      "id": 243,
+      "category": "News",
+      "title": "井ノ原快彦、衝撃の白髪ビジュアル披露 『地検のS』でテレ東ドラマ初出演＆初主演「こういう役もできるようになったんだな」 - Yahoo!ニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9RRUdHamdISGJHRzJZdDRNNFdzdnlSMXFLRDRST1NkNUpGdWRMUGFFekh4R21RSmhpb0p2ckVabTZLX0UzQm1iTWVlUnJfemJXcGVveURtQjFTeDQyYW0teEFWMHRiSXBVVWRnQmNXSF",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RRUdHamdISGJHRzJZdDRNNFdzdnlSMXFLRDRST1NkNUpGdWRMUGFFekh4R21RSmhpb0p2ckVabTZLX0UzQm1iTWVlUnJfemJXcGVveURtQjFTeDQyYW0teEFWMHRiSXBVVWRnQmNXSFFfYVNGeDhROWZWV0JaaWM?oc=5",
+      "published_at": "Sat, 28 Nov 2026 21:03:57 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "井ノ原快彦、衝撃の白髪ビジュアル披露 『地検のS』でテレ東ドラマ初出演＆初主演「こういう役もできるようになったんだな」 - Yahoo!ニュース"
+    },
+    {
+      "id": 239,
+      "category": "News",
+      "title": "「Google Chrome 158」に初のセキュリティアップデート　深刻度最高の脆弱性を修正／「1Password」が不正アクセスを受けデータ流出：週末の「気になるニュース」一気読み！（1/3 ページ） - ITmedia PC USER - ITmedia",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZy14VHl6UWhvV19fT3llaGpEUHpndmNVZEZJUjZ1NzNjQVRvel85dzlhUDV6QTZ0dTE0YnF1MmdtaGF5Z2t5MGk3SFFnM3FLdEdjYTRuMmtIUGp0dmVMdzlDMlVmYkdsMF",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZy14VHl6UWhvV19fT3llaGpEUHpndmNVZEZJUjZ1NzNjQVRvel85dzlhUDV6QTZ0dTE0YnF1MmdtaGF5Z2t5MGk3SFFnM3FLdEdjYTRuMmtIUGp0dmVMdzlDMlVmYkdsMFRpZlJvSdIBaEFVX3lxTE9kXzlHeEYtdWc3R3BUUHh3UW5TUkNUNXZqQWJpckp4MjBJMTFuSTdwSkV6N2ItLVZLV1FCODZxSzNnOGNuS1M4c2dlenBLSmQtdHJfUlVIcm5Pb0ppOEhFNlVLdG9iNV9p?oc=5",
+      "published_at": "Sat, 28 Nov 2026 21:00:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "「Google Chrome 158」に初のセキュリティアップデート　深刻度最高の脆弱性を修正／「1Password」が不正アクセスを受けデータ流出：週末の「気になるニュース」一気読み！（1/3 ページ） - ITmedia PC USER - ITmedia"
+    },
+    {
+      "id": 186,
+      "category": "Global",
+      "title": "Centuries old Christmas market opens in Nuremberg | NHK WORLD-JAPAN News - NHKニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CUG9wTXhGcmdjS3otbmFEQmQ1Rnp3S3NlYzB6VFhUZlFHOTlvZVAwZ0JFNklMS01FdkdRY2puaVZIUk9BZWsxUjVBMnJNdzU1STBpaHhEdGVDd2xocjlIbzZzaw?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CUG9wTXhGcmdjS3otbmFEQmQ1Rnp3S3NlYzB6VFhUZlFHOTlvZVAwZ0JFNklMS01FdkdRY2puaVZIUk9BZWsxUjVBMnJNdzU1STBpaHhEdGVDd2xocjlIbzZzaw?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:50:50 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Centuries old Christmas market opens in Nuremberg | NHK WORLD-JAPAN News - NHKニュース"
+    },
+    {
+      "id": 2,
+      "category": "AI/IT",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published_at": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "importance": 3,
+      "source_name": "TechCrunch",
+      "translated_title": "Anthropic denies that Claude is ‘trained to sabotage work’"
+    },
+    {
+      "id": 151,
+      "category": "Global",
+      "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise - Chess.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNW",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:42:08 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise - Chess.com"
+    },
+    {
+      "id": 233,
+      "category": "News",
+      "title": "クリミア橋の完全破壊計画 ウクライナ、英紙報道（共同通信） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9fNkhOc3REbjFqVS1ZNnpZWWZoZWpWQU9HZmNKMDFzdXQ4SVpyQ0pRZXpuRDdKdXljamxCVXdTM1JNLW1RdkV6ak44VmxoQUZGYVpUR0NTWVVLaFRXQ2ZRM2NZY2tJM3lHVk",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fNkhOc3REbjFqVS1ZNnpZWWZoZWpWQU9HZmNKMDFzdXQ4SVpyQ0pRZXpuRDdKdXljamxCVXdTM1JNLW1RdkV6ak44VmxoQUZGYVpUR0NTWVVLaFRXQ2ZRM2NZY2tJM3lHVk1uNzhmdVh0Ni1iUG95YnRCSXpsTXM?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:40:52 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "クリミア橋の完全破壊計画 ウクライナ、英紙報道（共同通信） - Yahoo!ニュース"
+    },
+    {
+      "id": 167,
+      "category": "Global",
+      "title": "Canada earn a spot at the 2027 Women’s World Cup with a 4-0 qualifying victory over Panama - Arab News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPUlNhM3hDdEpYV3kwang2RzQ4alEtRVkwVVhtYU1BLXZkS2JmTy1LQlhtU0l2eHJQM2s4OC1TZnl2bGthQ29rWFNWUjgtYnd4aU5mQkh5RUJkSWJOeGt4TmlRTTJHR3VaMFZrekJ1S2",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUlNhM3hDdEpYV3kwang2RzQ4alEtRVkwVVhtYU1BLXZkS2JmTy1LQlhtU0l2eHJQM2s4OC1TZnl2bGthQ29rWFNWUjgtYnd4aU5mQkh5RUJkSWJOeGt4TmlRTTJHR3VaMFZrekJ1S2JieTJ4MDVUSF9YQTZrSEtaVmRCM2piRzZhUWhKTVpKeWtBclN5UUVrakNCallXRzVjc1VXWnNmV3ctZ1FMNmpzQjVHLXh3WHZ4UDViUFc2T2xVZXhkUUpYeEJyZw?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:33:59 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Canada earn a spot at the 2027 Women’s World Cup with a 4-0 qualifying victory over Panama - Arab News"
+    },
+    {
+      "id": 127,
+      "category": "Global",
+      "title": "Daily life around the world, in photos - WTOP News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVhSVU5YVDFkdTFBUFZCbDl1ZjNZNVVuRGNabWlObGtuQXJLOXQzTEFFX09CbUZyTXhOclpuclpuSno0anpUVnBOeXBXeXVtUnZLT2p1TGY1MFVxem5CY1ZSNGFudmVRNWxGcGJtQX",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVhSVU5YVDFkdTFBUFZCbDl1ZjNZNVVuRGNabWlObGtuQXJLOXQzTEFFX09CbUZyTXhOclpuclpuSno0anpUVnBOeXBXeXVtUnZLT2p1TGY1MFVxem5CY1ZSNGFudmVRNWxGcGJtQXFlYVdvekx2MV9xSmpBaE9SeA?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:30:25 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Daily life around the world, in photos - WTOP News"
+    },
+    {
+      "id": 175,
+      "category": "Global",
+      "title": "Police officer set on fire during protests in Tirana - Sky News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHprMjQxa2pQc09JcHRoWGdibmlyNUd1OFdMYzQ5Zzh2Unp6V0IwUUlIYUc3MC1yWXo0bG8wSXNad05vMEZGR0xNbVp4TDlmaC05ZkJ2RDZIUVZVa2JnbU9hOVpHdFZvaDZud3VhSD",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHprMjQxa2pQc09JcHRoWGdibmlyNUd1OFdMYzQ5Zzh2Unp6V0IwUUlIYUc3MC1yWXo0bG8wSXNad05vMEZGR0xNbVp4TDlmaC05ZkJ2RDZIUVZVa2JnbU9hOVpHdFZvaDZud3VhSDczazI2cldzbElQbDdvdVZFb0VWb1cybnR2RS1FdkdVeXhZZw?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:30:15 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Police officer set on fire during protests in Tirana - Sky News"
+    },
+    {
+      "id": 232,
+      "category": "News",
+      "title": "イスラエル・ネタニヤフ首相 野党党首に連立政権を提案 “首相交代制”案も（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE40cEFFTWJtRXl1MTFoaEJXY0RjaldEeExzS09vaFk4Y1BzdjRLRi10MUt2OTdJNFo5T2dNQlVkVEx5T3JUa05ObHB1STBmY0xuUTdKaXZTZW10cklIUzlHcjNrbkd0QjhaQV",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40cEFFTWJtRXl1MTFoaEJXY0RjaldEeExzS09vaFk4Y1BzdjRLRi10MUt2OTdJNFo5T2dNQlVkVEx5T3JUa05ObHB1STBmY0xuUTdKaXZTZW10cklIUzlHcjNrbkd0QjhaQVJUM1hrakdZMUhpWUtXTnRzdEtyVE0?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:28:13 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "イスラエル・ネタニヤフ首相 野党党首に連立政権を提案 “首相交代制”案も（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース"
+    },
+    {
+      "id": 136,
+      "category": "Global",
+      "title": "Daily life around the world, in photos - Union-Bulletin",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG9INUZWbk5sTlF6cTRjUW1mTExGcXFKRXM1bnBjb2pscVR5NmlFbkJqU0c0S2lmQ0lRM2ZYOVVnR21zdFZSLXNWb3ZWM0JtRVpDRzBNZG4wNGJpUGNsWHRNRFVpTlRBVi1CbkJlQz",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG9INUZWbk5sTlF6cTRjUW1mTExGcXFKRXM1bnBjb2pscVR5NmlFbkJqU0c0S2lmQ0lRM2ZYOVVnR21zdFZSLXNWb3ZWM0JtRVpDRzBNZG4wNGJpUGNsWHRNRFVpTlRBVi1CbkJlQzBSTlVIemZKNUtKMzR3Y0RETTduVmhpWEpkWUlNMDNsMGltNU51WGJZWEFvNW4yc2NoQ1kta1BPZ1dSRkxXdHdFR253Zm85QUUtN1I3bHAtZjdla2ZHUE9YV3V6Mmk?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:27:54 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Daily life around the world, in photos - Union-Bulletin"
+    },
+    {
+      "id": 184,
+      "category": "Global",
+      "title": "Spain to vote on Sunday | NHK WORLD-JAPAN News - NHKニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MZDN6UmVKQ3NXbEJKcUt2a3FkVXJueTlVWFY1amVKSzdVX1pVTXdhR1BLeE9hd1R5X1NEa2VCbnZwV19tN2J4RUx4WEpQNHNoZVFELVkydkx1Q0I1cXFZd0RwTQ?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MZDN6UmVKQ3NXbEJKcUt2a3FkVXJueTlVWFY1amVKSzdVX1pVTXdhR1BLeE9hd1R5X1NEa2VCbnZwV19tN2J4RUx4WEpQNHNoZVFELVkydkx1Q0I1cXFZd0RwTQ?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:12:11 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Spain to vote on Sunday | NHK WORLD-JAPAN News - NHKニュース"
+    },
+    {
+      "id": 142,
+      "category": "Global",
+      "title": "At Risk of Losing Power, Netanyahu Makes Unity Appeal to Rival Eisenkot - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQU1ZuQkJUSG9MS0RKdG5CWXN2cnRoRl9jcWFBYlhtYVlvV0E4eEh4S3owb1hIamFOOVB5QlVhd09PSFhkNVAzbG44WUF5YWxNUlJ4WDVIdXZWTm5VdkNrUHpoVW9OVmp5bEVoWEpZYU",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU1ZuQkJUSG9MS0RKdG5CWXN2cnRoRl9jcWFBYlhtYVlvV0E4eEh4S3owb1hIamFOOVB5QlVhd09PSFhkNVAzbG44WUF5YWxNUlJ4WDVIdXZWTm5VdkNrUHpoVW9OVmp5bEVoWEpZYUVXODMwMVBIM0hGT2M2aWxiYUlBemhsZ2dIS2N1YjJHU1E5UkJmX0QtT0JLNHQ1TzJtaTU3SVpSLTg5anUtaVNLT3JGX2JEVzh6VGREYXhac1VmNWFCWm1mNDdKZTEyTXc?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:07:04 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "At Risk of Losing Power, Netanyahu Makes Unity Appeal to Rival Eisenkot - U.S. News & World Report"
+    },
+    {
+      "id": 145,
+      "category": "Global",
+      "title": "UN Rapporteur Albanese Arrives in Mexico After Costa Rica Barred Her Entry - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnFnX2NpbGZIN3lyTUt6MEFmSmswU3otV2IxcTIzdE12MHBJYTEzaU1heGlrZ1c0TnRldjRoRHV6WGxCdlN4Zjg2a2FWRTZmZDVtZ1d6WmVTYmttUVkwQ2w4VWcxRGxVWlkyM244dV",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnFnX2NpbGZIN3lyTUt6MEFmSmswU3otV2IxcTIzdE12MHBJYTEzaU1heGlrZ1c0TnRldjRoRHV6WGxCdlN4Zjg2a2FWRTZmZDVtZ1d6WmVTYmttUVkwQ2w4VWcxRGxVWlkyM244dV9ZYThpbE9XV2pwcFdvYXNoWGhDczRqUG8tdTNRSDhCLW95a1Z0aGhKNzNfOVpCYkJHQ0lYQ29ILTZSRXNzV241dGwtTHNQNXBPc1NNTmFMYkstZmljbUJv?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:07:04 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "UN Rapporteur Albanese Arrives in Mexico After Costa Rica Barred Her Entry - U.S. News & World Report"
+    },
+    {
+      "id": 245,
+      "category": "News",
+      "title": "松本まりか、刑事役でテレ朝系ドラマ「獄中捜査」主演 来年1月スタート 〝バディ〟役は未発表も「この方がいてこそ成立する作品。代えの利かない唯一無二」（中日スポーツ） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5PNjRQbkRGblhyQXZzTTFIYU5kYVNqSFpJMV9wWkd2eHNjMkxWQmR2TEpIeWRSTWRrdndMTmt3Xzh4VUV0b0E2czREWmIxUEZiUUlfVk9iTTBWNVBkY2xqUHdhc3NEU0hHUW",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PNjRQbkRGblhyQXZzTTFIYU5kYVNqSFpJMV9wWkd2eHNjMkxWQmR2TEpIeWRSTWRrdndMTmt3Xzh4VUV0b0E2czREWmIxUEZiUUlfVk9iTTBWNVBkY2xqUHdhc3NEU0hHUWxxM1VnNXVta1R0V3NTaE9KTkFrZk0?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:06:53 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "松本まりか、刑事役でテレ朝系ドラマ「獄中捜査」主演 来年1月スタート 〝バディ〟役は未発表も「この方がいてこそ成立する作品。代えの利かない唯一無二」（中日スポーツ） - Yahoo!ニュース"
+    },
+    {
+      "id": 223,
+      "category": "News",
+      "title": "脱原発、ドイツのメルツ首相「重大な戦略的失敗」…イタリアでは暖房費が月１０万５５００円も（読売新聞オンライン） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5ibmJyeDA3cHBRcjNld3BQX2RoNjNIY0lsNEJnNXJDRjhpbzJuQlVOYXBOdmFMVFo1aVN1V181VXFVd3FmUU5DbFFTOVFleEdyRlM3Ty14VFNNY2ZpQUtIVktvR0ZibUQxMj",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ibmJyeDA3cHBRcjNld3BQX2RoNjNIY0lsNEJnNXJDRjhpbzJuQlVOYXBOdmFMVFo1aVN1V181VXFVd3FmUU5DbFFTOVFleEdyRlM3Ty14VFNNY2ZpQUtIVktvR0ZibUQxMjdrNktmMDhJb2pmWmJkSU1BWkZtQWs?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:06:52 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "脱原発、ドイツのメルツ首相「重大な戦略的失敗」…イタリアでは暖房費が月１０万５５００円も（読売新聞オンライン） - Yahoo!ニュース"
+    },
+    {
+      "id": 192,
+      "category": "Global",
+      "title": "Earthquake shatters windows at Los Angeles airport - The Telegraph",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNaW9JdXNEVDZZcDY4U2ctaWdxZk16cHlCT3c3T1YzUmJEZTBSMjE0SUdpN2U1czhBci1obTRUQm11c09vZDh5Znh5V21icXpQeWpDODM3eDY4WVdkMUVkQk83d25tNEtjc25PZ1doZT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaW9JdXNEVDZZcDY4U2ctaWdxZk16cHlCT3c3T1YzUmJEZTBSMjE0SUdpN2U1czhBci1obTRUQm11c09vZDh5Znh5V21icXpQeWpDODM3eDY4WVdkMUVkQk83d25tNEtjc25PZ1doZTJ4QjlaTlQ0RGZXY19GX0F6S01FSkhPQW1yTXp6cTQwcUgzejF0QlRYdU56eFJ1NWhuOEFz?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:06:00 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Earthquake shatters windows at Los Angeles airport - The Telegraph"
+    },
+    {
+      "id": 131,
+      "category": "Global",
+      "title": "Internationals: Buchanan books World Cup place | News | Official Site - Chelsea Football Club",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzZnS1h3YmZTLW9pclJ5Rl9uN0xzeFdlSUV6X0txUUVEQWc0cFpGRGhOUFNZQlpHbEV3MDZxeDcwUFZmd3M4cXhGOTd5VG83cjFjaXJlV1hRS1ZhREhUMEFUQmlmR3dxVnFVcTREal",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzZnS1h3YmZTLW9pclJ5Rl9uN0xzeFdlSUV6X0txUUVEQWc0cFpGRGhOUFNZQlpHbEV3MDZxeDcwUFZmd3M4cXhGOTd5VG83cjFjaXJlV1hRS1ZhREhUMEFUQmlmR3dxVnFVcTREalY5RkFKeDViZk45Q1JfOFZiVTM0Z3VzeUQtY3dqeEg1Mmc?oc=5",
+      "published_at": "Sat, 28 Nov 2026 20:00:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Internationals: Buchanan books World Cup place | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "id": 205,
+      "category": "Global",
+      "title": "Parents of woman killed in Thailand visit murder site - NHKニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1paG1TcFRTLXBGMnJFZlpPSjJpLWhrbFprN1BPdWxPS2RUSW1GNkJaOFpYWGJxUFNXbFdJeV85TS1MT05jUUdWMFVkUkNxeUVDRHZtM1VCOEtrVlEyQ0JJb0xZaw?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1paG1TcFRTLXBGMnJFZlpPSjJpLWhrbFprN1BPdWxPS2RUSW1GNkJaOFpYWGJxUFNXbFdJeV85TS1MT05jUUdWMFVkUkNxeUVDRHZtM1VCOEtrVlEyQ0JJb0xZaw?oc=5",
+      "published_at": "Sat, 28 Nov 2026 19:57:11 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Parents of woman killed in Thailand visit murder site - NHKニュース"
+    },
+    {
+      "id": 121,
+      "category": "Global",
+      "title": "Magnitude 5 earthquake hits Los Angeles area - The Guardian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdTRwWXJGdGdYT09n?oc=5",
+      "published_at": "Sat, 28 Nov 2026 19:50:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Magnitude 5 earthquake hits Los Angeles area - The Guardian"
+    },
+    {
+      "id": 146,
+      "category": "Global",
+      "title": "Eight Countries Urge Palestinian Authority to Hold Elections by Early 2027 - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUtCZkJYSXZBV0lLYjRKRnVsamkwMXZnT0d4UjFOa095enpfV1hwcEd6UmliekNtVl9KSjVGTGdBOUZObWp2M3N3RVZvV2M3N3dkbkdrbjVhUUJRVXg0OXdOZUxmQXBjcXZ4YlVsV3",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUtCZkJYSXZBV0lLYjRKRnVsamkwMXZnT0d4UjFOa095enpfV1hwcEd6UmliekNtVl9KSjVGTGdBOUZObWp2M3N3RVZvV2M3N3dkbkdrbjVhUUJRVXg0OXdOZUxmQXBjcXZ4YlVsV3hPZTBjMzlIZkxqU0ZPWlVKUVE2YWN0NFZxUUVoUkV5RjgtYzlwT1ZRS3ZpVi1UYzJvRWhIc3c2OWJFTWo3SWd3MEpXRVpnS2Z1MlBiRGVxRkpaVjNScjVj?oc=5",
+      "published_at": "Sat, 28 Nov 2026 19:37:52 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Eight Countries Urge Palestinian Authority to Hold Elections by Early 2027 - U.S. News & World Report"
+    },
+    {
+      "id": 181,
+      "category": "Global",
+      "title": "Netanyahu offers to step down - and let Eisenkot rule first - Sky News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDhxTVFuRWkzbUhlMXZqOFZCelVjZmZpWHRuMDhRamc3bHNRWFZfWE1kMFBaRnJMaV9EM0tTZzJCcXRhMGVoR05vbXF1bF94Wk0yNzlBcTF4VjBtd1dlTTZ0ZXVTUVBhb0k0bHhKVj",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDhxTVFuRWkzbUhlMXZqOFZCelVjZmZpWHRuMDhRamc3bHNRWFZfWE1kMFBaRnJMaV9EM0tTZzJCcXRhMGVoR05vbXF1bF94Wk0yNzlBcTF4VjBtd1dlTTZ0ZXVTUVBhb0k0bHhKVjExOTlvZXlOZVQ2dFIzdmpvc3dGcU5seXk2MXJBT1cxZmJYWFl4dUZUUQ?oc=5",
+      "published_at": "Sat, 28 Nov 2026 19:33:34 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Netanyahu offers to step down - and let Eisenkot rule first - Sky News"
+    },
+    {
+      "id": 159,
+      "category": "Global",
+      "title": "Israeli drone strike kills 2 Doctors Without Borders staff in Gaza - upi",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9aamE2dVU0WjBfSzhlbHRFZFdNcHE5dnlqUTVCMmtaY0FLVlBNRzZsMm1UWFFnYnZacXp1eElIWmdZNHdaZjU3ZFNGVjAzbl9laGNUMGxxUF8zSFo5VGFTUDhLdjBhTEVpbllWY2hBT2",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aamE2dVU0WjBfSzhlbHRFZFdNcHE5dnlqUTVCMmtaY0FLVlBNRzZsMm1UWFFnYnZacXp1eElIWmdZNHdaZjU3ZFNGVjAzbl9laGNUMGxxUF8zSFo5VGFTUDhLdjBhTEVpbllWY2hBT2UwaVV6RGFDTdIBfkFVX3lxTFBzU0oybWlYWUdsdUJtLW9veTNkRDlaYUlRbXBiRUxFanNvVVZfWUdWNmY5NmdvWVBvN2pvWi1rWlVwNkI0NklNcVZ3Yng4bzRPcEJ5aEFVQzhBbVh0ZTJCa1o2WGZMbDhrbmhTaXMxb2prRTRUU1V2X2M3MzQxUQ?oc=5",
+      "published_at": "Sat, 28 Nov 2026 19:04:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Israeli drone strike kills 2 Doctors Without Borders staff in Gaza - upi"
+    },
+    {
+      "id": 153,
+      "category": "Global",
+      "title": "Injury News: Kings Hermansson to Miss 2027 World Juniors - MayorsManor.com - LA Kings News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlhrYzJ0Y0hEX28xSGZqQkEzRmVkWU5MVkQ3QlRRZlAxenVobUtuZ1VNLXhBV0dqYUdUVDA3Mm1RT3ZIVEtKTG05ZXpNY25BSXh5NUpkQXU4aHRHckY5VVVwMjU4MV9hZHFuS0RNYm",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlhrYzJ0Y0hEX28xSGZqQkEzRmVkWU5MVkQ3QlRRZlAxenVobUtuZ1VNLXhBV0dqYUdUVDA3Mm1RT3ZIVEtKTG05ZXpNY25BSXh5NUpkQXU4aHRHckY5VVVwMjU4MV9hZHFuS0RNYm5yZlQ5LVJJOU04LTVNaVVNR2xyQmRuR2IzSFh1NXByUVBnZw?oc=5",
+      "published_at": "Sat, 28 Nov 2026 18:53:51 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Injury News: Kings Hermansson to Miss 2027 World Juniors - MayorsManor.com - LA Kings News"
+    },
+    {
+      "id": 135,
+      "category": "Global",
+      "title": "Alpine skiing: Alice Robinson spoils Mikaela Shiffrin's Killington return to win foggy World Cup giant slalom - Olympics",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmo4Q1B4VkkzelBiWXFyLWxWODZvcThPWDRSMFRlUmRyLXRBdTdnYlFqdXRZbzlWU1lTOVdRaHdINnhCV0pRaHF0aWJpOWg1Y1ZGcXltR0xqRmVFcVh3NHQ3SkRjalFiSGxqTzVLaF",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmo4Q1B4VkkzelBiWXFyLWxWODZvcThPWDRSMFRlUmRyLXRBdTdnYlFqdXRZbzlWU1lTOVdRaHdINnhCV0pRaHF0aWJpOWg1Y1ZGcXltR0xqRmVFcVh3NHQ3SkRjalFiSGxqTzVLaFd2S2xGbEJZQ2JqZlAyZjFpMmFjLWhpM2pOZFZKS0ltbkJiWGs0Zkg4QnYwaU1XZFR5R3NPZFlBVC1TZGhCTjNYVFJodnFNaHFJR2xUVQ?oc=5",
+      "published_at": "Sat, 28 Nov 2026 18:46:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Alpine skiing: Alice Robinson spoils Mikaela Shiffrin's Killington return to win foggy World Cup giant slalom - Olympics"
+    },
+    {
+      "id": 138,
+      "category": "Global",
+      "title": "New York Knicks eliminated in group stage of NBA Cup - FOX40",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQaVNxaVpxN0ZLT09JS01NOHl1WEhlMUd3aEVVVmJzMlZucENTdVNTN2FPQ1FrQnpQakxNakhmcjNFNEhNSzFoRHg5bDZNQUF6aWVUVExybmFncThsTHNmSVhtSUpVbjJldlhhNWZrYl",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaVNxaVpxN0ZLT09JS01NOHl1WEhlMUd3aEVVVmJzMlZucENTdVNTN2FPQ1FrQnpQakxNakhmcjNFNEhNSzFoRHg5bDZNQUF6aWVUVExybmFncThsTHNmSVhtSUpVbjJldlhhNWZrYlZtVWphN0xqaTBHcS1PSi1tOFVDdGVKTXpoWVpUc0lrQUt5NTAybXBWWXlYOWhjRTNLQnfSAacBQVVfeXFMTlRPM1lWRWJBMjY3VWl4QUNwaGYxY3dxazZFYmRkekFDcEFIdGdtajZWYl95bmxuZVc5TGlLbk1WUDh2X2M0NDZoTXJxZjFmMG1WZnBZMXVSSWh3WFZMN3FYN3c3Nm5JWjhIQTlCdmRNb05sX0FQdjN6THZTMklSVzZUYUt0dWJEVDV5TGRLNUlmUkRqamZLTWRwUlB5WG5VdDFLajcydjQ?oc=5",
+      "published_at": "Sat, 28 Nov 2026 18:23:50 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "New York Knicks eliminated in group stage of NBA Cup - FOX40"
+    },
+    {
+      "id": 137,
+      "category": "Global",
+      "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport - News4JAX",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmQ3a0J1WEpMS1NkWHZuNWtjNGhBRlBOVGNyOXc4dEpIMVRWTVE2aU1nYVp6bDU3SUxrLXAxSmw2UFR0d0dKWjJmdnZwdGk1WUhDU1BrUUhkaEtGYUFydEQzeGYxYkxzS0dmTlF0Z0",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmQ3a0J1WEpMS1NkWHZuNWtjNGhBRlBOVGNyOXc4dEpIMVRWTVE2aU1nYVp6bDU3SUxrLXAxSmw2UFR0d0dKWjJmdnZwdGk1WUhDU1BrUUhkaEtGYUFydEQzeGYxYkxzS0dmTlF0Z0VwV3V0VDNMT0p3LTRCMEJVSnBhWjhhY2dVeGhBbmhGdVc3cm8tMjBuUGFvQUJKNHJPWTlJZkEteDlvcGpTem5BRkFSbXl1RExNN0VSM21VRktiMjJGRlctZVp1RmtOQ18xS1d3?oc=5",
+      "published_at": "Sat, 28 Nov 2026 18:07:33 GMT",
+      "importance": 5,
+      "source_name": "Google News World",
+      "translated_title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport - News4JAX"
+    },
+    {
+      "id": 140,
+      "category": "Global",
+      "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport for 2 days - Audacy",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOYl9BZ2E2Mkw2R2RfVG9vZjVZVGRublRGaktSM2l3SXpnMlBLVnZleXRHWXBzSWR4WjF3UU9mSlFkVm9LRnFTVmZ1eVR2Y24tUjFWUW1zSEhES0kxekVScldiWG43YUxob1lXd245cz",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYl9BZ2E2Mkw2R2RfVG9vZjVZVGRublRGaktSM2l3SXpnMlBLVnZleXRHWXBzSWR4WjF3UU9mSlFkVm9LRnFTVmZ1eVR2Y24tUjFWUW1zSEhES0kxekVScldiWG43YUxob1lXd245czBkbTJ1eThEMFNaRER4NzJwcmZwdHk5ZzB0eDF6WGVZSjZFb2Rmam9YNks3N1FQZ2h3V2R1eXRzREdrbjlYTDRaMld3eXlPcXBfRG94N0pXT2ZTVG8tNW1VMmd4bkV5a1U?oc=5",
+      "published_at": "Sat, 28 Nov 2026 18:07:00 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport for 2 days - Audacy"
+    },
+    {
+      "id": 147,
+      "category": "Global",
+      "title": "The stars will be out for the World's Largest Disco tonight, with Saturday night fever set to takeover Buffalo - WGRZ",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxPbms1ZXNXeEQ0SkYtUjZpYTg4YXZLZlU1Vk9MUUNuQ0lQQV9yZFlCNjR4cXVnNUNiZ0ZQRUl6M3E0bEVoSlhiVDc4UW0zVUVDMlFhSE9ZWjB5WkUyZGpXZ21HemFGYzNtMVM4OW0tcF",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPbms1ZXNXeEQ0SkYtUjZpYTg4YXZLZlU1Vk9MUUNuQ0lQQV9yZFlCNjR4cXVnNUNiZ0ZQRUl6M3E0bEVoSlhiVDc4UW0zVUVDMlFhSE9ZWjB5WkUyZGpXZ21HemFGYzNtMVM4OW0tcFpPVk1TVXBMYWNpQ1hKcnZZelhpVWFKdFlubXdTb2hhS3JFQlJod3h2V3BoNlBqODBCOWswSHFsdEVoSDJKTFpmM2pIejBzQTBSSmpEWndvN3J0ZmlUTzdvVXRheEhseHJYSnp4eUtDUXZTdF9MQWVfcVhINUtpZ0FIVk0wYzdNYUh2MW04RGg3Z2hxeUJlMnl6d2J3Tmx2MDRoc0FQc1FwWkd3?oc=5",
+      "published_at": "Sat, 28 Nov 2026 18:07:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "The stars will be out for the World's Largest Disco tonight, with Saturday night fever set to takeover Buffalo - WGRZ"
+    },
+    {
+      "id": 122,
+      "category": "Global",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbDVaMF8tMXpUaVJOTjZqLXFxbmkzNnVsM19uc1ZyTFRrdTdXMTIwVXUzRVp3Mlpod3V2NDhtbHlpTm5vTXhGcDBWemFpeTNValVKaXV1Q0FoeVU?oc=5\" target=\"_blank\">Arge",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbDVaMF8tMXpUaVJOTjZqLXFxbmkzNnVsM19uc1ZyTFRrdTdXMTIwVXUzRVp3Mlpod3V2NDhtbHlpTm5vTXhGcDBWemFpeTNValVKaXV1Q0FoeVU?oc=5",
+      "published_at": "Sat, 28 Nov 2026 18:01:05 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Argentina's bid to stop Falklands oil drilling rejected - BBC"
+    },
+    {
+      "id": 3,
       "category": "AI/IT",
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
@@ -519,18 +838,7 @@
       "translated_title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
     },
     {
-      "id": 137,
-      "category": "Global",
-      "title": "USA Luge opens World Cup season with pair of doubles medals, Friedrich wins bobsled opener - ABC News - Breaking News, Latest News and Videos",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGZmQnpxemdGN19ScVZ6OGdkSWhOeGNpN19oQjVXdzVHMXZ3WDhVRnRVOTlVckdIa0t2NmJ5WGhvNmY2Z3V5cGE1Z3hqVHg4ejRjcE1MSWpMLUZpX2ItelNZVmNVWGJyOTE3bUpaX1",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGZmQnpxemdGN19ScVZ6OGdkSWhOeGNpN19oQjVXdzVHMXZ3WDhVRnRVOTlVckdIa0t2NmJ5WGhvNmY2Z3V5cGE1Z3hqVHg4ejRjcE1MSWpMLUZpX2ItelNZVmNVWGJyOTE3bUpaX1ZaN24wQXlzSktjVDhaRjJaUVR5N3ZBWUhCSjVmVzZQOG9vOEktVkHSAZsBQVVfeXFMUFhleU43OThtV1ZWbDVtZWNpeUhCVHJicE5EWUJQcXNEME1qV1VlR01OWlZCR3E2V0Y1MXM4bGlBMXRBZFYwTmhJY3U0UlI5dGs1TTlnaHRONC15MXRab1ozZzBxY0Yyam53QmhQcmxhcllfVEh3MjRZQ3A2eEI4bUgyd2pjYXpwUXViMnZlVm95MmZ6MkxFN05nLTQ?oc=5",
-      "published_at": "Sat, 28 Nov 2026 17:44:26 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "USA Luge opens World Cup season with pair of doubles medals, Friedrich wins bobsled opener - ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-      "id": 242,
+      "id": 240,
       "category": "News",
       "title": "ChromeでGeminiの1タブが5.4GBを使用―グーグルはメモリ問題を解決したと説明 - 財経新聞",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hR1JNOXZQMWJQd0lRTlUtWjBSX0s2azVVb0xSeXQySjg3RWZGMGw2Zk5LYjlqNmFQU0lweHp5SG8ycWE5amZmR0N1Y2JGRUxPNzlra0xpRjlmQUdTVDVlM2FpSdIBaEFVX3lxTE1FOW",
@@ -541,7 +849,29 @@
       "translated_title": "ChromeでGeminiの1タブが5.4GBを使用―グーグルはメモリ問題を解決したと説明 - 財経新聞"
     },
     {
-      "id": 148,
+      "id": 156,
+      "category": "Global",
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight - USA Today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXZmTlRUSUtPR0t0aHdxVUQ3RVNUbmdCaDY1WDNXYjB0czk1S1k4bXMxeDlqbnQ0bk12M1ZieThLR3gwNWw3bHU0VF94eEVoR1JZVXpLeWtPZm0zdGdQc2d3UlpnaTRyNV9pTnM1NE",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXZmTlRUSUtPR0t0aHdxVUQ3RVNUbmdCaDY1WDNXYjB0czk1S1k4bXMxeDlqbnQ0bk12M1ZieThLR3gwNWw3bHU0VF94eEVoR1JZVXpLeWtPZm0zdGdQc2d3UlpnaTRyNV9pTnM1NEZaVnV6U1Q4dGptMmRTWFJXWjBpV3kwdmVxVlNVTVJUWFZrNFdSazFmMzh3?oc=5",
+      "published_at": "Sat, 28 Nov 2026 17:12:00 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Trump-backed World Liberty crypto token falls around 50% overnight - USA Today"
+    },
+    {
+      "id": 139,
+      "category": "Global",
+      "title": "Why Agit Kabayel vs. Nelson Hysa has been a fight 11 years in the making for German boxing - DAZN",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNNWUzVzM1THdEQWItVDlGam9EVmZMU2hlM3Z3VUpmTUVCWnJXbThrU1dxdGpEandObDhqQTZZN3VzMElaenI0LWdpNXE5b2Zvb0RQYkdtT3Bucmw0SnQwSGQ1LUw4SGY1WGVBeDU5V3",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNWUzVzM1THdEQWItVDlGam9EVmZMU2hlM3Z3VUpmTUVCWnJXbThrU1dxdGpEandObDhqQTZZN3VzMElaenI0LWdpNXE5b2Zvb0RQYkdtT3Bucmw0SnQwSGQ1LUw4SGY1WGVBeDU5V3VZRHNycXRVMWNwcTFpcnBfRzlISk9TTnNRVG9sVmNieUFSLWNrTU5INWNFOUhhYUNCSVh5VWNQaURKVXFxSzk4dDlRN3ZMZmtRa1U3YjdrcEpYYWw5N3prem5ra29KWm8?oc=5",
+      "published_at": "Sat, 28 Nov 2026 17:06:57 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Why Agit Kabayel vs. Nelson Hysa has been a fight 11 years in the making for German boxing - DAZN"
+    },
+    {
+      "id": 132,
       "category": "Global",
       "title": "Turnout Down Sharply at Largely Peaceful Marches Across France - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNOC03YkZHT3htcTdtbU9NNGNoMk5jMmxObW8wZy1uTEduVFpjTVdrc3NqeUFoYl9wSXk4SGxZclJCTzRLSTJ0dk1TV0tCNU1FUU8yV2lkTzlmZ1ZZaDZzXzJRMnY4TmdSWTJlNk9yZm",
@@ -552,18 +882,18 @@
       "translated_title": "Turnout Down Sharply at Largely Peaceful Marches Across France - U.S. News & World Report"
     },
     {
-      "id": 186,
+      "id": 191,
       "category": "Global",
       "title": "Incumbent KMT Taipei Mayor declares election victory | NHK WORLD-JAPAN News - NHKニュース",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZVzR4QU5aZno2WlFCZXl4OTdycDFEemxCSFRPNGdYQk0yZzRWNko3TVZUa1JSRmFiRENxVVpURGhFNUZlQVljNzNQNjYyTzZqRllUZGF0RFFCRHRYeW1zZUUtQQ?oc=5\" target=\"_",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZVzR4QU5aZno2WlFCZXl4OTdycDFEemxCSFRPNGdYQk0yZzRWNko3TVZUa1JSRmFiRENxVVpURGhFNUZlQVljNzNQNjYyTzZqRllUZGF0RFFCRHRYeW1zZUUtQQ?oc=5",
-      "published_at": "Sat, 28 Nov 2026 16:55:38 GMT",
+      "published_at": "Sat, 28 Nov 2026 16:55:54 GMT",
       "importance": 3,
       "source_name": "Google News World",
       "translated_title": "Incumbent KMT Taipei Mayor declares election victory | NHK WORLD-JAPAN News - NHKニュース"
     },
     {
-      "id": 168,
+      "id": 177,
       "category": "Global",
       "title": "Will trains in Spain bring down the government? - Sky News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOcDBFU2hIUzVrZEhOME5yTzdPT2tVZ2d4R2JoeW8yMG1oeV9YYXBfSmRWcktvV1VMdlhEYVpVY3pqOHZKRzZGVzV0cEVjTHU1cWdRQnJlVkRQcWlSYzMxTFZSOUxGaC10T0lodmxQR1",
@@ -574,7 +904,29 @@
       "translated_title": "Will trains in Spain bring down the government? - Sky News"
     },
     {
-      "id": 2,
+      "id": 220,
+      "category": "Global",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HRU5xQzVSSFdYdW9WS1FYWG41OXB6c2tsWHFpcmFvVG0zSEltNzFaNkZxYXJFSnpUSkxkaVotNkh5QTV6SGhZb25VS3Jycmk2WXJmY0ZFR3pEZkhlTFE?oc=5\" target=\"_blank\">",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HRU5xQzVSSFdYdW9WS1FYWG41OXB6c2tsWHFpcmFvVG0zSEltNzFaNkZxYXJFSnpUSkxkaVotNkh5QTV6SGhZb25VS3Jycmk2WXJmY0ZFR3pEZkhlTFE?oc=5",
+      "published_at": "Sat, 28 Nov 2026 16:53:20 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Dozens killed in Myanmar military strikes on wedding venue and school - BBC"
+    },
+    {
+      "id": 133,
+      "category": "Global",
+      "title": "At least 10 reported killed across Ukraine as Russia - The Journal Gazette",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMjViNnBtLUZFdHpVZUU5WkVGWFRhU1dvcXZSbnkwanBGakdXbVpEWG40ZUtNV3lzbmtDYXdSZTZ6cEtpb0dfY2w5YXVwaThJWnZNcVJSYWg4MlR3Qk5Ed2tGUDZmQm5md1lHTEMyNV",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMjViNnBtLUZFdHpVZUU5WkVGWFRhU1dvcXZSbnkwanBGakdXbVpEWG40ZUtNV3lzbmtDYXdSZTZ6cEtpb0dfY2w5YXVwaThJWnZNcVJSYWg4MlR3Qk5Ed2tGUDZmQm5md1lHTEMyNVZaLTRtcGluQTRvUzlJZTBDb3RHYUgwcHVtRVhNUllMa1NtTzV1YS1ZV2dHUXZNWUQyNTJ3dDRPaHdUMDBUdzhlaXdTOEVsMXZqbjZwX0JnN3VMVnlYWXJLaFVuWmNiMmwyY3B1ZjNBMmYyd1Nh?oc=5",
+      "published_at": "Sat, 28 Nov 2026 16:52:00 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "At least 10 reported killed across Ukraine as Russia - The Journal Gazette"
+    },
+    {
+      "id": 4,
       "category": "AI/IT",
       "title": "This new sports app is designed specifically for women’s sports",
       "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
@@ -585,7 +937,29 @@
       "translated_title": "This new sports app is designed specifically for women’s sports"
     },
     {
-      "id": 141,
+      "id": 143,
+      "category": "Global",
+      "title": "Armed men hijack UAE-owned cargo ship off Somali coast - The Journal Gazette",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOanJ3VmRkUGt3RzBtTWxMNGVjQXdJWm0xcVV4ZlJyZHRwY04xUVJpdm9DUmkxRHF0SXQ5MVY2X2xtdWt3c2puaTd1cWdGRUY2bEhKbTVYTnFia3pXRFFScHZfVUVmaVV3enpjTTFnQ2",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOanJ3VmRkUGt3RzBtTWxMNGVjQXdJWm0xcVV4ZlJyZHRwY04xUVJpdm9DUmkxRHF0SXQ5MVY2X2xtdWt3c2puaTd1cWdGRUY2bEhKbTVYTnFia3pXRFFScHZfVUVmaVV3enpjTTFnQ2Q1THZqSHN4enJZM3VyQlc4TXFTMThsWW9yTG9ZTGlmM3RhT2g4NmdfN1U3OFNaTE1FNkE3ZUZLdjFfeGg4TmotbFNXYy02N09jbTIwOFg1NE1rS05kNFdsc0RJYXpoZGFCS1RDLXkxTEd1QXVKYWo0?oc=5",
+      "published_at": "Sat, 28 Nov 2026 16:42:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Armed men hijack UAE-owned cargo ship off Somali coast - The Journal Gazette"
+    },
+    {
+      "id": 154,
+      "category": "Global",
+      "title": "10 children killed, 110 wounded in school explosion in Afghanistan - upi",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjE3MkZYR2xSUGhSNjRsVVluZk9UMVpWZ080ZWxhbDZpdlRSMTBMU2hla1NFMWt6eEVtRlpjMjh6VU0yQ3J3YUlSTjZMTFc0N182cG5FMXh1SHN4cmxIczVXUnM5LTltWDQ1S3oxTH",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjE3MkZYR2xSUGhSNjRsVVluZk9UMVpWZ080ZWxhbDZpdlRSMTBMU2hla1NFMWt6eEVtRlpjMjh6VU0yQ3J3YUlSTjZMTFc0N182cG5FMXh1SHN4cmxIczVXUnM5LTltWDQ1S3oxTHlJUVZBYzRjbklrWDFBc01IdzJtVmVKTWZORDJsZ05yd1g3VE9ZenZzQW1UaF81d1VQazVqMdIBqgFBVV95cUxPMHk3dG5WbFY3aVhlZU45Rnlaa0V1RXY1RGxRN3JqS0g4OXZ0Uk9FSFhaek0yNkgwOENBTUtFUUx0Tl92NzlYcEV4YnFlS2c3SE16YmcyRVVfUk9XVzNfMGluVUpvTHAwX2lIdEcxd20wUFc1SVllaUxvbjRUcTFHdHZ5dnlRU0dXWDV6cWRjMlladF9XWW1CUVRUM3dQT2l1b1FJT05weGUyUQ?oc=5",
+      "published_at": "Sat, 28 Nov 2026 16:23:05 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "10 children killed, 110 wounded in school explosion in Afghanistan - upi"
+    },
+    {
+      "id": 134,
       "category": "Global",
       "title": "Wrestling World Reacts to Bronson Reed’s Tragic Passing, Including WWE Legend The Undertaker & AEW Champ Will Ospreay - Yahoo Sports",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2RXTkMtZUJpZGJFS2h3YkZMMGxRT0prR3l1MVlDMUEySHR6RTN6c19xZkhzQktJaVdlcmowZnBhSi1OQXRJWElTa0RGaXBBX19MUEg4c01tWWlpS0E2Z1lza3NxQ254ZHJWemc2RG",
@@ -596,95 +970,29 @@
       "translated_title": "Wrestling World Reacts to Bronson Reed’s Tragic Passing, Including WWE Legend The Undertaker & AEW Champ Will Ospreay - Yahoo Sports"
     },
     {
-      "id": 123,
+      "id": 170,
       "category": "Global",
-      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2VoMndtNTd4RDVMS1V3cVFGeDNQWnVGMjZEWlluT2FZMEZMY2FpU2tzQ19ObGo4dFl4UzRkbldqRFFxUndaWlJkM2hwbzRkc0N3ZkxCQXEzNjJIT3duQmVieVRDM1dGaHBId0JDbj",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2VoMndtNTd4RDVMS1V3cVFGeDNQWnVGMjZEWlluT2FZMEZMY2FpU2tzQ19ObGo4dFl4UzRkbldqRFFxUndaWlJkM2hwbzRkc0N3ZkxCQXEzNjJIT3duQmVieVRDM1dGaHBId0JDbjMyRjRZcFpNRl9jVFBWSDVkUWU3bnVkeFJfdVduZkJzdTFOUjN4bnBwYVQxVmJNNVg2TXM5ZGJjWTVkdDM0RjBJa3FERnNZem9kYUE?oc=5",
-      "published_at": "Sat, 28 Nov 2026 16:04:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country - The Guardian"
-    },
-    {
-      "id": 140,
-      "category": "Global",
-      "title": "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead - WSLS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFhZYjBnd3BNaHFwQUM5ZGRlNVdpNkpsYzJlck50VGpvUnBaYU9TajVTOGI1VWJRMjZac1p4bVdnWUdMLWMxYmd0N1FCUkJBdWN0VS1HU1hSMUZKSEcteTh1UEdPMVhDWGxEQUpua0",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFhZYjBnd3BNaHFwQUM5ZGRlNVdpNkpsYzJlck50VGpvUnBaYU9TajVTOGI1VWJRMjZac1p4bVdnWUdMLWMxYmd0N1FCUkJBdWN0VS1HU1hSMUZKSEcteTh1UEdPMVhDWGxEQUpua0FZb25HQTU1d3BNZzR3Sm9RV3hZa1g4TnpGc1BHQ0xXUTJ5SEE2Z2tETG9MWkFwY1FONDJsUFlxemdtcFliV19vTUpVblAzZHBCQXM4NFZYZWVOV1E1aXRSRXh5dlhjVjlYSTF3eEVHRzBxZw?oc=5",
+      "title": "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead - KSAT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWVhWZnVIWVpmZkpDWjUwZkUzcWRsSnNpUXBsLVZmaDZyNmc4VFFoZ0JRVHQ4WlppTDNIdmFLUTNrd3dkUTVWdzZ1TG1tallRQWp2WG9FRUQ5ck95aFg2NDFNaGk5TG1YVzlXOUpLYm",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWVhWZnVIWVpmZkpDWjUwZkUzcWRsSnNpUXBsLVZmaDZyNmc4VFFoZ0JRVHQ4WlppTDNIdmFLUTNrd3dkUTVWdzZ1TG1tallRQWp2WG9FRUQ5ck95aFg2NDFNaGk5TG1YVzlXOUpLYmhhbkZXd1FFV1M0NUtDaG5USUxidGowaUJOdnJpSlp3RlBDem1fRFFEMWYyZnl3UHJGYVFlT19oQWZTNWNyQlZ4RzFFWUFzN3JIS1ZvNE1MQVJjY2ppYW1oSEJMcUtmZkJzQnNDX3hQcV9WQQ?oc=5",
       "published_at": "Sat, 28 Nov 2026 15:57:46 GMT",
       "importance": 1,
       "source_name": "Google News World",
-      "translated_title": "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead - WSLS"
-    },
-    {
-      "id": 134,
-      "category": "Global",
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news - PBS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQU0xOM1V3TDBlSDJwUng2YXFBWkFQYmVzemFQRUUtV0tLWjMtT1RPcnNINHZNU0ltbDV0bFVJM0pFY2NUQjh3V2VXUWtIN2t0TnF0Nk1ySlp1VFdLcWFDMVIwcmJIUW1jYlRRVzVJcj",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU0xOM1V3TDBlSDJwUng2YXFBWkFQYmVzemFQRUUtV0tLWjMtT1RPcnNINHZNU0ltbDV0bFVJM0pFY2NUQjh3V2VXUWtIN2t0TnF0Nk1ySlp1VFdLcWFDMVIwcmJIUW1jYlRRVzVJcjFRQlZnY09HMEo5dDdMQkY3RFRXdlFpM2RlUVZNamR3VDVkYUtrcnp5MzdHMXFXazEwSXJlSjJ4dkxPX2VjYlFfQU1MYi0xczZmLU5nQmdGMkt4YndkYi1lNlh2TXlnekXSAdQBQVVfeXFMT0lGVlRkVXBCa1VGRnNRUWVoOUQxalA4emNPVHFRZlJoYnVJZWNUb0x2aHZ0VWtTNkx4ZzdSak9yMEN3WlNHMjV6M1Vta2cxR0xzVGEwSVYwX25Td2h1ekRUWnZrYUZHMEc0cjlPLU9pRldQYVZ3LVFEbG5WNmVNanZXYmtHdXg1WWZvVTY3WTdjY3Y3Uk9BdkdSOTQ2S0N5SFJVdU84VVJEb1BuQ01QR21UNjJqanVKUWZEaHVhNlJIQl9vU3dWS25MY1Q4cWUxVFE1eGI?oc=5",
-      "published_at": "Sat, 28 Nov 2026 15:53:36 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news - PBS"
-    },
-    {
-      "id": 223,
-      "category": "News",
-      "title": "台湾統一地方選、与党・民進党が勢力拡大 台北では野党の蔣氏が勝利 - 日本経済新聞",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBKc3FlNlBKLVduM0FHcnh6Q3RDTXp3R21kdHUwUXFMaDZjUkdIYTItTmUtWVpMYjY1ZFJqdmN3VlNvQXZ1bjBOckhfS0ZNU0hMb2NoaFFEOUVnZ010YnBRY3RRTF9RZjFfQV",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKc3FlNlBKLVduM0FHcnh6Q3RDTXp3R21kdHUwUXFMaDZjUkdIYTItTmUtWVpMYjY1ZFJqdmN3VlNvQXZ1bjBOckhfS0ZNU0hMb2NoaFFEOUVnZ010YnBRY3RRTF9RZjFfQVpXUw?oc=5",
-      "published_at": "Sat, 28 Nov 2026 15:47:53 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "台湾統一地方選、与党・民進党が勢力拡大 台北では野党の蔣氏が勝利 - 日本経済新聞"
+      "translated_title": "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead - KSAT"
     },
     {
       "id": 149,
       "category": "Global",
-      "title": "The World’s Lowest-Priced Frank Lloyd Wright Home Is Listed for $975K - Realtor.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDBzT3RId3hoSFZKYUdqZmg0aXBNaUNJZmxYMWhPOTRTNDZadExCS0N5QllPbkI4YjBJRktnaHN0dmFHWWNlZEFEOThfX3RCdlpuTFo4cDUzWDF0WXU3N2V1NE5wd2EtdU80eTRkVX",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDBzT3RId3hoSFZKYUdqZmg0aXBNaUNJZmxYMWhPOTRTNDZadExCS0N5QllPbkI4YjBJRktnaHN0dmFHWWNlZEFEOThfX3RCdlpuTFo4cDUzWDF0WXU3N2V1NE5wd2EtdU80eTRkVXYtQ0d4Nm9uVnloX0ZhSjc2WkkyakNZbVZZd0FaM0VHSmEzMlM2bGpiWTZPa0dNVVdE?oc=5",
-      "published_at": "Sat, 28 Nov 2026 15:30:00 GMT",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - Audacy",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjNlTFlDeV9fc080WDhuejRpcmk5SnhhS1RpS0F5X2k0eGFKNDlITzlQYlRBanRJdXRRWWxkV0pqZnRSejNycEpqTThGT2xzSWg2VFVySUlPYURxamYtTl9LT01PaGpsdElYQ0NKY1",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjNlTFlDeV9fc080WDhuejRpcmk5SnhhS1RpS0F5X2k0eGFKNDlITzlQYlRBanRJdXRRWWxkV0pqZnRSejNycEpqTThGT2xzSWg2VFVySUlPYURxamYtTl9LT01PaGpsdElYQ0NKY1hpUkFDNnY3SGF0UmZWa3EtaV9oT2QxV2l2UWVhamwzbE0xYUVNRVRnMVZUZGlWaXRKXzY3MXg4azlQc0V2dnJIRFVYVXpqcEhTZXk2Q1BpSXVsSnhzd1JmbXNzYzRhb0w5aXhN?oc=5",
+      "published_at": "Sat, 28 Nov 2026 15:31:00 GMT",
       "importance": 1,
       "source_name": "Google News World",
-      "translated_title": "The World’s Lowest-Priced Frank Lloyd Wright Home Is Listed for $975K - Realtor.com"
+      "translated_title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - Audacy"
     },
     {
-      "id": 250,
-      "category": "News",
-      "title": "日本はウェールズに大敗 英国遠征4連敗でW杯前年を終える／ラグビー（サンケイスポーツ） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAtNGVXUGtrZlJpM2pYTjJBYUE5N2FhUWZfNXNEeTd3T3NZNlpyM1RJeFBaOWR1YXQ0UVBhNEdnZ2k5REJIWVVFNS1Mck5ZczRsdldmNWtPa1NVbmVfVzNUdnEyR0pEWmlrOE",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtNGVXUGtrZlJpM2pYTjJBYUE5N2FhUWZfNXNEeTd3T3NZNlpyM1RJeFBaOWR1YXQ0UVBhNEdnZ2k5REJIWVVFNS1Mck5ZczRsdldmNWtPa1NVbmVfVzNUdnEyR0pEWmlrOEpwS0xXT3p4NjRXTFJzRlVrZ3hqSzA?oc=5",
-      "published_at": "Sat, 28 Nov 2026 15:18:58 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "日本はウェールズに大敗 英国遠征4連敗でW杯前年を終える／ラグビー（サンケイスポーツ） - Yahoo!ニュース"
-    },
-    {
-      "id": 135,
-      "category": "Global",
-      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says - The New York Times",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxONk9TQmhIeENCZ2NTNVRVMzZiRWplQ3l0X0UxQmdER1U4UDUySFNuTmJRam5XUUxZZXhTbi1SLWZhbzJKODdlQ1ROcW9MUWR6YWZBdWtCbUptQ1ctS3owYjhqTW11S3d4ZndYUXprYS",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONk9TQmhIeENCZ2NTNVRVMzZiRWplQ3l0X0UxQmdER1U4UDUySFNuTmJRam5XUUxZZXhTbi1SLWZhbzJKODdlQ1ROcW9MUWR6YWZBdWtCbUptQ1ctS3owYjhqTW11S3d4ZndYUXprYS1McUEwTVpEYmgyYWgtUlZmMGlxM1FRcHBIenp2dk5pV2xXdTRsbmZjVk8wNHMwWnc1bkhVekh5QQ?oc=5",
-      "published_at": "Sat, 28 Nov 2026 15:18:21 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says - The New York Times"
-    },
-    {
-      "id": 129,
-      "category": "Global",
-      "title": "Sheikh Hasina's Planned Bangladesh Return Induces Fear, Unrest In Hometown - NDTV",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzJabFhicTV5TjRBUUpWR1VZLWhXWVVkZ1djbWhncmFHekV2bkxUbldKUnB3X0FNZENIUG5vZGpVREp0ekNoNEw2dlZFT2RfaWxvdDF0WjVYX2VvSFYzTVFEOF90S1lJZW0wQ0RDbD",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzJabFhicTV5TjRBUUpWR1VZLWhXWVVkZ1djbWhncmFHekV2bkxUbldKUnB3X0FNZENIUG5vZGpVREp0ekNoNEw2dlZFT2RfaWxvdDF0WjVYX2VvSFYzTVFEOF90S1lJZW0wQ0RDbDJBYW1BamI1SDBQOTNfa3ZXV3BSVkdZRjJQU21NSFpsM2dIQTlyZm5PUlBlczV6Q3pmcGlkUUVjR3c0OTNfWGo1SThWQdIBuwFBVV95cUxNYnJKdzRCUjRqWVdhUE9XT0ZiUjZIZmp4MHh1OWVSMzUxZ29LdDc0VGJGY2pwUHJzOWR4Ulo4VTNKZTgtTzQwajFkdXN1Tzh6eEdqMDAzeTdGamlMSm1FMVdYQ3hsRGN6XzlVWFB1eHZ5UWZMUXcyNkxybVhoLXNSdG5HcS1BeENDUHRERVZ4bDhOd0lKckhFV2x1YS1tRmc3eVdrN1JVdURUX0lOa2dtM096czRSWHgxZ0Y0?oc=5",
-      "published_at": "Sat, 28 Nov 2026 15:13:16 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Sheikh Hasina's Planned Bangladesh Return Induces Fear, Unrest In Hometown - NDTV"
-    },
-    {
-      "id": 192,
+      "id": 206,
       "category": "Global",
       "title": "Court rejects Argentina's bid to block Falklands oil drilling project - Sky News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFAxemtVMXhVekdQYjd6VjFJUVhpU1RoUTl5bzhpeDlQd2xFV1I3T2J3ZVUyREIxSFY4QjFSaDIxakNXdXU0Y2hwZ3hGMmp5ZHUyWnRELW5mdWU5ZjlqZUxhMnpxT1BUa2V0WXNrSD",
@@ -695,15 +1003,15 @@
       "translated_title": "Court rejects Argentina's bid to block Falklands oil drilling project - Sky News"
     },
     {
-      "id": 243,
+      "id": 247,
       "category": "News",
-      "title": "「ファイナルファンタジーXV」10周年（GAME Watch） - Yahoo!ニュース",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBYZkZLVEZnaHVWc0dlU2twZF9aOEFxTXdIWU55c1F5Tl85ZkxZSGVldXp5RmZFdW5OYXJnYjA0SVFxT2dtb2JET1pXdGtxWE9peXlldFJKd1NfbjhHdjNFNV9lamp4SlI0LUk0YUltYl",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYZkZLVEZnaHVWc0dlU2twZF9aOEFxTXdIWU55c1F5Tl85ZkxZSGVldXp5RmZFdW5OYXJnYjA0SVFxT2dtb2JET1pXdGtxWE9peXlldFJKd1NfbjhHdjNFNV9lamp4SlI0LUk0YUltYlNfa3JuX2NCMWNRTkM1OFk?oc=5",
-      "published_at": "Sat, 28 Nov 2026 15:00:00 GMT",
+      "title": "フィギュア GPファイナル進出者 女子3人 男子1人 ペア1組に - NHKニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1US2hUbkxrT3Z2MkpmbWtSOGUxckx0eGNyTldEMURWUkN3M1Y0a05leXhBUjZON0tXTVVSUEwxa3hmb1ZqQnNqTGxQa1NfWUVsNlF6V2hOWElVUFZSNG5V?oc=5\" target=",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1US2hUbkxrT3Z2MkpmbWtSOGUxckx0eGNyTldEMURWUkN3M1Y0a05leXhBUjZON0tXTVVSUEwxa3hmb1ZqQnNqTGxQa1NfWUVsNlF6V2hOWElVUFZSNG5V?oc=5",
+      "published_at": "Sat, 28 Nov 2026 14:59:00 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "「ファイナルファンタジーXV」10周年（GAME Watch） - Yahoo!ニュース"
+      "translated_title": "フィギュア GPファイナル進出者 女子3人 男子1人 ペア1組に - NHKニュース"
     },
     {
       "id": 225,
@@ -717,40 +1025,18 @@
       "translated_title": "第3子から1千万円給付案 街の声は - Yahoo!ニュース"
     },
     {
-      "id": 131,
+      "id": 144,
       "category": "Global",
-      "title": "Iran warns Iraq against siding with Trump as US tightens economic chokehold - New York Post",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2RqMDdETlU4NGtoTGZWYzg3MFc2a21DNWVucG9lZVBIY1NHVGFLWVBTMGRvQmlISGlyQW5LWmV4T2pwVGNaLWFjRWJVMDladGE5V1VSUWNEZWNUQWYtS01HbkR1ZEktc2FYWlE5Q0",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2RqMDdETlU4NGtoTGZWYzg3MFc2a21DNWVucG9lZVBIY1NHVGFLWVBTMGRvQmlISGlyQW5LWmV4T2pwVGNaLWFjRWJVMDladGE5V1VSUWNEZWNUQWYtS01HbkR1ZEktc2FYWlE5Q0lmWHVQZG83bGpDUWVkTlAtZ3ROSFJrZEZFTlBndXZqSldyZnFuYmdPRFY1UHItNDZvTWdEME1aU0J5Q0dkODJTVVluV2JrN2ZQRV9BcEdEcnJiYlpuSlE?oc=5",
-      "published_at": "Sat, 28 Nov 2026 14:45:00 GMT",
+      "title": "Student-Led Protest Against Government Turns Violent in Albania - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXk3ODRxbElZWi1pRGMyYkJoOGh6RXlRblFnS2gtOG9DYmhxamRoS2JicjJSdFRoQUFYT25aM0lUbmwyWGZRN3V4UjlMcDFkTnpZZlJkZWlJbkhQcWREM0J2S0JQcE5HSXItVFduaV",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXk3ODRxbElZWi1pRGMyYkJoOGh6RXlRblFnS2gtOG9DYmhxamRoS2JicjJSdFRoQUFYT25aM0lUbmwyWGZRN3V4UjlMcDFkTnpZZlJkZWlJbkhQcWREM0J2S0JQcE5HSXItVFduaVVsNFlYVXh3SGxiNnVlR0pkV2VTTzdVejNkbVVYMVh4VVdHUTh1b3o4OUlXWTNCSU0?oc=5",
+      "published_at": "Sat, 28 Nov 2026 14:37:06 GMT",
       "importance": 3,
       "source_name": "Google News World",
-      "translated_title": "Iran warns Iraq against siding with Trump as US tightens economic chokehold - New York Post"
+      "translated_title": "Student-Led Protest Against Government Turns Violent in Albania - U.S. News & World Report"
     },
     {
-      "id": 150,
-      "category": "Global",
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-      "published_at": "Sat, 28 Nov 2026 14:37:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe - The Guardian"
-    },
-    {
-      "id": 248,
-      "category": "News",
-      "title": "松田元太主演ドラマ『はだかんぼうたち』鯖崎（松田）と響子（大沢あかね）がついにキス!?禁断の四角関係は最終局面へ - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9OY29jTnliRWxsT09IX0oyUWhpbUtrWFhGVUc2TXJMTFBZM0lJOWMxMTd3SkpwbjRTM2plektrcGJtbU9wWmxCcjIwdzBNOExQWmhHU184YWJ6aG91aEZ2N291emRCSHA1ME",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OY29jTnliRWxsT09IX0oyUWhpbUtrWFhGVUc2TXJMTFBZM0lJOWMxMTd3SkpwbjRTM2plektrcGJtbU9wWmxCcjIwdzBNOExQWmhHU184YWJ6aG91aEZ2N291emRCSHA1MEJSV3pfWGJsSWpFbFd3d3hwUnRVWFU?oc=5",
-      "published_at": "Sat, 28 Nov 2026 14:30:27 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "松田元太主演ドラマ『はだかんぼうたち』鯖崎（松田）と響子（大沢あかね）がついにキス!?禁断の四角関係は最終局面へ - Yahoo!ニュース"
-    },
-    {
-      "id": 229,
+      "id": 222,
       "category": "News",
       "title": "千葉市|千葉東金道路で５台絡む事故、女性２人死亡…上り線中野ＩＣ―高田ＩＣ間が通行止め - 読売新聞",
       "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFR3hJbEpLajl5ZEtaRTJiVzdySG9OcG1LNVY3Qkc3NjlCS0JQZWMzNUhtdmNHdVVqNVppcXZCakk2dkNQZzNoVmFtU0pUR1R0eTBON0JkZXRhYzZCS2k0bjlrSUVQZw?oc=",
@@ -761,40 +1047,7 @@
       "translated_title": "千葉市|千葉東金道路で５台絡む事故、女性２人死亡…上り線中野ＩＣ―高田ＩＣ間が通行止め - 読売新聞"
     },
     {
-      "id": 153,
-      "category": "Global",
-      "title": "Pakistani leader and army chief speak to first astronaut aboard Chinese craft - WSLS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNcVhfNUR2dGZDVVJmZVRyNmtEdHFFLWh5VFdnVV9aa1o0OHFJMkl6eDRpc0laRnpsOHVaTjlwM19iV2JQdHQ1d1VRMzhvV1h3dVFaamFEMzVNaW5fZ19WQVpScnl2UjNWc29NMl9YZn",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcVhfNUR2dGZDVVJmZVRyNmtEdHFFLWh5VFdnVV9aa1o0OHFJMkl6eDRpc0laRnpsOHVaTjlwM19iV2JQdHQ1d1VRMzhvV1h3dVFaamFEMzVNaW5fZ19WQVpScnl2UjNWc29NMl9YZnBDUXhhRHRYNkNTRDVLaUhiVkVRS040YlpjWVg2VEJMSk96Yy1yakRxNzdkMmJTVDcwSk9oMzB0QlB5R2w3MG9UdVp6a2wwdDNJdXBqSFp3?oc=5",
-      "published_at": "Sat, 28 Nov 2026 14:06:45 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Pakistani leader and army chief speak to first astronaut aboard Chinese craft - WSLS"
-    },
-    {
-      "id": 138,
-      "category": "Global",
-      "title": "Pakistani leader and army chief speak to first astronaut aboard Chinese craft - Audacy",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQZlVyWkstQWF2XzhFTXpYQUFBdG5QU3F3dXV1VkkzNVdlN3JkWlhBeW41UENhMk0wam9UcXdSWk5IUEk4WEUzZmV4WTNCMk0xMzVkSnNrVndqdXVaVFdMdEdEWDQ5WnQtd0tEd1NkQ2",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZlVyWkstQWF2XzhFTXpYQUFBdG5QU3F3dXV1VkkzNVdlN3JkWlhBeW41UENhMk0wam9UcXdSWk5IUEk4WEUzZmV4WTNCMk0xMzVkSnNrVndqdXVaVFdMdEdEWDQ5WnQtd0tEd1NkQ2Nfak05ODVGUEtGLTBWbWRkRmtub2RYOEI1SEtUTlNVbldlZjhwN0IxanNGMEhKWVRHb200aVpOczFkenlMOTlDa0QyWi16N2ljX1o1eG5yTVVwOEpu?oc=5",
-      "published_at": "Sat, 28 Nov 2026 14:06:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Pakistani leader and army chief speak to first astronaut aboard Chinese craft - Audacy"
-    },
-    {
-      "id": 224,
-      "category": "News",
-      "title": "【続報】数日前、宮城・大河原の容疑者宅に神奈川県警パトカー7,8台＜宮城・七ケ宿に2遺体＞ - 河北新報オンライン",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQzlUdF9sSGVHWDFxX25oeU84NUx0cDBZUlQxdkN0d2I0VUtPOXF1MHJ5am1iZUpWZHZWYUpUUFZnY045YjlNMzltZ29xTE1OY3JnckVSTENWNkU?oc=5\" target=\"_blank\">【続報】",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQzlUdF9sSGVHWDFxX25oeU84NUx0cDBZUlQxdkN0d2I0VUtPOXF1MHJ5am1iZUpWZHZWYUpUUFZnY045YjlNMzltZ29xTE1OY3JnckVSTENWNkU?oc=5",
-      "published_at": "Sat, 28 Nov 2026 14:04:40 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "【続報】数日前、宮城・大河原の容疑者宅に神奈川県警パトカー7,8台＜宮城・七ケ宿に2遺体＞ - 河北新報オンライン"
-    },
-    {
-      "id": 101,
+      "id": 103,
       "category": "Product",
       "title": "頭に乗せるの、もう卒業。磁力でどこでも“メガネ置き場”が作れる999円グッズ",
       "summary": "YIBOOOM「メガネホルダー」は、強力なネオジム磁石で服の好きな場所にメガネを固定できる便利グッズ。前かがみでも落下を気にせずメガネを掛けておけます。",
@@ -805,7 +1058,7 @@
       "translated_title": "頭に乗せるの、もう卒業。磁力でどこでも“メガネ置き場”が作れる999円グッズ"
     },
     {
-      "id": 3,
+      "id": 5,
       "category": "AI/IT",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
@@ -816,18 +1069,18 @@
       "translated_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
     },
     {
-      "id": 122,
-      "category": "Global",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbDVaMF8tMXpUaVJOTjZqLXFxbmkzNnVsM19uc1ZyTFRrdTdXMTIwVXUzRVp3Mlpod3V2NDhtbHlpTm5vTXhGcDBWemFpeTNValVKaXV1Q0FoeVU?oc=5\" target=\"_blank\">Arge",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbDVaMF8tMXpUaVJOTjZqLXFxbmkzNnVsM19uc1ZyTFRrdTdXMTIwVXUzRVp3Mlpod3V2NDhtbHlpTm5vTXhGcDBWemFpeTNValVKaXV1Q0FoeVU?oc=5",
-      "published_at": "Sat, 28 Nov 2026 13:36:36 GMT",
+      "id": 226,
+      "category": "News",
+      "title": "政党収入 グッズ販売で数千万円も - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wbmZNLVY5YkxNa0I1Rm1BekplbGdHMTBRQWctWVItTjlhUUlFbXlpd3U2Q2k0MnBEVEZHNDlLOVYzOXZoN1QwS3lVRFdYR2Vs?oc=5\" target=\"_blank\">政党収入 グッズ販売で",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wbmZNLVY5YkxNa0I1Rm1BekplbGdHMTBRQWctWVItTjlhUUlFbXlpd3U2Q2k0MnBEVEZHNDlLOVYzOXZoN1QwS3lVRFdYR2Vs?oc=5",
+      "published_at": "Sat, 28 Nov 2026 13:49:15 GMT",
       "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Argentina's bid to stop Falklands oil drilling rejected - BBC"
+      "source_name": "Google News JP",
+      "translated_title": "政党収入 グッズ販売で数千万円も - Yahoo!ニュース"
     },
     {
-      "id": 102,
+      "id": 104,
       "category": "Product",
       "title": "ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです",
       "summary": "Apple Watch Ultra 4へ乗り換えた筆者が購入した、税込3万3,800円の純正バンド「チタニウムミラネーゼループ」の使用感。Sサイズの重さ30gという軽さと通気性の高さに加え、細かなサイズ調整ができる実用性をレビューする。",
@@ -838,7 +1091,7 @@
       "translated_title": "ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです"
     },
     {
-      "id": 103,
+      "id": 105,
       "category": "Product",
       "title": "充電ストレスを軽減。ケーブルを「マグネット化」する手があった",
       "summary": "CIOの変換アダプタで、USB-Cケーブルをマグネット式に。L字設計で抜き差しやすく、スマホやPC周りもスッキリ整えたい人にピッタリ。",
@@ -847,273 +1100,20 @@
       "importance": 1,
       "source_name": "Gizmodo JP",
       "translated_title": "充電ストレスを軽減。ケーブルを「マグネット化」する手があった"
-    },
-    {
-      "id": 194,
-      "category": "Global",
-      "title": "Kihara visits site of abductions by N.Korea | NHK WORLD-JAPAN News - NHKニュース",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RN0xtTUExWTZMNFRNWmlRQmlqVzd0Y3gyel9GRE1lWEplZm5ub3FXUm9XOWRsNzg3YVA3d042enA1LVNaU0dRSGhadjdlckd2Rlh1bjBJNkhrQW9QZk9xRmZkTQ?oc=5\" target=\"_",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RN0xtTUExWTZMNFRNWmlRQmlqVzd0Y3gyel9GRE1lWEplZm5ub3FXUm9XOWRsNzg3YVA3d042enA1LVNaU0dRSGhadjdlckd2Rlh1bjBJNkhrQW9QZk9xRmZkTQ?oc=5",
-      "published_at": "Sat, 28 Nov 2026 13:11:57 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Kihara visits site of abductions by N.Korea | NHK WORLD-JAPAN News - NHKニュース"
-    },
-    {
-      "id": 146,
-      "category": "Global",
-      "title": "Israeli Regime Forces Kill Palestinian, Target Displaced Families across Gaza - Tasnim",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeE9jMVQ1bTF6eGdCWWlvTXJ2MVBSajBsMm8teGlQeEE5cXQzYVBJbWJwaGZEcWh2al82YS1FNUkxdHV3U2t1c1ppUF9jdUtaSFVQczVySm9tTDJWTDhOV2h4akpoeWg3RlFqcGgxS3",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeE9jMVQ1bTF6eGdCWWlvTXJ2MVBSajBsMm8teGlQeEE5cXQzYVBJbWJwaGZEcWh2al82YS1FNUkxdHV3U2t1c1ppUF9jdUtaSFVQczVySm9tTDJWTDhOV2h4akpoeWg3RlFqcGgxS3p1d3kzdFVFYzVrUHdKMXdaMEtIdmVSLXJodm1xdjZaZ2NVUHYxT2s0aEo4YW1IZE5HLTFISlczOWNUMFEyU2JCTldyYTk1amRQR0NHay1DcTlIV2Q3c20xTtIBzgFBVV95cUxQdjE4eDJPVm1iMVF2SURZX3BtVHdOMkltT0s3VV9BU01IOENxbno1NzdiV2NteGFrYlBOemZNT29uUXpBNlFHWjdYY25FOHRqSHFtc2hRNFIyMHBYUjg1dmM4SVFlVE01eGtiWXhCaDlnVjRfdFNRNEhCMVRPajRTMjRFcTYtd0ktLXM2V2hybDdXLW56d2xZYTV1UnpZdzJXdmVRU2k4WDBORTZIQkVDbmFmamxkelpkeUJEN1dLaDdaQ0xxcHhyOW1GdUp0QQ?oc=5",
-      "published_at": "Sat, 28 Nov 2026 13:09:32 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Israeli Regime Forces Kill Palestinian, Target Displaced Families across Gaza - Tasnim"
-    },
-    {
-      "id": 166,
-      "category": "Global",
-      "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones - KSAT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTVSV0VIU3NJTFpXT3FzamY1QzZ6OVdrM1Vvbm9vbUhGVUVkS0xBU3F0OVh6UG02Z1hIbFJ3SUoyWi1WRDllRGpxUGhxcW5aMXduNzFyQkNJWkRWajUzc2pVSG11Q1RaOFBVWDJNc0",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTVSV0VIU3NJTFpXT3FzamY1QzZ6OVdrM1Vvbm9vbUhGVUVkS0xBU3F0OVh6UG02Z1hIbFJ3SUoyWi1WRDllRGpxUGhxcW5aMXduNzFyQkNJWkRWajUzc2pVSG11Q1RaOFBVWDJNc0NyclpCcXI2VmRuOGh3eUlpelJYbnpELUlTa2h3WWFCUENTMEFhTG0xMlhmSC1HVVpUcEgzXzJDUnVrV0d6Q3VLYlpTRURtY1hhbFpaTnhwMjFqWGM5aG5NMF9R?oc=5",
-      "published_at": "Sat, 28 Nov 2026 13:00:23 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones - KSAT"
-    },
-    {
-      "id": 104,
-      "category": "Product",
-      "title": "【動画追加】「Nape Pro」はDJもできます。DJ機材専門店・OTAIRECORDに売り込んできた【設定ファイル公開】",
-      "summary": "「Nape Pro」をDJ機材専門店ORAIRECORDに持ち込み、DJコントローラーとしてプレイを実演。はたして、ORAIRECORD ようすけさんの反応は？",
-      "url": "https://www.gizmodo.jp/article/nape-pro-se-dj/",
-      "published_at": "Sat, 28 Nov 2026 13:00:00 GMT",
-      "importance": 3,
-      "source_name": "Gizmodo JP",
-      "translated_title": "【動画追加】「Nape Pro」はDJもできます。DJ機材専門店・OTAIRECORDに売り込んできた【設定ファイル公開】"
-    },
-    {
-      "id": 152,
-      "category": "Global",
-      "title": "Who are boxing's world heavyweight champions? - DAZN",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTFrX3NfNU5IRVc3cDNfQVJubzN5R0pLYjdteHBHMjU2RmdxenJnRklwTnFZcEpfdXo3dURORHVDLXJMbENkTjlWTGFFLUtWNWdTaWdWOTdyT0tlOEtxTWUtODRXZDkzb21EV3IxVV",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTFrX3NfNU5IRVc3cDNfQVJubzN5R0pLYjdteHBHMjU2RmdxenJnRklwTnFZcEpfdXo3dURORHVDLXJMbENkTjlWTGFFLUtWNWdTaWdWOTdyT0tlOEtxTWUtODRXZDkzb21EV3IxVVpfUV9ROTFDdUpRQjJHMU1VN0s5aEFUWTNYeGlUQ2I1QWFmZk1ndXdsbHZNekxfeTZpbEVjMGp3MGUtUGlFdEdVMWxoLVFPZw?oc=5",
-      "published_at": "Sat, 28 Nov 2026 13:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Who are boxing's world heavyweight champions? - DAZN"
-    },
-    {
-      "id": 247,
-      "category": "News",
-      "title": "「アベンジャーズ ドゥームズデイ」、全米で12月の記録を塗り替える勢い（映画.com） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE42NDU2Rjk2SGFQcXM1MUlWdnRpTzBWX1N2cE12TlhpYUVEOHpjemU5OVpPQ1VMVmNKSFlVejNrS1ZHMG1CME12TlB6TzcwdER4MHhYZEhDRHk3dEVRa213WjlELU9NcW02Rm",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42NDU2Rjk2SGFQcXM1MUlWdnRpTzBWX1N2cE12TlhpYUVEOHpjemU5OVpPQ1VMVmNKSFlVejNrS1ZHMG1CME12TlB6TzcwdER4MHhYZEhDRHk3dEVRa213WjlELU9NcW02RmFxdVVPWXFrMHlHZmJ4eWxMQWJhTDA?oc=5",
-      "published_at": "Sat, 28 Nov 2026 13:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "「アベンジャーズ ドゥームズデイ」、全米で12月の記録を塗り替える勢い（映画.com） - Yahoo!ニュース"
-    },
-    {
-      "id": 136,
-      "category": "Global",
-      "title": "Bethlehem Businesses Hopeful Tourism Will Return This Christmas - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXptOXFsc2xLYlA5a2tQa3UyQVpDTldDVHRGRDB6aGZPSTJibHgteU1iWXo1LVR0YVlxdjlvMkVxVnVzUDRXeXpObm04SVhUajFoSzBObUdNUllWSWxJTHdtUnVsR0hJLU9LYW80b0",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXptOXFsc2xLYlA5a2tQa3UyQVpDTldDVHRGRDB6aGZPSTJibHgteU1iWXo1LVR0YVlxdjlvMkVxVnVzUDRXeXpObm04SVhUajFoSzBObUdNUllWSWxJTHdtUnVsR0hJLU9LYW80b0JzN3VkRGx3cTRxd0RqMmlUbTJUT1FScF9BbUtpUndhWnQ2em1iTW9FWWR0cDgxYmxvYVZfWG5VcXM0WFdPX0lwdEZVVTlOeWVa?oc=5",
-      "published_at": "Sat, 28 Nov 2026 12:53:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Bethlehem Businesses Hopeful Tourism Will Return This Christmas - U.S. News & World Report"
-    },
-    {
-      "id": 157,
-      "category": "Global",
-      "title": "MSF Charity Condemns Israeli Strike That Killed Two Staff Outside Gaza Clinic - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQamhSLTJvd1FlX3p6ZERVdmZMUlhtZkNVOXk0ak1qNUZSckxtaExDUFNQaXNxRUduS2FqMjgxU0xHOGtKRWxRQnE5VzNUU00zajZzd3RaN21GelV0WEhoZkctV2tIMHRHdjFjQ2Zpdz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamhSLTJvd1FlX3p6ZERVdmZMUlhtZkNVOXk0ak1qNUZSckxtaExDUFNQaXNxRUduS2FqMjgxU0xHOGtKRWxRQnE5VzNUU00zajZzd3RaN21GelV0WEhoZkctV2tIMHRHdjFjQ2ZpdzNZQXBVT0lTLVJIbHVnR0FfU19rQ0ZmdERHVmRNcDNCa29iM0tFcjZJSkdnRmxHMXQtaTljRl9BYXhVc0VfNm1welhMLWc?oc=5",
-      "published_at": "Sat, 28 Nov 2026 12:48:50 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "MSF Charity Condemns Israeli Strike That Killed Two Staff Outside Gaza Clinic - U.S. News & World Report"
-    },
-    {
-      "id": 193,
-      "category": "Global",
-      "title": "Nepal name squad for Cricket World Cup Qualifier Playoff - ICC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnctUEFURzFBZlQwV2hSOFAtZ1ZrSTJXZ0YyRmVELUt0Y0NsZnRMTGEwOTJHV2xfbERZVi1QOHlDbXJjb2NwLXJLeGJhdW9vcDJSeWZqWEpsbHZLbjQ1cmxxY1FnZ1FibVo4ZWJIOV",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnctUEFURzFBZlQwV2hSOFAtZ1ZrSTJXZ0YyRmVELUt0Y0NsZnRMTGEwOTJHV2xfbERZVi1QOHlDbXJjb2NwLXJLeGJhdW9vcDJSeWZqWEpsbHZLbjQ1cmxxY1FnZ1FibVo4ZWJIOVhCTGtwbGxrczE5QTFOdW9HU28wMUdDYmFOakpibVh3S19jZ0E3THFGRk52ODhkTzRXN2NhMndFa3ZBendEb3dyNUw1bVhVdG0wTXUtRThnVS0yMy1WY21J?oc=5",
-      "published_at": "Sat, 28 Nov 2026 12:41:52 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Nepal name squad for Cricket World Cup Qualifier Playoff - ICC"
-    },
-    {
-      "id": 191,
-      "category": "Global",
-      "title": "Israeli strike killed two MSF workers in Gaza, charity says - Sky News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPalcySG5PbUR1bkhhNjFMd3FadXRiRzQzLXk3dzhqYkxaeTBOSXR2cUE2M3hMTXE4dG5lYmxKSFRSSGVLanNjLVZ2dWV3VnR4LWVJVjJmbHNicGlNaTFNbEVtRV9RRE4teW1EdXlsZ0",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPalcySG5PbUR1bkhhNjFMd3FadXRiRzQzLXk3dzhqYkxaeTBOSXR2cUE2M3hMTXE4dG5lYmxKSFRSSGVLanNjLVZ2dWV3VnR4LWVJVjJmbHNicGlNaTFNbEVtRV9RRE4teW1EdXlsZ0Y5VXZhcmdoaE9KZXVuajdrclQ3Z05GcXlONDF1R25LWjFJTS11bEFGblpQbThJM0R6SEhDMjRBZHJBQQ?oc=5",
-      "published_at": "Sat, 28 Nov 2026 12:37:34 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Israeli strike killed two MSF workers in Gaza, charity says - Sky News"
-    },
-    {
-      "id": 180,
-      "category": "Global",
-      "title": "Keep Russia-Ukraine war out of the Mediterranean, Italy's Giorgia Meloni tells Volodymyr Zelenskyy - Sky News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTdFMWRST0lmRXNZeHFHSklNX2RJSnpwNy1LdGJBOE5STXlaOWxubnJoTFpMaUNuLVpoNGJVbUh3OEVMQU1UWHpFTFhNZGxmVmtNR1U2YzhNQWFmNVB0SXhQOW5BSkN1UGI3b0xsUV",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTdFMWRST0lmRXNZeHFHSklNX2RJSnpwNy1LdGJBOE5STXlaOWxubnJoTFpMaUNuLVpoNGJVbUh3OEVMQU1UWHpFTFhNZGxmVmtNR1U2YzhNQWFmNVB0SXhQOW5BSkN1UGI3b0xsUVBHU0hSQWFoTC1seHc1SnkyQjVLX0EtMWxYbmFhR1BMdXZOa3FCdjV3LUM2SnpaYk55VXBsQ1lJMkE4R0JIYWZBYXdDQlhTYzVBdzY5b21NQmRSNC1KcXVxRklBek4?oc=5",
-      "published_at": "Sat, 28 Nov 2026 12:20:42 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Keep Russia-Ukraine war out of the Mediterranean, Italy's Giorgia Meloni tells Volodymyr Zelenskyy - Sky News"
-    },
-    {
-      "id": 151,
-      "category": "Global",
-      "title": "Indian Police Disperse Protest Outside Meta Offices With Water Cannon - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTZrZ3ZXY1VGbGhTTG5INTIxQ3pZdFkzVnpORGNXODRiSTBSbzFYa3lGV3hmXzlHRk1iRmVfaDcyZ1c4d2hSU3BaUjF4cWhEa2xLeFFBZ2tqdGxyVlRSVm1jVjBwM1ROdGJyMzRuUT",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTZrZ3ZXY1VGbGhTTG5INTIxQ3pZdFkzVnpORGNXODRiSTBSbzFYa3lGV3hmXzlHRk1iRmVfaDcyZ1c4d2hSU3BaUjF4cWhEa2xLeFFBZ2tqdGxyVlRSVm1jVjBwM1ROdGJyMzRuUTdYQlp6OEJVbGlaZEZmU2lZUW9hUDVtQWlwSFRxM2MyeHBHaEEwSjBlTkd1NWgzT3FBSGlnYWkyZ2VtUF9vYkpCcmNLSmR5YnZybHZmT3VfN2U?oc=5",
-      "published_at": "Sat, 28 Nov 2026 12:20:25 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Indian Police Disperse Protest Outside Meta Offices With Water Cannon - U.S. News & World Report"
-    },
-    {
-      "id": 105,
-      "category": "Product",
-      "title": "トランプ氏の投稿を「数ミリ秒はやく読む権利」が売れているらしい。月額最大1600万円",
-      "summary": "トランプ・メディア・アンド・テクノロジー・グループは、トランプ氏の投稿を数ミリ秒早く読める先行アクセス権を月額6万〜10万ドルで販売し、サブスク収入を伸ばしている。",
-      "url": "https://www.gizmodo.jp/article/2611-trumps-social-media-early-access-api/",
-      "published_at": "Sat, 28 Nov 2026 12:00:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "トランプ氏の投稿を「数ミリ秒はやく読む権利」が売れているらしい。月額最大1600万円"
-    },
-    {
-      "id": 231,
-      "category": "News",
-      "title": "「ゆっくり休める」家失った農家にトレーラーハウス 熊本地震4カ月 - 朝日新聞",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZGNDX2NlbHRrREhRR3dHWmVLbnIxdWVUdUdlc1E5RGV6VmN3Z3hESmEtUmlPWlZKYnk1NUNKeGVrSmlUTU5yWkZGQ3pqVERvcWpVaHB0SEhULURud29GRlJlWm1rOW8?oc",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZGNDX2NlbHRrREhRR3dHWmVLbnIxdWVUdUdlc1E5RGV6VmN3Z3hESmEtUmlPWlZKYnk1NUNKeGVrSmlUTU5yWkZGQ3pqVERvcWpVaHB0SEhULURud29GRlJlWm1rOW8?oc=5",
-      "published_at": "Sat, 28 Nov 2026 12:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "「ゆっくり休める」家失った農家にトレーラーハウス 熊本地震4カ月 - 朝日新聞"
-    },
-    {
-      "id": 106,
-      "category": "Product",
-      "title": "情報漏洩はスパコンにも…。世界ランク1位は中国のまま、9位の富岳は停止中で、切ない",
-      "summary": "11月16日発表のスパコン世界ランキングで日本の富岳が9位を維持した一方、公開ページの脆弱性を突いた不正アクセスにより、利用者4597人分の情報流出の可能性が判明した。",
-      "url": "https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/",
-      "published_at": "Sat, 28 Nov 2026 11:30:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "情報漏洩はスパコンにも…。世界ランク1位は中国のまま、9位の富岳は停止中で、切ない"
-    },
-    {
-      "id": 165,
-      "category": "Global",
-      "title": "Analysis-Bukele Wins Fans but Few Results a Month Into El Salvador's Deployment to Haiti - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX1V1d2JySzVGYk9mTXVOZEZEQmFFci1oaTlDTmw0cVJ6Q3hpSjdKdkNqaVJuSHR3M2stSnJtYzJOWktxM0tLU0VzdjYzNWpSckNydEJJeGJKNkV4VHdqUUJxSWk5aC05X3FDTXVNWH",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX1V1d2JySzVGYk9mTXVOZEZEQmFFci1oaTlDTmw0cVJ6Q3hpSjdKdkNqaVJuSHR3M2stSnJtYzJOWktxM0tLU0VzdjYzNWpSckNydEJJeGJKNkV4VHdqUUJxSWk5aC05X3FDTXVNWHl0dEVMSkZoWnJQX3UxeC1XaGNpN0V2dm9rTjZ3QUYwOFJIWXdCc2otcFVTWVMzNWdXMkU4RmJpYUFFMy1kQzQzS2pFRHFkblJOeHVETnFxMDl2dF9RSno4eGdYLTBaVTU0RWFfZmdaNEU?oc=5",
-      "published_at": "Sat, 28 Nov 2026 11:04:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Analysis-Bukele Wins Fans but Few Results a Month Into El Salvador's Deployment to Haiti - U.S. News & World Report"
-    },
-    {
-      "id": 239,
-      "category": "News",
-      "title": "米オープンAI、アップル側を反訴（時事通信） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBYUnMxV3N6YjNYV09DOUJfYXJXeko2dWFmaWgzZ1dUMWY3VXpZRmM1X05ZM05ZN3BBcFJMMlRIR3BkYU1weEpMWXB5WXFGMktwQ2M1dmN5UGNxZTFLeVJ4VnBKNzk3eXFRUW",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYUnMxV3N6YjNYV09DOUJfYXJXeko2dWFmaWgzZ1dUMWY3VXpZRmM1X05ZM05ZN3BBcFJMMlRIR3BkYU1weEpMWXB5WXFGMktwQ2M1dmN5UGNxZTFLeVJ4VnBKNzk3eXFRUWx2d3lpQ2l4clc1ZUF0b0Q3aFJKeDg?oc=5",
-      "published_at": "Sat, 28 Nov 2026 11:00:25 GMT",
-      "importance": 3,
-      "source_name": "Google News JP",
-      "translated_title": "米オープンAI、アップル側を反訴（時事通信） - Yahoo!ニュース"
-    },
-    {
-      "id": 107,
-      "category": "Product",
-      "title": "頑丈すぎて捨てられない風力ブレード、一瞬で2000℃に加熱してグラフェンに変える研究",
-      "summary": "学術誌Chem Circularityに掲載された清華大学の研究で、風力発電の使用済みブレードをフラッシュジュール加熱により炭化ケイ素とグラフェンに分解する手法が示された。樹脂に微量を加えることで剛性や強度が向上し、処理コスト削減と利益創出につながる可能性が示されている。",
-      "url": "https://www.gizmodo.jp/article/2611-wind-turbine-blade-recycling-graphene/",
-      "published_at": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "頑丈すぎて捨てられない風力ブレード、一瞬で2000℃に加熱してグラフェンに変える研究"
-    },
-    {
-      "id": 155,
-      "category": "Global",
-      "title": "Olympic gold medallist finally becomes world champion at second attempt - DAZN",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQVDVlZElpOEtxR0VXVDRPSDFILTI5M1d4WEU3Z0xLWEFqekdWWTI3SE9tRW5kZmV1bDRVZmZreFloMklWeWdKYnZkZEVESG1ZV2JrVjB0QlVrVzhIYXBrT3QxeXFHNHdNNEJWNHVsR0",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVDVlZElpOEtxR0VXVDRPSDFILTI5M1d4WEU3Z0xLWEFqekdWWTI3SE9tRW5kZmV1bDRVZmZreFloMklWeWdKYnZkZEVESG1ZV2JrVjB0QlVrVzhIYXBrT3QxeXFHNHdNNEJWNHVsR0s5RHRCLXZEdkc4cHNWSG13dmJlRTNVWUlPR3R1TzN2bGMtT19sdldZSFVKaGRfQWx2TGxSMWlndS1UeHA4OWhVTXM4RW1qa29TMUtLQw?oc=5",
-      "published_at": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Olympic gold medallist finally becomes world champion at second attempt - DAZN"
-    },
-    {
-      "id": 249,
-      "category": "News",
-      "title": "千葉百音２位、ＧＰファイナル進出へ…フィギュアＮＨＫ杯フリー - 読売新聞",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFAwOG85em1yM05ZUElIUzVuZmZyQ1ROZzdjNGpyMUozU1RlVi1rZkxwZU5oWmRJdWF3N2NJUWNmYW9hUUZabkdIdGpVdTFocXhMZWZFY204Tkp5SWIzVWRJbmp5a2YtM0JPWk",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwOG85em1yM05ZUElIUzVuZmZyQ1ROZzdjNGpyMUozU1RlVi1rZkxwZU5oWmRJdWF3N2NJUWNmYW9hUUZabkdIdGpVdTFocXhMZWZFY204Tkp5SWIzVWRJbmp5a2YtM0JPWkhNdQ?oc=5",
-      "published_at": "Sat, 28 Nov 2026 10:47:00 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "千葉百音２位、ＧＰファイナル進出へ…フィギュアＮＨＫ杯フリー - 読売新聞"
-    },
-    {
-      "id": 241,
-      "category": "News",
-      "title": "スマホの覗き見や落下対策、今のままで大丈夫？ ホコリを自動除去するフィルムや多機能ケースがブラックフライデーの対象に！ - DXマガジン",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HZ0QwQlJ4NHlOV3RsTXVULWJydmczdVN3amlBc0paY0RPRWxaNXdxaUhRV3lwdGU5WnNVeHlIT3BKODJWUnQ2V0YyMWtCWWVLLXc?oc=5\" target=\"_blank\">スマホの覗き見や",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HZ0QwQlJ4NHlOV3RsTXVULWJydmczdVN3amlBc0paY0RPRWxaNXdxaUhRV3lwdGU5WnNVeHlIT3BKODJWUnQ2V0YyMWtCWWVLLXc?oc=5",
-      "published_at": "Sat, 28 Nov 2026 10:32:22 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "スマホの覗き見や落下対策、今のままで大丈夫？ ホコリを自動除去するフィルムや多機能ケースがブラックフライデーの対象に！ - DXマガジン"
-    },
-    {
-      "id": 108,
-      "category": "Product",
-      "title": "ポルシェの伝説的レーシングカーがフルEVで復活。公道は走れないのに1,450万円…",
-      "summary": "ポルシェの伝説的レーシングカー550スパイダーが、原寸の80%スケールとなる全長2.9mの完全電動モデル「ポルシェ 550 J」として復活する。英国ヘドリー・スタジオが限定250台を生産し、基本価格は6万9500ポンド約1450万円から。なお公道走行は不可で私有地のみとなる。",
-      "url": "https://www.gizmodo.jp/article/porsche-550-j_ev_reboot/",
-      "published_at": "Sat, 28 Nov 2026 10:30:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "ポルシェの伝説的レーシングカーがフルEVで復活。公道は走れないのに1,450万円…"
-    },
-    {
-      "id": 109,
-      "category": "Product",
-      "title": "『ドラクエモンスターズ4』がいよいよ来週発売、事前購入ならちょっと安いぞ",
-      "summary": "12月3日発売のSwitch 2版『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』が、Amazonブラックフライデー先行セールで14%オフの7,309円（税込）で予約受付中です。",
-      "url": "https://www.gizmodo.jp/article/2611-dqm4-bianca-flora-switch2-sale/",
-      "published_at": "Sat, 28 Nov 2026 10:15:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "『ドラクエモンスターズ4』がいよいよ来週発売、事前購入ならちょっと安いぞ"
     }
   ],
   "trends": [
     "news",
     "world",
-    "report",
     "ニュ",
-    "says",
     "yahoo",
+    "report",
+    "nhk",
     "robot",
+    "cup",
     "sky",
-    "israeli",
-    "gaza",
+    "killed",
     "plan",
-    "may"
+    "says"
   ]
 }
