@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-29T15:10:24.793141",
+  "last_updated": "2026-11-29T22:31:00.832203",
   "items": [
     {
-      "id": 12,
+      "id": 20,
       "category": "AI/IT",
       "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
       "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
@@ -11,94 +11,6 @@
       "importance": 1,
       "source_name": "TechCrunch",
       "translated_title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks"
-    },
-    {
-      "id": 13,
-      "category": "AI/IT",
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "published_at": "Wed, 25 Nov 2026 20:56:44 +0000",
-      "importance": 3,
-      "source_name": "TechCrunch",
-      "translated_title": "FCC approves SpaceX plan to put AI data centers in space"
-    },
-    {
-      "id": 14,
-      "category": "AI/IT",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "published_at": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "importance": 5,
-      "source_name": "TechCrunch",
-      "translated_title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work"
-    },
-    {
-      "id": 15,
-      "category": "AI/IT",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "published_at": "Wed, 25 Nov 2026 19:54:57 +0000",
-      "importance": 1,
-      "source_name": "TechCrunch",
-      "translated_title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it"
-    },
-    {
-      "id": 16,
-      "category": "AI/IT",
-      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-      "summary": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
-      "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-      "published_at": "Wed, 25 Nov 2026 19:54:32 +0000",
-      "importance": 1,
-      "source_name": "TechCrunch",
-      "translated_title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America"
-    },
-    {
-      "id": 17,
-      "category": "AI/IT",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "published_at": "Wed, 25 Nov 2026 19:44:24 +0000",
-      "importance": 3,
-      "source_name": "TechCrunch",
-      "translated_title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’"
-    },
-    {
-      "id": 18,
-      "category": "AI/IT",
-      "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-      "summary": "The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers.",
-      "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
-      "published_at": "Wed, 25 Nov 2026 18:49:52 +0000",
-      "importance": 3,
-      "source_name": "TechCrunch",
-      "translated_title": "1Password said hackers broke into its internal systems, but customer passwords are safe"
-    },
-    {
-      "id": 19,
-      "category": "AI/IT",
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional develop",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "published_at": "Wed, 25 Nov 2026 18:11:46 +0000",
-      "importance": 3,
-      "source_name": "TechCrunch",
-      "translated_title": "Want to buy your kid an AI toy this Christmas? Not in New York"
-    },
-    {
-      "id": 20,
-      "category": "AI/IT",
-      "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
-      "summary": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the difference.",
-      "url": "https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/",
-      "published_at": "Wed, 25 Nov 2026 17:36:51 +0000",
-      "importance": 1,
-      "source_name": "TechCrunch",
-      "translated_title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers"
     },
     {
       "id": 21,
@@ -110,17 +22,6 @@
       "importance": 3,
       "source_name": "IEEE Robotics",
       "translated_title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage"
-    },
-    {
-      "id": 212,
-      "category": "Global",
-      "title": "As U.S. Infrastructure Crumbles, ABC’s ‘World News Tonight’ Posts Highest Week-Long Daily Ratings Since COVID - Variety",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0xaaW5mY0p6Zy1NTWtXZGZoOGUwc1A0TFFsZmJwcjluWmdsTEM3RnpPcVUySkhnVF8tUW5qRlQ4blRiQnhHRE1OOEZtZkM2YlZrR3FhZE5NUW9GeV9wMThuNndkMmJKVWRWeUdPU2",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0xaaW5mY0p6Zy1NTWtXZGZoOGUwc1A0TFFsZmJwcjluWmdsTEM3RnpPcVUySkhnVF8tUW5qRlQ4blRiQnhHRE1OOEZtZkM2YlZrR3FhZE5NUW9GeV9wMThuNndkMmJKVWRWeUdPU2NjVWk2M0NIUTQxTnFGRDUzaFpYaXE5dTJVT2c3VWN2MEwzV0d0OHJr?oc=5",
-      "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "As U.S. Infrastructure Crumbles, ABC’s ‘World News Tonight’ Posts Highest Week-Long Daily Ratings Since COVID - Variety"
     },
     {
       "id": 46,
@@ -178,7 +79,7 @@
       "translated_title": "Barbara Mazzolai Wants to Build a New Field of Robotics"
     },
     {
-      "id": 156,
+      "id": 158,
       "category": "Global",
       "title": "World News in Brief: Ebola cases double in DR Congo, chemical exposure starts before birth, Türk concern over EU-Rwanda transfer plan - UN News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BTWZTYmx4RTFoNDhITjEyN3k1VUwyQ0xWN0c1eUh4Qk5TRlFodS1obi0zVk8xQ1YydmpTTVRxcE82Qm5lc0Q3VVVUcVZ0UG9UUlRTcElucw?oc=5\" target=\"_blank\">World New",
@@ -222,7 +123,7 @@
       "translated_title": "World News in Brief: Ending cholera by 2030 ‘within reach’, Haiti displacement and hunger, US human rights review rescheduled | UN News - UN News"
     },
     {
-      "id": 217,
+      "id": 213,
       "category": "Global",
       "title": "World News in Brief: Children killed in Myanmar strike, new violence flares in Mozambique, an Internet affordability milestone - UN News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIU0ZpRDZXWVpLbUVUVFNLbmFSdGFUa3o2Ymo2MElKc2ItSmZ2dG1BRU41Wm5rYU9fWE5xcG0zLW9IOF9MMU5rR3RsS1FZYjduQjVwdTlSVQ?oc=5\" target=\"_blank\">World New",
@@ -233,7 +134,7 @@
       "translated_title": "World News in Brief: Children killed in Myanmar strike, new violence flares in Mozambique, an Internet affordability milestone - UN News"
     },
     {
-      "id": 7,
+      "id": 15,
       "category": "AI/IT",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
@@ -244,7 +145,7 @@
       "translated_title": "Nvidia hits pause on chip shipments to Southeast Asia"
     },
     {
-      "id": 8,
+      "id": 16,
       "category": "AI/IT",
       "title": "Is Alice Huang a spy or not?",
       "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
@@ -255,7 +156,7 @@
       "translated_title": "Is Alice Huang a spy or not?"
     },
     {
-      "id": 9,
+      "id": 17,
       "category": "AI/IT",
       "title": "X finally gets parental controls after 20 years",
       "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
@@ -266,7 +167,7 @@
       "translated_title": "X finally gets parental controls after 20 years"
     },
     {
-      "id": 10,
+      "id": 18,
       "category": "AI/IT",
       "title": "A month with the iPhone Duo has changed how I use my phone",
       "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
@@ -277,7 +178,7 @@
       "translated_title": "A month with the iPhone Duo has changed how I use my phone"
     },
     {
-      "id": 11,
+      "id": 19,
       "category": "AI/IT",
       "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
       "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
@@ -297,17 +198,6 @@
       "importance": 3,
       "source_name": "IEEE Robotics",
       "translated_title": "Mexican EPICS in IEEE Team Builds Portable Educational Platform"
-    },
-    {
-      "id": 197,
-      "category": "Global",
-      "title": "US test reactor cleared for operations - World Nuclear News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOUnFsMkRXSzFMd3g1VndhSzE2NzgydHhPRVBRRXRhQ2RxOUhZWFZmUkFtWkYtSHZNLWVHemtyRzBaYWxVRExFUzc0VVRMSEV2UU84dDJFZF81QkF6aW9KeU5VTno3N3IyYlpleDJ0WX",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUnFsMkRXSzFMd3g1VndhSzE2NzgydHhPRVBRRXRhQ2RxOUhZWFZmUkFtWkYtSHZNLWVHemtyRzBaYWxVRExFUzc0VVRMSEV2UU84dDJFZF81QkF6aW9KeU5VTno3N3IyYlpleDJ0WXI4emJ6TC1JTUQyZkZCcTJtX2l0YzV3UU1WMWc?oc=5",
-      "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "US test reactor cleared for operations - World Nuclear News"
     },
     {
       "id": 49,
@@ -332,17 +222,6 @@
       "translated_title": "This Disembodied Hand Is All the Robot You Need"
     },
     {
-      "id": 199,
-      "category": "Global",
-      "title": "A constrained Trump is good news for the world economy - Bruegel",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNT25aWGZSdzNkRkxvVHpWVjNjOGhXaUMxRXUwT3ptdnFncjUtbUVsYU1xTnVDNG5GZ2xVZVBXTnJFMnJwQVBkVmVBaXV2N2RwZkNfblZCNTdzdkYyWS1TbzUxUDhEX3ZDWjJFZkU0bl",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT25aWGZSdzNkRkxvVHpWVjNjOGhXaUMxRXUwT3ptdnFncjUtbUVsYU1xTnVDNG5GZ2xVZVBXTnJFMnJwQVBkVmVBaXV2N2RwZkNfblZCNTdzdkYyWS1TbzUxUDhEX3ZDWjJFZkU0blVyeWx6TzhfZHdWcnY5aFVYOFdlbkw?oc=5",
-      "published_at": "Thu, 05 Nov 2026 16:03:25 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "A constrained Trump is good news for the world economy - Bruegel"
-    },
-    {
       "id": 207,
       "category": "Global",
       "title": "World News in Brief: Korea tensions mount, UN demands answers over staff death in Yemen, Guterres in Spain, Nepal alert ahead of COP31 | UN News - UN News",
@@ -365,7 +244,480 @@
       "translated_title": "Atlas Robot’s New Hand May Outperform Humanlike Designs"
     },
     {
+      "id": 121,
+      "category": "Global",
+      "title": "Spain Election Live Updates: Early Results Show Right-Wing Bloc Ahead - The New York Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5",
+      "published_at": "Sun, 29 Nov 2026 22:24:50 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Spain Election Live Updates: Early Results Show Right-Wing Bloc Ahead - The New York Times"
+    },
+    {
+      "id": 101,
+      "category": "Product",
+      "title": "デスクにもっと余白を。山崎実業のモニターラックで作業スペースがスッキリ",
+      "summary": "デスク上を整えたい、作業スペースを広げたい。山崎実業（Yamazaki）の「スッキリ見えにこだわったモニターラック タワー」なら、収納力に加えて見た目までスッキリさせてくれますよ。",
+      "url": "https://www.gizmodo.jp/article/amazon-yamazaki-monitorrack-tower-2611/",
+      "published_at": "Sun, 29 Nov 2026 22:15:00 GMT",
+      "importance": 1,
+      "source_name": "Gizmodo JP",
+      "translated_title": "デスクにもっと余白を。山崎実業のモニターラックで作業スペースがスッキリ"
+    },
+    {
+      "id": 102,
+      "category": "Product",
+      "title": "Mac版ChatGPT、メモリ使用量が約40％減少。軽くなるのは大歓迎",
+      "summary": "ぶっちゃけ、けっこう重くなかった？OpenAIの開発者がXで、Mac版ChatGPTの基準となるメモリ使用量を約2週間で40％以上減らしたと報告しました。減りすぎ！上掲のグラフは、OpenAIの開発者Charlie Marsh氏が公開したも…",
+      "url": "https://www.gizmodo.jp/article/2611-mac-chatgpt-memory-reduction/",
+      "published_at": "Sun, 29 Nov 2026 22:00:00 GMT",
+      "importance": 5,
+      "source_name": "Gizmodo JP",
+      "translated_title": "Mac版ChatGPT、メモリ使用量が約40％減少。軽くなるのは大歓迎"
+    },
+    {
+      "id": 241,
+      "category": "News",
+      "title": "もし対象なら「iOS 27.3」で試すべき新機能5つ--データに基づく提案や健康状態の評価も - ZDNET Japan",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nM2Uxbk1UNUZkTm9adWNQc1NkeXRWMFJBTnNwNHk3Z05FcnB3XzVnSkZncldkSTVhdU9HSThrNkIwb3Q4d213bU1SUGlQcHhoOXRV?oc=5\" target=\"_blank\">もし対象なら「",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nM2Uxbk1UNUZkTm9adWNQc1NkeXRWMFJBTnNwNHk3Z05FcnB3XzVnSkZncldkSTVhdU9HSThrNkIwb3Q4d213bU1SUGlQcHhoOXRV?oc=5",
+      "published_at": "Sun, 29 Nov 2026 22:00:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "もし対象なら「iOS 27.3」で試すべき新機能5つ--データに基づく提案や健康状態の評価も - ZDNET Japan"
+    },
+    {
       "id": 1,
+      "category": "AI/IT",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published_at": "Sun, 29 Nov 2026 21:54:57 +0000",
+      "importance": 1,
+      "source_name": "TechCrunch",
+      "translated_title": "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+    },
+    {
+      "id": 103,
+      "category": "Product",
+      "title": "iPhone 17 Pro Max、4万円引きはやりすぎだ...。今すぐAmazonブラックフライデーに乗り込め！",
+      "summary": "Amazonブラックフライデーにおいて、iPhone 17 Pro Maxの2TBモデルが13％OFFの4万円引きで販売されている。",
+      "url": "https://www.gizmodo.jp/article/2611-iphone-17-pro-max-amazon-black-friday-sale/",
+      "published_at": "Sun, 29 Nov 2026 21:50:00 GMT",
+      "importance": 1,
+      "source_name": "Gizmodo JP",
+      "translated_title": "iPhone 17 Pro Max、4万円引きはやりすぎだ...。今すぐAmazonブラックフライデーに乗り込め！"
+    },
+    {
+      "id": 2,
+      "category": "AI/IT",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published_at": "Sun, 29 Nov 2026 21:29:31 +0000",
+      "importance": 3,
+      "source_name": "TechCrunch",
+      "translated_title": "Whatever you do with AI, don’t use it to secretly record your dates"
+    },
+    {
+      "id": 248,
+      "category": "News",
+      "title": "バスケ男子逆転勝ち W杯出場決定 - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LU1l2R1pzczJCZ2NiTHhrejdlUFEtQktydXlxTDhreGZzZVpXVUZ6MmFrQTRkSWY3T242Y215NjkxTkY1aHRIbWJjcUktNF9i?oc=5\" target=\"_blank\">バスケ男子逆転勝ち W",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LU1l2R1pzczJCZ2NiTHhrejdlUFEtQktydXlxTDhreGZzZVpXVUZ6MmFrQTRkSWY3T242Y215NjkxTkY1aHRIbWJjcUktNF9i?oc=5",
+      "published_at": "Sun, 29 Nov 2026 21:27:33 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "バスケ男子逆転勝ち W杯出場決定 - Yahoo!ニュース"
+    },
+    {
+      "id": 171,
+      "category": "Global",
+      "title": "Jubilant mood outside People's Party headquarters in Spain - Sky News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPMmlsNTU1Q0V3cHhLV1doT1FsamFVd0FXZEdQWjdRaVlFT2Q3bU1lX0YtN0NHMlJBMTRyTi1JbUtKeTBJZm1IRnUtcVJ2Y1JMcnNuUzBINHNvOElPWGtFc1o1T2dwRkYxeFdIS0J4SG",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMmlsNTU1Q0V3cHhLV1doT1FsamFVd0FXZEdQWjdRaVlFT2Q3bU1lX0YtN0NHMlJBMTRyTi1JbUtKeTBJZm1IRnUtcVJ2Y1JMcnNuUzBINHNvOElPWGtFc1o1T2dwRkYxeFdIS0J4SGVQSGktVnVWNl8wM1ZWeXZhUldGaUlYb2tIc3VjMG8tUFBsMjcwSzZzVg?oc=5",
+      "published_at": "Sun, 29 Nov 2026 21:19:35 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Jubilant mood outside People's Party headquarters in Spain - Sky News"
+    },
+    {
+      "id": 149,
+      "category": "Global",
+      "title": "Conservatives win Spain’s election but need far right to govern, partial results show - AppleValleyNewsNow.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxQNXl3UVdwSUtWamhQQjk4ajZUWFFFU0h5TTBhV2ZrQnpSY1NydmlGZDN3MDBIZ1hoS05tV0NsSThUV005cDVTZUE1Vjg4dkNwby1YbDVVNTlsSzViRVBacUpwVzJYS2N5VnZKY3FLQk",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNXl3UVdwSUtWamhQQjk4ajZUWFFFU0h5TTBhV2ZrQnpSY1NydmlGZDN3MDBIZ1hoS05tV0NsSThUV005cDVTZUE1Vjg4dkNwby1YbDVVNTlsSzViRVBacUpwVzJYS2N5VnZKY3FLQkFvOXhmMWVxUnhCMlpSV3RyN2FmZ0ltdTNUVy1NQWoyLWQxYnczbTdJN20xNEpJbmpySENmN2lHUVdJUDZzQ2o3WTU4bFZvTlJQSVBoc3RoeEpWMmpvaVZiQTJINV8tbVo5MzRDdURRdmsxVmJFSmw5U0dkekVnMVRKOHRpTjd1elBzUzZIMDA2LWFtSG5FV0lUNjh6NW5rQWNjRW9wc2xFYkYtMA?oc=5",
+      "published_at": "Sun, 29 Nov 2026 21:06:58 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Conservatives win Spain’s election but need far right to govern, partial results show - AppleValleyNewsNow.com"
+    },
+    {
+      "id": 239,
+      "category": "News",
+      "title": "【特集】 メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた - PC Watch",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE8tM09uTDROeU1MZlk0N3RYOGZMaHp0UXhJVDdOT09DOHE0ZC05SGhRQmZHMVBzalRObW1PWTBETkV4NlVpczhZN2ZBcFV2eXpiUTcwMGdUdkQ4TlF6alp4VldFUWtDOVhneH",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tM09uTDROeU1MZlk0N3RYOGZMaHp0UXhJVDdOT09DOHE0ZC05SGhRQmZHMVBzalRObW1PWTBETkV4NlVpczhZN2ZBcFV2eXpiUTcwMGdUdkQ4TlF6alp4VldFUWtDOVhneHdjY3hqOA?oc=5",
+      "published_at": "Sun, 29 Nov 2026 21:04:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "【特集】 メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた - PC Watch"
+    },
+    {
+      "id": 125,
+      "category": "Global",
+      "title": "Harry Styles fan injured after falling from balcony at concert - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHTk95eklwUi1KeGpjQmpYNFdXVDBFVFdVUV80Q3lrd182a3lXTnZydmlvUXktSEFsV2t0amRTVi1DbUNJUTBoSnB6RnlYeHhZcjFodjRzYlFuaTA?oc=5\" target=\"_blank\">Harr",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHTk95eklwUi1KeGpjQmpYNFdXVDBFVFdVUV80Q3lrd182a3lXTnZydmlvUXktSEFsV2t0amRTVi1DbUNJUTBoSnB6RnlYeHhZcjFodjRzYlFuaTA?oc=5",
+      "published_at": "Sun, 29 Nov 2026 21:00:57 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Harry Styles fan injured after falling from balcony at concert - BBC"
+    },
+    {
+      "id": 242,
+      "category": "News",
+      "title": "MukashiGames 第3作、3分で脳を追い込む脳トレアプリ「鬼の脳トレ」を配信開始。覚えながら解く「鬼計算」「鬼ブロック」で全国ランキングを競う - PR TIMES",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFAyRUtJeGlXMEJDTU9US0tDY2xIbm16T3JTZTFnLWZhWVVydlBwTEZUREo0MnB2QW5DTm9pQzkyTTFJYjUwV3lmSF9HbVpLYVZreG5JSVVHMEVuMGZmQWtFdU0waExzQ1BEVXc?oc=5\" ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyRUtJeGlXMEJDTU9US0tDY2xIbm16T3JTZTFnLWZhWVVydlBwTEZUREo0MnB2QW5DTm9pQzkyTTFJYjUwV3lmSF9HbVpLYVZreG5JSVVHMEVuMGZmQWtFdU0waExzQ1BEVXc?oc=5",
+      "published_at": "Sun, 29 Nov 2026 20:50:01 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "MukashiGames 第3作、3分で脳を追い込む脳トレアプリ「鬼の脳トレ」を配信開始。覚えながら解く「鬼計算」「鬼ブロック」で全国ランキングを競う - PR TIMES"
+    },
+    {
+      "id": 146,
+      "category": "Global",
+      "title": "Kremlin Says Europe Hindering Ukraine Peace Prospects - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDdLNUV1R2lYaGRhWU5hazhDbmFfQXFyYmY3LTRxRm9WWm9meXc0M05RSE5ZTkVfZndiYlNFNFpmVTRxcUJZSDAxQ3FvcDdDNmhGS1doc3UweUdLWmUydUI5QWFYbEMyVjYySGZtN3",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDdLNUV1R2lYaGRhWU5hazhDbmFfQXFyYmY3LTRxRm9WWm9meXc0M05RSE5ZTkVfZndiYlNFNFpmVTRxcUJZSDAxQ3FvcDdDNmhGS1doc3UweUdLWmUydUI5QWFYbEMyVjYySGZtN3NOUVJuR2VsM093aUdGMTFmT0RlN0pCR1RIalBiSG5yZWF4QnhGOXRfRjNmekJHRzVzNGpFQ1Y5eTJ1V0E?oc=5",
+      "published_at": "Sun, 29 Nov 2026 20:46:00 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Kremlin Says Europe Hindering Ukraine Peace Prospects - U.S. News & World Report"
+    },
+    {
+      "id": 3,
+      "category": "AI/IT",
+      "title": "Is the newsletter business slowing down?",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "published_at": "Sun, 29 Nov 2026 20:20:12 +0000",
+      "importance": 3,
+      "source_name": "TechCrunch",
+      "translated_title": "Is the newsletter business slowing down?"
+    },
+    {
+      "id": 140,
+      "category": "Global",
+      "title": "Crete sees influx of 2,000 migrants from North Africa in 24 hours - upi",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHFTUXpIVzdtUVJKRlFSSEZIclYxUzFQR3pEYW1GNERDZlN3LVhlQUpVZkRnN3BZdDdNazVsRXJLdlJmX0U3V2lRRzVxc1JhdmZlcEw4bzdLS3ZWV3JwalFPQXRGdHJ2amI1MDQ4aH",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHFTUXpIVzdtUVJKRlFSSEZIclYxUzFQR3pEYW1GNERDZlN3LVhlQUpVZkRnN3BZdDdNazVsRXJLdlJmX0U3V2lRRzVxc1JhdmZlcEw4bzdLS3ZWV3JwalFPQXRGdHJ2amI1MDQ4aHdhLXRlQmxZcmZZdFM2eEtWX0d6d2NZNloxMVBpa2M2b3JqZXlncWQ3a9IBngFBVV95cUxNMmZnQzZicWY3Ym9GZklaZk1fOWNiZ3VSUjdKWnd0bjdvTDdRY3hqVHBtYWd1NktETEZ0RVV3bW5GRjMtOGJrVTBTVUlockJpZjhhejlCakxyTlM2QUFjOXVxa1J5ZGpBZ2wzMFdpUXJjWnhLdnlMUzN4OVhfODMzZVhCNzB2bFFKVWthWnhIR3VEVXlCMkItTmc2LTBNUQ?oc=5",
+      "published_at": "Sun, 29 Nov 2026 20:15:11 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Crete sees influx of 2,000 migrants from North Africa in 24 hours - upi"
+    },
+    {
+      "id": 129,
+      "category": "Global",
+      "title": "Major OPEC+ Members End Meeting Without Disclosing 2027 Production Targets - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPRGhQb1VXaXNMaXlDNkdoeVlXWXZyRFNVY1BFYTJDMWNROVJsenZINXVndzhQQTc0cU5XRU42RDBOVFdRSHZ3U3ZscTNVcHNmWk41NkRJV24xdFZnNU1SQkxqUU9KeGlRWXdSUksxN2",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRGhQb1VXaXNMaXlDNkdoeVlXWXZyRFNVY1BFYTJDMWNROVJsenZINXVndzhQQTc0cU5XRU42RDBOVFdRSHZ3U3ZscTNVcHNmWk41NkRJV24xdFZnNU1SQkxqUU9KeGlRWXdSUksxN2ZGc1VyakY4V0JMUWUzMXVhQ1BxZEduQTV3RTlfVGktelZ6SDR0YndPWmd5bFp1NHJIRk1xSW91NlRvdThOR3lHMUd5cTF6S1BpX0FENUcweW41VGt1c2E2OWpn?oc=5",
+      "published_at": "Sun, 29 Nov 2026 19:52:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Major OPEC+ Members End Meeting Without Disclosing 2027 Production Targets - U.S. News & World Report"
+    },
+    {
+      "id": 4,
+      "category": "AI/IT",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "published_at": "Sun, 29 Nov 2026 19:46:59 +0000",
+      "importance": 3,
+      "source_name": "TechCrunch",
+      "translated_title": "SpaceX denies that Starlink was used by Iranian military against U.S."
+    },
+    {
+      "id": 172,
+      "category": "Global",
+      "title": "Who is front-runner in Spain election? - Sky News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNSXo1c0JsbFZtb19TS0gyNXZYTnIyMkoza01Yc3VyVDNReVE2UEdrT0l4Zkc1QnVfR2NCczhhdmZKQTI0X09qdGJIYm9tTThUNXgtN3ZDM18yZkJZS25nczV5UjdrZ25GVnVmem52UG",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSXo1c0JsbFZtb19TS0gyNXZYTnIyMkoza01Yc3VyVDNReVE2UEdrT0l4Zkc1QnVfR2NCczhhdmZKQTI0X09qdGJIYm9tTThUNXgtN3ZDM18yZkJZS25nczV5UjdrZ25GVnVmem52UGR0Tm81Rl8tSUxnSlctV1ZzR2tfVXloVW9Bc0VraDhDZUdJTFRMaXFCZVluVHI2SVhkblE?oc=5",
+      "published_at": "Sun, 29 Nov 2026 19:16:17 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Who is front-runner in Spain election? - Sky News"
+    },
+    {
+      "id": 133,
+      "category": "Global",
+      "title": "Sindarov Strikes First as Gukesh Loses World Championship Game 5 Now we have a match on... - World Chess",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQU1RkdlluaVlhVWlzWVdHSklmdE5GNHQ3aUxILU1uemtTSFZodmV1RFhuNUNkVDAwdXdTYVNVNThfOXptZGZKeFctMlVvSkZoc1hMNVVUa2JVNnpzWkEwSUlLX1FQaHU3RzM3TkRkeH",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU1RkdlluaVlhVWlzWVdHSklmdE5GNHQ3aUxILU1uemtTSFZodmV1RFhuNUNkVDAwdXdTYVNVNThfOXptZGZKeFctMlVvSkZoc1hMNVVUa2JVNnpzWkEwSUlLX1FQaHU3RzM3TkRkeHRRSWRldVFZb0xoQUJfMFNlUw?oc=5",
+      "published_at": "Sun, 29 Nov 2026 19:16:11 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Sindarov Strikes First as Gukesh Loses World Championship Game 5 Now we have a match on... - World Chess"
+    },
+    {
+      "id": 145,
+      "category": "Global",
+      "title": "Spain's Right Appears on Course for Majority in Election, Survey Shows - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPMTFVRDJ6cXlJdDBBM3JidjZKdDNVLV9Zd0Mxd1hudW5WeW8tZnd5SUZNM0UzeTRBQXU3cDFUX0ctNEVsNGxuTHhWbGNLX3FaRGlZY1Rnd1RJeGRORmVETEdJR0Z1Z3JBNTJVR0k4VH",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMTFVRDJ6cXlJdDBBM3JidjZKdDNVLV9Zd0Mxd1hudW5WeW8tZnd5SUZNM0UzeTRBQXU3cDFUX0ctNEVsNGxuTHhWbGNLX3FaRGlZY1Rnd1RJeGRORmVETEdJR0Z1Z3JBNTJVR0k4VHRaLVZEbkRpS3lHWXZtOXVIWW5ldFJ1aWV0Q253VHJnSTFHMTB3alk4VWlzRm1mbUJabWI3SXZfbDlkMkxkc2hrcDF4N0JZaFdtbUdrX3dVYw?oc=5",
+      "published_at": "Sun, 29 Nov 2026 19:12:10 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Spain's Right Appears on Course for Majority in Election, Survey Shows - U.S. News & World Report"
+    },
+    {
+      "id": 151,
+      "category": "Global",
+      "title": "Conservatives win Spain’s election but need far right to govern, survey shows - AppleValleyNewsNow.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOEdXdFBvMEdWOThMMzk0czlsQ20tckRQVG9PT2VHQ3dXRno3Z2tkTWR5NEo5cHhyMHY1eHJOLUh2bzJtNXNCWnpEMTZQUF9CQ0Z1bU1TQkZzNEcwanpxOVdWbUI4T3BQeUk3Szg2QU",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOEdXdFBvMEdWOThMMzk0czlsQ20tckRQVG9PT2VHQ3dXRno3Z2tkTWR5NEo5cHhyMHY1eHJOLUh2bzJtNXNCWnpEMTZQUF9CQ0Z1bU1TQkZzNEcwanpxOVdWbUI4T3BQeUk3Szg2QUdDaVJJWTFpYTZseDBYOXV6SXpSNnRMQzc2VjYyZFlqempfaVMzZkFiOGdPMzJJRjE1NzRUN0dHUVljS3Q4Wk1UYjllUzcybVdfYVE2NGtKNDJ5Uk11TzB1cmc1ZUJUdVotMWlGdDJSMTVnMmhwNWJxTDg4QmduUDRVbHZlbGdldUtxakRjMU1kcDBIOUY5aDFoQTdoM1FoNGs?oc=5",
+      "published_at": "Sun, 29 Nov 2026 19:06:28 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Conservatives win Spain’s election but need far right to govern, survey shows - AppleValleyNewsNow.com"
+    },
+    {
+      "id": 134,
+      "category": "Global",
+      "title": "Moldova's Pro-Russian Gagauzia Region Elects New Leader - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxObHFHTUNmRldSUUtIMzNYZmQwMkJ3NGpQNDViU285VnpDYi1VMFZjZjJTdTA0Ykl4Y1NZOVc4NlJuUHFUeU9CWnhNRTRobW42S1AwTzZSUXhINXhXekVuRnNoZDMwRHR4dXFCdDFHSG",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHFHTUNmRldSUUtIMzNYZmQwMkJ3NGpQNDViU285VnpDYi1VMFZjZjJTdTA0Ykl4Y1NZOVc4NlJuUHFUeU9CWnhNRTRobW42S1AwTzZSUXhINXhXekVuRnNoZDMwRHR4dXFCdDFHSGtQWHlUTl9Kc3pSTnZMRnlRamt2QkRHUVlKZkZqY0pRZmZqSHc5bXNJQzVPMldHdVNtaTh0VDU2WEVzaEdu?oc=5",
+      "published_at": "Sun, 29 Nov 2026 18:54:01 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Moldova's Pro-Russian Gagauzia Region Elects New Leader - U.S. News & World Report"
+    },
+    {
+      "id": 5,
+      "category": "AI/IT",
+      "title": "Trump-backed crypto token takes another dive",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "published_at": "Sun, 29 Nov 2026 18:38:49 +0000",
+      "importance": 1,
+      "source_name": "TechCrunch",
+      "translated_title": "Trump-backed crypto token takes another dive"
+    },
+    {
+      "id": 152,
+      "category": "Global",
+      "title": "Pakistan troops to support Saudi-led coalition against Houthis - upi",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPTTkyaGd0Yk9mTVpYUlRGX3VtazdaNV9UdXlERFh2VjhyOVVMNTFCU2Z4VHAxODdMVnAxcG1KUHZvdHE5Si1ZZ2FGV2N2MTJQY1lId2FfYkwwSWZxdFZhNUs2dFE3VGFqVEQ1YW8wWm",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTTkyaGd0Yk9mTVpYUlRGX3VtazdaNV9UdXlERFh2VjhyOVVMNTFCU2Z4VHAxODdMVnAxcG1KUHZvdHE5Si1ZZ2FGV2N2MTJQY1lId2FfYkwwSWZxdFZhNUs2dFE3VGFqVEQ1YW8wWmlGNVhhY3ZIQ2huT3BHYXA5c3FwQlNRWmtDdF96WE9NdHR6V1FvQVlpd2xHMlFhd2pTM1hF0gGoAUFVX3lxTE1aMUlMMGFJZ1JUS3NTcWhlNlJWNUxyaS1JTmt2dFllVVV0MmswelFuMzUtWWdIcGlfVE5RdnJuU2poSmNabHhTcW1jYmJlNFJLd0RqZzUzUkVVSFVpVWZXNWk4czduYVQ1TGRYN2N4S2V5LTBDamk4YWM0a0xialk2VXVHOElCRkw2LUpqX1BlTENER29NTXJhdUVidTNtUGlZQjJtRjNYUw?oc=5",
+      "published_at": "Sun, 29 Nov 2026 18:34:48 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Pakistan troops to support Saudi-led coalition against Houthis - upi"
+    },
+    {
+      "id": 122,
+      "category": "Global",
+      "title": "Spanish general election 2026: live results - The Guardian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTJDM3ZZSFhnMjY1YWp1TzVLOXdpdGo0a3pGWkU4R0dvcFNFclNlR3hlWTFwNmZEa09TUGdJaXNxUXVWQUpvM0tRYUpfbjNNNjA4N1M1ckl0eVNsNllnSjk5LVF0VWNGVmwtS1dxMF",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTJDM3ZZSFhnMjY1YWp1TzVLOXdpdGo0a3pGWkU4R0dvcFNFclNlR3hlWTFwNmZEa09TUGdJaXNxUXVWQUpvM0tRYUpfbjNNNjA4N1M1ckl0eVNsNllnSjk5LVF0VWNGVmwtS1dxMF8wRWYxTlV0WWg5QnRqeVZhaml4T2oxUUpwZWZwN1VuNmxjUHZfeEV6aFBtNjBTNG5mOXJrWnJR?oc=5",
+      "published_at": "Sun, 29 Nov 2026 18:30:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Spanish general election 2026: live results - The Guardian"
+    },
+    {
+      "id": 249,
+      "category": "News",
+      "title": "【ポイントランキング】2026年F1第22戦カタールGP終了時点 - autosport web",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JTktpUVdsR1U1R3VhM1JzZXhTcjdTUFZ4bURYVEhFaGFnZVB1SGlHUi16LTJHekQxNmZzbUZDWUVOOEpIbWxB?oc=5\" target=\"_blank\">【ポイントランキング】2026年F1第22戦カ",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JTktpUVdsR1U1R3VhM1JzZXhTcjdTUFZ4bURYVEhFaGFnZVB1SGlHUi16LTJHekQxNmZzbUZDWUVOOEpIbWxB?oc=5",
+      "published_at": "Sun, 29 Nov 2026 18:24:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "【ポイントランキング】2026年F1第22戦カタールGP終了時点 - autosport web"
+    },
+    {
+      "id": 6,
+      "category": "AI/IT",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "summary": "At over $300, the QuietOn are a pricey purchase.",
+      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "published_at": "Sun, 29 Nov 2026 18:00:00 +0000",
+      "importance": 1,
+      "source_name": "TechCrunch",
+      "translated_title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe"
+    },
+    {
+      "id": 160,
+      "category": "Global",
+      "title": "The World of Motorcycling- News detail - fim-moto.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQRXBPX3lDSjE0d0NxbWU0WGU0TDk3RnJ0S2E5Vk10TktwQkhwTF92QnVWWlhoM19pZEJFaFNNWTBobzdNRG5IUU01eGRyT09DSVRnZjd2TUhnTF9MSUlPNE4zb3doVzRsZzU2bFlPSm",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRXBPX3lDSjE0d0NxbWU0WGU0TDk3RnJ0S2E5Vk10TktwQkhwTF92QnVWWlhoM19pZEJFaFNNWTBobzdNRG5IUU01eGRyT09DSVRnZjd2TUhnTF9MSUlPNE4zb3doVzRsZzU2bFlPSmRqcklpN3c2UjJ1eTduU2x5TUpxT3NBXzI2d0RlWEJFVGZoQnRHS05zaVZ4TEtkUGY5dGt2dXhwODJkN3JoZFdWQVZGc29sdzJfeElqcVA3bzc5TjY1a0hMN2VaM2k1Zw?oc=5",
+      "published_at": "Sun, 29 Nov 2026 17:47:20 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "The World of Motorcycling- News detail - fim-moto.com"
+    },
+    {
+      "id": 7,
+      "category": "AI/IT",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "published_at": "Sun, 29 Nov 2026 17:35:00 +0000",
+      "importance": 1,
+      "source_name": "TechCrunch",
+      "translated_title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long"
+    },
+    {
+      "id": 135,
+      "category": "Global",
+      "title": "Mikaela Shiffrin leads 1st run of Killington World Cup slalom - ABC News - Breaking News, Latest News and Videos",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOS2pCZHlVaXVQZDEtSUt5Z3NnQVhLWDRZWWE1MGJ4TEN5ajNCTmllV25MclJKTWNnUXVTOEp4NnVEbTRBZ3psZ2ctMUU1OXFkbmxlNHpwUXRLRlZ0NEkzcmtZVURXeHBCVFl2MXBBeD",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS2pCZHlVaXVQZDEtSUt5Z3NnQVhLWDRZWWE1MGJ4TEN5ajNCTmllV25MclJKTWNnUXVTOEp4NnVEbTRBZ3psZ2ctMUU1OXFkbmxlNHpwUXRLRlZ0NEkzcmtZVURXeHBCVFl2MXBBeDdvMlR2VTJmY3RGMWlyV2V6TlcwQ0pKWmRhbVVLVU91S3Y5UU1FeXVfQkpRNHJHSVk?oc=5",
+      "published_at": "Sun, 29 Nov 2026 17:34:57 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Mikaela Shiffrin leads 1st run of Killington World Cup slalom - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "id": 144,
+      "category": "Global",
+      "title": "Spanish Voter Turnout at 68% at 6 P.m. - Higher Than in 2023 Election - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQld6VlpqLUFjRUg5Q3FVRFItVzk2NlpJZnAzQVpQZlpBWHFDQWNPcXlBZHhMX0J2QXZlLU5RY1U0aTJHV0RVeUpqc3U0S2dDU0tibEdCS1BBYURYdnAtZUpBZUN0MkMxaExncVdHcH",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQld6VlpqLUFjRUg5Q3FVRFItVzk2NlpJZnAzQVpQZlpBWHFDQWNPcXlBZHhMX0J2QXZlLU5RY1U0aTJHV0RVeUpqc3U0S2dDU0tibEdCS1BBYURYdnAtZUpBZUN0MkMxaExncVdHcHpJOEFDVVo5N1pmREk1VVdrZndaSWlFZFNpRWlWcThvMjliZGF6Y3lyajFFVVhoV1BtRWZIOXBRRWtES1ZTU2hSa3ZBNnZ2WlNVTXdr?oc=5",
+      "published_at": "Sun, 29 Nov 2026 17:30:22 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Spanish Voter Turnout at 68% at 6 P.m. - Higher Than in 2023 Election - U.S. News & World Report"
+    },
+    {
+      "id": 247,
+      "category": "News",
+      "title": "米大リーグ、今永昇太がレンジャーズと３年契約で合意…カブスからＦＡ - 読売新聞",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rUU1kWmRrOVBleXJCUEZWLV9UOFlZOGlfay1wQTNLaGZpdW44WnNmdnEzUTMySWdFblZEM1ZwbkEycEUydnFIbWoyMWc5VVVzTXpBTlllV1hkWW5oUl9fZkZyRmdZc05x?o",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rUU1kWmRrOVBleXJCUEZWLV9UOFlZOGlfay1wQTNLaGZpdW44WnNmdnEzUTMySWdFblZEM1ZwbkEycEUydnFIbWoyMWc5VVVzTXpBTlllV1hkWW5oUl9fZkZyRmdZc05x?oc=5",
+      "published_at": "Sun, 29 Nov 2026 17:23:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "米大リーグ、今永昇太がレンジャーズと３年契約で合意…カブスからＦＡ - 読売新聞"
+    },
+    {
+      "id": 8,
+      "category": "AI/IT",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "published_at": "Sun, 29 Nov 2026 17:06:00 +0000",
+      "importance": 3,
+      "source_name": "TechCrunch",
+      "translated_title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf"
+    },
+    {
+      "id": 154,
+      "category": "Global",
+      "title": "Spain heads to the polls in what could be historic election - upi",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzRmeGhUQ2NPam9vZEZWNVRTRkh0dzhFd0wycFptbkI1WHV5MVVpV240eDNSR2t3blVyLTFNLVoyN0RoOU9heHo5Yl8wXzlleG13Um1uYlJRYkZLaVdBV3dkM2dYU0M3cDlzRjhPZj",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzRmeGhUQ2NPam9vZEZWNVRTRkh0dzhFd0wycFptbkI1WHV5MVVpV240eDNSR2t3blVyLTFNLVoyN0RoOU9heHo5Yl8wXzlleG13Um1uYlJRYkZLaVdBV3dkM2dYU0M3cDlzRjhPZjRzd0FoclB4NXhCeldjQzVjTkYtWXRrMEnSAYwBQVVfeXFMUHVRckZ1NlJsWk9xLS1XUFZQOXhKRVpTVEhacC1Cd3liU0xFcElDYzNnQkt5LVhCMHhmVjdJR1M3UWM2T1JRU2taSWlydG9TZERjdW0yRTlFT2dsSWdGalhLZE1zS0psazhxN3FlSU8teVdueFB0bi1UYjA2V3NGMkNJWkdJSmZHa0J3OXY?oc=5",
+      "published_at": "Sun, 29 Nov 2026 16:44:59 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Spain heads to the polls in what could be historic election - upi"
+    },
+    {
+      "id": 148,
+      "category": "Global",
+      "title": "Violence Erupts in Albania on Second Day of Anti-Government Protests - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNam94ZDByeWxuLXp3d3RIWFVwZ2hCZWlHZ0txMmdFbDhuOEt5ckN6UGx0S2wyMGlZY3h2SktheEVVbEI4M3J2cjhNSTRpc21sV2FMbFFvVi1CVzdwRnFDYmJYZEk4c1ZOTVZZbHZCUj",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNam94ZDByeWxuLXp3d3RIWFVwZ2hCZWlHZ0txMmdFbDhuOEt5ckN6UGx0S2wyMGlZY3h2SktheEVVbEI4M3J2cjhNSTRpc21sV2FMbFFvVi1CVzdwRnFDYmJYZEk4c1ZOTVZZbHZCUjVMbFZaaGVYeFh1VldsTVBrMTBqRVFoRmY3WHZfdFVaQk9sQ3RTTlluVWdEa3FpdEh6TVRYendsZnJ4XzFlZ0JuMXlBM2RvZ2ZEQk9fQ3VsOA?oc=5",
+      "published_at": "Sun, 29 Nov 2026 16:44:52 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Violence Erupts in Albania on Second Day of Anti-Government Protests - U.S. News & World Report"
+    },
+    {
+      "id": 157,
+      "category": "Global",
+      "title": "China's Shenzhou-23 Spacecraft Carrying Pakistani Astronaut Begins Journey Back to Earth - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTnJudWhGYVUxNkV2SHdQeXdqWGFPZm9LNDl6N0J2ZmRHc2VPUE9jMGxKVUtPQzM3T3dwTGlINUxoV1R5aGs0RGg1bklObGNXLUF2RVdkNFhuZEk0ZE5YN3RySE1NMk5iX1EycHpCZ0",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTnJudWhGYVUxNkV2SHdQeXdqWGFPZm9LNDl6N0J2ZmRHc2VPUE9jMGxKVUtPQzM3T3dwTGlINUxoV1R5aGs0RGg1bklObGNXLUF2RVdkNFhuZEk0ZE5YN3RySE1NMk5iX1EycHpCZ0dLcWxxaUxkRU1lZlV6MzRtSklwTGNPR0UtSkJ1NWw1RndsVlVxRlZZQlpla25xMXo3TVNhVFdoOWh5LVM3cWZDdHdoNzQ4eDdzSmlzQTJ3MldUNk5FMzJ1dU5mOUJyOUtZSnZfNDVKbGs?oc=5",
+      "published_at": "Sun, 29 Nov 2026 16:24:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "China's Shenzhou-23 Spacecraft Carrying Pakistani Astronaut Begins Journey Back to Earth - U.S. News & World Report"
+    },
+    {
+      "id": 176,
+      "category": "Global",
+      "title": "Swiss voters approve easing arms export rules for Western partners - thecanadianpressnews.ca",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYWdLdlZPT3czQy1BX090YkFzVjhzNndMb0ZaTlF1Y1BPeXJZWGlDNV9LSjZ0WVJHTmd1aV9zdzh3eG15anJYZzhGc0gycVVXMDNka01nMGVXWkFEYjlMakw1UUF5U2tSUGNLS1pPVm",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYWdLdlZPT3czQy1BX090YkFzVjhzNndMb0ZaTlF1Y1BPeXJZWGlDNV9LSjZ0WVJHTmd1aV9zdzh3eG15anJYZzhGc0gycVVXMDNka01nMGVXWkFEYjlMakw1UUF5U2tSUGNLS1pPVm5VeWVTQkFVWmxEc1hLZ1NveTZyQ1dIb0JZejlyUHRDTmNzM2FtLW5pakU3MGhEM2RtcUYyczdfQXBidHhuTGhGY2hIRXNhZ0VzaXQ0eHFBd1ZwVVU2R1RjY2ttc0RoZmhkcEkyM09pejZicWRZb1ZaUmw0X1J4VkZMUXNpdDdHVQ?oc=5",
+      "published_at": "Sun, 29 Nov 2026 16:02:50 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Swiss voters approve easing arms export rules for Western partners - thecanadianpressnews.ca"
+    },
+    {
+      "id": 166,
+      "category": "Global",
+      "title": "How did Cop31 go so wrong? Fossil fuels and global north ‘hypocrisy’ are just the start of it - The Guardian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUdhaWgyOUFEc2pKTmFtMkpMM0lSVHdIVjNiX0VEVndnMDJlRHI5dWdkUTJXdHdpVDdRU1Rlbjc2TlRLUVFJZG1xZ1pXUGpCUkx2WWlDYW1QcXJTeUxhYk9FblhyV0QzUVJXQWhkNl",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUdhaWgyOUFEc2pKTmFtMkpMM0lSVHdIVjNiX0VEVndnMDJlRHI5dWdkUTJXdHdpVDdRU1Rlbjc2TlRLUVFJZG1xZ1pXUGpCUkx2WWlDYW1QcXJTeUxhYk9FblhyV0QzUVJXQWhkNlNtZk0wRnI3Nk5BaEs3ZEkyMDN4RTRKRnJNdExmelBBZUZXbmhpYjd3X0FiWHphVHFXdnFhMDZn?oc=5",
+      "published_at": "Sun, 29 Nov 2026 15:38:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "How did Cop31 go so wrong? Fossil fuels and global north ‘hypocrisy’ are just the start of it - The Guardian"
+    },
+    {
+      "id": 9,
+      "category": "AI/IT",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published_at": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "importance": 1,
+      "source_name": "TechCrunch",
+      "translated_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+    },
+    {
+      "id": 139,
+      "category": "Global",
+      "title": "The European city 'on the edge of the free world' seals its gates to Russia - CBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5tSkdvVjJZWlVxT1dhZFZGTW1MblJ0YmFIcnZYaFpvOHZUMzVGQXlVeDRKQ0lRa1dCNFI5WTZrMklKQkc3Wm9RSFF3SzE5bFYzckJjWU55a2hPeFJRcW1pdEoxZHdDRzdEcC00LVdaRX",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tSkdvVjJZWlVxT1dhZFZGTW1MblJ0YmFIcnZYaFpvOHZUMzVGQXlVeDRKQ0lRa1dCNFI5WTZrMklKQkc3Wm9RSFF3SzE5bFYzckJjWU55a2hPeFJRcW1pdEoxZHdDRzdEcC00LVdaRXY3Z3U1MldURg?oc=5",
+      "published_at": "Sun, 29 Nov 2026 15:32:14 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "The European city 'on the edge of the free world' seals its gates to Russia - CBC"
+    },
+    {
+      "id": 104,
+      "category": "Product",
+      "title": "【朗報】iPhone 17 Pro Max、ほぼ4万円OFFは太っ腹すぎませんか？",
+      "summary": "Amazonブラックフライデーにおいて、iPhone 17 Pro Maxの2TBモデルが通常354,800円のところ8％OFFの314,900円で販売されている。最大39時間のビデオ再生に対応するバッテリーや8倍光学品質ズームを備え、実売価格が下がったことでProモデルの購入を検討しやすくなっている。",
+      "url": "https://www.gizmodo.jp/article/2611-iphone-17-pro-max-amazon-black-friday/",
+      "published_at": "Sun, 29 Nov 2026 15:15:00 GMT",
+      "importance": 1,
+      "source_name": "Gizmodo JP",
+      "translated_title": "【朗報】iPhone 17 Pro Max、ほぼ4万円OFFは太っ腹すぎませんか？"
+    },
+    {
+      "id": 153,
+      "category": "Global",
+      "title": "Kenya Conservancy Chief Executive Arrested Over Elephant Tusks and Lion Skin - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNT1ZFcjkxakRGb21WemZ0OUY1cWZHZFA1Q3ZpWjA3cmZNMU1ERnV2N3NRR3A0MmxFX2k2ZlhiRVF6WTAyRnVCdHdTX2JhdGxWV1o2Z2ExQWlvbTg4a19Pb2poREF0RkJXRUhBSUVMR1",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT1ZFcjkxakRGb21WemZ0OUY1cWZHZFA1Q3ZpWjA3cmZNMU1ERnV2N3NRR3A0MmxFX2k2ZlhiRVF6WTAyRnVCdHdTX2JhdGxWV1o2Z2ExQWlvbTg4a19Pb2poREF0RkJXRUhBSUVMR1NXMWstN1pFaEozUFNCbmpIbllYZDFaVS16VmIxNTRQOGYwQ2RnVUs3MVktQ3h3ZkcxYkNTU1paNXZlVUF3RmJYclVLSThQajRmZzdzaERGMTVJTkU2RllSMHVB?oc=5",
+      "published_at": "Sun, 29 Nov 2026 15:09:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Kenya Conservancy Chief Executive Arrested Over Elephant Tusks and Lion Skin - U.S. News & World Report"
+    },
+    {
+      "id": 10,
       "category": "AI/IT",
       "title": "The best gadgets to gift the readers in your life this holiday season",
       "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth c",
@@ -376,7 +728,51 @@
       "translated_title": "The best gadgets to gift the readers in your life this holiday season"
     },
     {
-      "id": 144,
+      "id": 126,
+      "category": "Global",
+      "title": "Christian sentenced to death over workplace conversation in Pakistan as US group fights to save him - Fox News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVjdlRjhJdkROWkVmR2plc3hwSllPcnd0SGJia0ZGSVNOSkNsUDBFUXh1TmVlblFsNHlkTTNNRnZ4alBUVDZPQ0dhTy1pOXlwZGNBVUt4bE5fMmpuay1ISmVwY2RhcXBNRjQ1QTkzYn",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVjdlRjhJdkROWkVmR2plc3hwSllPcnd0SGJia0ZGSVNOSkNsUDBFUXh1TmVlblFsNHlkTTNNRnZ4alBUVDZPQ0dhTy1pOXlwZGNBVUt4bE5fMmpuay1ISmVwY2RhcXBNRjQ1QTkzYnVKZEotX1Y2X3FwUFV2ZDhEandCbUJENFVicklsMDY1MVZ2eG9LRnFzc2luWWRlWEdRNjE1SE1Qa2JKTklmOXh4cll1bk9OMG810gG-AUFVX3lxTE9IbDl2RlB4aGpCOVJGMXZXajc3Tk5jdGVreDBLa3dxT2lNdE1jaF9KeHRhREhaeUlHMi1jcEp1b2JBdmI0NnYwUURoNWhoc3VmODU0M2NHRkZnX21udS1Sa1Q5dzdTd3BTZjAtbHFwTHVhVmMtczc3N3FPdVBFeFQtcWlUd3lnWXV3SjYtMEY5MGkxVWpETHA5U2F0UGh4R3QwOWg3T0pSb2t3OFUwY2JUUnBkVGpDUFpmc1JSV1E?oc=5",
+      "published_at": "Sun, 29 Nov 2026 15:01:38 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Christian sentenced to death over workplace conversation in Pakistan as US group fights to save him - Fox News"
+    },
+    {
+      "id": 161,
+      "category": "Global",
+      "title": "Netanyahu's power-sharing proposal with Eisenkot falls apart - upi",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxObnR6YzJvS0lVQjI5aFBTR2tHMjhWZS1pczAyNXpsa3lIeW1KOFZTZ2M4dzM4YXYwZk1VeE5fRUJUU29QM01odlYwYmtaZnpCT3RkV05PdGY2SFpSa2tiazJqWVc0Q181azNiblpwVH",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObnR6YzJvS0lVQjI5aFBTR2tHMjhWZS1pczAyNXpsa3lIeW1KOFZTZ2M4dzM4YXYwZk1VeE5fRUJUU29QM01odlYwYmtaZnpCT3RkV05PdGY2SFpSa2tiazJqWVc0Q181azNiblpwVHIyMXVpWDU5dWFUQVVEMEZGR0U0QnVZNGvSAYwBQVVfeXFMTzhGeUxlNkxzNFV2c0ZDQkJwaWtSMTdic0dJOGFob0FqS3Z0NmtNUEFWM25uaGJHZ0R3SUdpZFNmbTJkSWs5UXIwNjBtTzRudmRkZWxKR2tyVXRJdmRJdTQ5aDVndUkwclJYZG5wUjNmV3k2cjU3dUVFRHFPVm1HN1R1ZF90Y2dUZURCSlE?oc=5",
+      "published_at": "Sun, 29 Nov 2026 15:00:47 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Netanyahu's power-sharing proposal with Eisenkot falls apart - upi"
+    },
+    {
+      "id": 240,
+      "category": "News",
+      "title": "『ポケットモンスター』シリーズ30周年を記念した画集『ポケットモンスター ビジュアルアートブック』の中面を一部追加公開！オープニングムービーや名シーンの場面カットを収録！ 12月18日（金）、3冊同時発売！ - Newscast.jp",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zTWo2cFlJbVpaTlQ5a0VJdmt3NWV3U19uNlJaSUFaV0V4VVBGMngtNVhIdzB6cGRRZkVSQ2dCc182S0FsLVVZSW5aOFhLRTg?oc=5\" target=\"_blank\">『ポケットモンスター』シリーズ30周年を",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zTWo2cFlJbVpaTlQ5a0VJdmt3NWV3U19uNlJaSUFaV0V4VVBGMngtNVhIdzB6cGRRZkVSQ2dCc182S0FsLVVZSW5aOFhLRTg?oc=5",
+      "published_at": "Sun, 29 Nov 2026 15:00:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "『ポケットモンスター』シリーズ30周年を記念した画集『ポケットモンスター ビジュアルアートブック』の中面を一部追加公開！オープニングムービーや名シーンの場面カットを収録！ 12月18日（金）、3冊同時発売！ - Newscast.jp"
+    },
+    {
+      "id": 246,
+      "category": "News",
+      "title": "悠仁さまの自炊の様子も紹介…秋篠宮さま誕生日記者会見（全文） - 読売新聞",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SX3JBdlE0SG1fVFFkTlFza3RXQlFfM2JjTHdzQWkzOFVDU3B3WGk1eGc5b2M4TDhTNGF5RV93STlLT1h6UU9hTmdYeTlVcWxrRmtWeGd3SnNBSmM3V3FnMjVvSzU1ZDA?oc",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SX3JBdlE0SG1fVFFkTlFza3RXQlFfM2JjTHdzQWkzOFVDU3B3WGk1eGc5b2M4TDhTNGF5RV93STlLT1h6UU9hTmdYeTlVcWxrRmtWeGd3SnNBSmM3V3FnMjVvSzU1ZDA?oc=5",
+      "published_at": "Sun, 29 Nov 2026 15:00:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "悠仁さまの自炊の様子も紹介…秋篠宮さま誕生日記者会見（全文） - 読売新聞"
+    },
+    {
+      "id": 141,
       "category": "Global",
       "title": "Iran Presses for Border Security as Iraqi Security Official Visits Tehran - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPblRid3Z6UThaUnktN2poWmpUQktEUEc5b1dxTFJSRTRGN2FJMXlHaGtJbGJaam80NHJMa1RXR1h4WWlGMHRwdXg0VEwwN0xTNmlnazBTajljNGRrLUhaQ1YyODRGdnRNT3doN1NXbk",
@@ -387,29 +783,18 @@
       "translated_title": "Iran Presses for Border Security as Iraqi Security Official Visits Tehran - U.S. News & World Report"
     },
     {
-      "id": 190,
+      "id": 138,
       "category": "Global",
-      "title": "Ecstasy pills shaped like Jeffrey Epstein’s face seized in Spain - The Telegraph",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGkxU0J2dDJISmh4STJhNWtBVHNrMVNCaDU2SklfbHU1LVhyNXJTXy01aDVhWHhCM2N5MVk5SFdNZ3ozZE5HVHFNTTJOS3lnZE8zNTVwYkxkdG1kRkVHQ29EUEppYmVIdEg3OHFOLV",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGkxU0J2dDJISmh4STJhNWtBVHNrMVNCaDU2SklfbHU1LVhyNXJTXy01aDVhWHhCM2N5MVk5SFdNZ3ozZE5HVHFNTTJOS3lnZE8zNTVwYkxkdG1kRkVHQ29EUEppYmVIdEg3OHFOLVVwMmgwaTEwNXJTVWNxUTU3alNSbk1HYnYzMkV0TzRBdkc0OGREZFQ0UVd6VjhTWUE1NVVmdDM4amtTRkZVQjBJ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 14:30:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Ecstasy pills shaped like Jeffrey Epstein’s face seized in Spain - The Telegraph"
-    },
-    {
-      "id": 239,
-      "category": "News",
-      "title": "充電の頻度を減らせる最大約100時間再生のヘッドフォン「Marshall Major V」がセールで26％オフの1万6980円に - ITmedia Mobile - ITmedia",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9wZTNXODlaT1pRMXp3VGkxX3BIc1ZZbENkRE5xNzhtal9oMVc4MDNscjV1Y2p1MnlBTzkwLXlYQTJzalZrQklrWlB1aUt4UUwzN0o2TlgxMlAtUnhpVk1MRkIzT0Vuci04Sm",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wZTNXODlaT1pRMXp3VGkxX3BIc1ZZbENkRE5xNzhtal9oMVc4MDNscjV1Y2p1MnlBTzkwLXlYQTJzalZrQklrWlB1aUt4UUwzN0o2TlgxMlAtUnhpVk1MRkIzT0Vuci04Sms3TEs3QdIBaEFVX3lxTE5GVklzVjhSMmFwQUFmMlRBX1l5MGc2ZE01eE1OZWtvZk4tRldsZnVjT2xYUHFlMFdfdzdNTnZPTVVkWmdKTHVzRXNBcUFiLUUwT0ZhUnNYd0gxWGRGYVRmU08waEdxTkI1?oc=5",
-      "published_at": "Sun, 29 Nov 2026 14:29:00 GMT",
+      "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - Audacy",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0xlYjdwTG44ZzlSQmh5enhrZUhZZ3c2T3BVN2JIWmNLcGdfOXl4WTJWSEw2MENzbEFidjlVcWVJZjJEWlhLWFFScFE2bXF2UEtIVTZNa2RsQXdNWTNyclVZeHNDUkxSVGJ1WkxCSH",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0xlYjdwTG44ZzlSQmh5enhrZUhZZ3c2T3BVN2JIWmNLcGdfOXl4WTJWSEw2MENzbEFidjlVcWVJZjJEWlhLWFFScFE2bXF2UEtIVTZNa2RsQXdNWTNyclVZeHNDUkxSVGJ1WkxCSHNzdDdfR1dka3FZMG9JU1dfcmRvMjZyeEd3UEM1SUE3ZjBFMEhDUGJLeXJvV1pnaVJ1VFlmVFZVb0h5eEk?oc=5",
+      "published_at": "Sun, 29 Nov 2026 14:27:00 GMT",
       "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "充電の頻度を減らせる最大約100時間再生のヘッドフォン「Marshall Major V」がセールで26％オフの1万6980円に - ITmedia Mobile - ITmedia"
+      "source_name": "Google News World",
+      "translated_title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - Audacy"
     },
     {
-      "id": 135,
+      "id": 143,
       "category": "Global",
       "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government' - Audacy",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNakZpZm50OVhQTW9LeDdMWlo0WG5jN1k3SFJ2djQwbzRoQnk5YURFM0F5OHFSQW5sOWlnR0FCREM4YkM5TlBzUTlxTjBnaTBDTGdtSHBwVTdzSzZxX2VsSWFFSC1wdDlvQWJpbWFDTk",
@@ -420,18 +805,18 @@
       "translated_title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government' - Audacy"
     },
     {
-      "id": 220,
+      "id": 131,
       "category": "Global",
-      "title": "Activists clash with police at ‘far-Right’ traditional French feast - The Telegraph",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHVZcWw0djlEY3pmNVVQcXdOYjVPSjhaMURCS1FQZ1N0WEROckljNFNSSUVnVGpRNjZnUVViN0J4ZHRla18zcXB5dFRhanpMR3hQdmJnNjU4MERWeUdSdktkUnVsTnJndHQwN1ZTa1",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHVZcWw0djlEY3pmNVVQcXdOYjVPSjhaMURCS1FQZ1N0WEROckljNFNSSUVnVGpRNjZnUVViN0J4ZHRla18zcXB5dFRhanpMR3hQdmJnNjU4MERWeUdSdktkUnVsTnJndHQwN1ZTa1E4WkEwZ3R1azFpVjZXcFhjS0hpTGlsSnU2Vmk3S05qZmY2TzBQbU5uRC1oZVZyT3RSMWJYdlpvRm5vcVln?oc=5",
-      "published_at": "Sun, 29 Nov 2026 14:02:00 GMT",
+      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5\" target=\"_blank\">NBC News - Breaking Headlines and Video Repor",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+      "published_at": "Sun, 29 Nov 2026 14:15:57 GMT",
       "importance": 1,
       "source_name": "Google News World",
-      "translated_title": "Activists clash with police at ‘far-Right’ traditional French feast - The Telegraph"
+      "translated_title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News"
     },
     {
-      "id": 101,
+      "id": 105,
       "category": "Product",
       "title": "普通のG-SHOCKでは満足できない。2本目以降を選ぶなら変わり種タイプ",
       "summary": "個性的な機能とデザインを兼ね備えた変わり種のG-SHOCK3選。",
@@ -442,7 +827,29 @@
       "translated_title": "普通のG-SHOCKでは満足できない。2本目以降を選ぶなら変わり種タイプ"
     },
     {
-      "id": 237,
+      "id": 234,
+      "category": "News",
+      "title": "パキスタン軍、フーシ派の攻撃続くサウジに部隊派遣　防衛を強化 - ｄメニューニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWRtUUtvLXpBd0hHZVJMMkNUd2FaeDMyNW84WWU1cTZuYVFLY0F5UjAzSWVtOWkwbTBLdk9sTE94V2pLMlA2VEVBTXdKTDU1c0cyUUdOVERVTi1SZVBSQ0xVd3pvVlRtVX",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWRtUUtvLXpBd0hHZVJMMkNUd2FaeDMyNW84WWU1cTZuYVFLY0F5UjAzSWVtOWkwbTBLdk9sTE94V2pLMlA2VEVBTXdKTDU1c0cyUUdOVERVTi1SZVBSQ0xVd3pvVlRtVXNoMzZubTNiX01zWGlteDZ6WmNVV2RZem5XeTVuQTBHaWJQSkFzM0prd9IBlwFBVV95cUxNcWYtY1ZvbXVNaEd5VFVGcHNxclZYTlJWRUthREZPWW9sYUF0NTQ5UEE1WnljMGRVTVJDR0FpWExNN0VSXzRLVVc0MzdJc2pROVRTbmZhTXJzeEl3dUNMeEYyZldtZlZmcTIxUmdpWjVjMjBwUzBzQ1lxU0VyeEI2OFoydk53Z0NmNlRCUVNFLW4yT21BOXpn?oc=5",
+      "published_at": "Sun, 29 Nov 2026 13:59:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "パキスタン軍、フーシ派の攻撃続くサウジに部隊派遣　防衛を強化 - ｄメニューニュース"
+    },
+    {
+      "id": 136,
+      "category": "Global",
+      "title": "EWTN News explains: What is Advent anyway? - Catholic World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPWXg5NnNNTGdaY3Zid042dDZKX1ljUmpqbUpVVWkxQ2NCdXk1bGo5QjFfNGVsbUdQQWhZM2x2ZkFBb3lfVTUycXFjMS04a1owU3plMEtkM0tVd0QwWjFFQzRMR3M5UlpNU0ZzVXB6SX",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWXg5NnNNTGdaY3Zid042dDZKX1ljUmpqbUpVVWkxQ2NCdXk1bGo5QjFfNGVsbUdQQWhZM2x2ZkFBb3lfVTUycXFjMS04a1owU3plMEtkM0tVd0QwWjFFQzRMR3M5UlpNU0ZzVXB6SXBZNWRkTmZ3VVZzeXFNSkhzMUZ5QksySTdHT013cC1FR1pYUQ?oc=5",
+      "published_at": "Sun, 29 Nov 2026 13:57:28 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "EWTN News explains: What is Advent anyway? - Catholic World Report"
+    },
+    {
+      "id": 236,
       "category": "News",
       "title": "政府 国内間通信監視へ検討本格化 - Yahoo!ニュース",
       "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6NFJoN1k0NG9ReUE0cDJEUHZuNE9iZWloZUt2MGtiSHJvdzB3WDkyaXZoS2plRW92VnlIVWIycExYcXAtdk1LWkVxem5BTXdF?oc=5\" target=\"_blank\">政府 国内間通信監視へ",
@@ -453,7 +860,7 @@
       "translated_title": "政府 国内間通信監視へ検討本格化 - Yahoo!ニュース"
     },
     {
-      "id": 161,
+      "id": 178,
       "category": "Global",
       "title": "Benjamin Netanyahu holds talks with Gadi Eisenkot after offer to relinquish power temporarily - Sky News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDhxTVFuRWkzbUhlMXZqOFZCelVjZmZpWHRuMDhRamc3bHNRWFZfWE1kMFBaRnJMaV9EM0tTZzJCcXRhMGVoR05vbXF1bF94Wk0yNzlBcTF4VjBtd1dlTTZ0ZXVTUVBhb0k0bHhKVj",
@@ -464,7 +871,18 @@
       "translated_title": "Benjamin Netanyahu holds talks with Gadi Eisenkot after offer to relinquish power temporarily - Sky News"
     },
     {
-      "id": 127,
+      "id": 221,
+      "category": "News",
+      "title": "三軒茶屋駅の男性死亡 逃走の男が出頭、逮捕「亡くなったとニュースで知り交番に来た」 - 産経ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1XcmxrSjNRNzI5RnBwLVBiS092cHRJX0tmaU56dk9YcWhkLV95S244NUY1OE5vSTgzSFk5NG85R1JreTd3MkxZTUF0LXhrTFF3QnJxdXV6clFGZTVoZ0NkUV9sZ25TVjU5ZT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XcmxrSjNRNzI5RnBwLVBiS092cHRJX0tmaU56dk9YcWhkLV95S244NUY1OE5vSTgzSFk5NG85R1JreTd3MkxZTUF0LXhrTFF3QnJxdXV6clFGZTVoZ0NkUV9sZ25TVjU5ZTVjWHA0SktRZmE1YVE?oc=5",
+      "published_at": "Sun, 29 Nov 2026 13:47:41 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "三軒茶屋駅の男性死亡 逃走の男が出頭、逮捕「亡くなったとニュースで知り交番に来た」 - 産経ニュース"
+    },
+    {
+      "id": 164,
       "category": "Global",
       "title": "Gunmen Kill 11 in Ambush on Vehicles Carrying Coal Miners in Restive Southwestern Pakistan - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT3ZKbW5Rd0NWNExkeEMtcEJscTZjRjMyaEhwbTN6bUNYRlY1eWtBb0IxdkF3VWFmRjFMem04NTluOEVxUHczY1FRNzBWaE1TNG5UZlUtbzhQdnprcmVGaEhpYllOSk9makVIMk43VU",
@@ -475,7 +893,7 @@
       "translated_title": "Gunmen Kill 11 in Ambush on Vehicles Carrying Coal Miners in Restive Southwestern Pakistan - U.S. News & World Report"
     },
     {
-      "id": 102,
+      "id": 106,
       "category": "Product",
       "title": "蚊を放ってデング熱を防ぐ逆転発想。4年がかりの実験で感染が約7割減",
       "summary": "11月21日に発表されたブラジル・ベロオリゾンテでの4年間の試験結果によると、ボルバキア細菌を持つ蚊を放った地区では、6〜11歳の子どものデングウイルスなどの感染が約7割減少した。",
@@ -486,150 +904,29 @@
       "translated_title": "蚊を放ってデング熱を防ぐ逆転発想。4年がかりの実験で感染が約7割減"
     },
     {
-      "id": 149,
-      "category": "Global",
-      "title": "Gunmen kill 11 in ambush on vehicles carrying coal miners in restive southwestern Pakistan - Audacy",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPVW1fR3JiSnhJWFJsUzFCRzJ6Z25mdV9fdWRfXzc3Y1F1ZTZVd1ZtaUd1UkZpTERSbmxvQTJkVHFWcjVfMkJFcWtCOFhjVDlhUF83SUZzZUNMM2R1SlBqXzZaakdodnRpd0Q5T3ZyWj",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVW1fR3JiSnhJWFJsUzFCRzJ6Z25mdV9fdWRfXzc3Y1F1ZTZVd1ZtaUd1UkZpTERSbmxvQTJkVHFWcjVfMkJFcWtCOFhjVDlhUF83SUZzZUNMM2R1SlBqXzZaakdodnRpd0Q5T3ZyWjdpdHc4QzJwVTRnZzNIMFF6eDNDdUhKZzh2ZG4zYUlJM3l6a1ZBbmxsTWZEVFJhS0o0MmVrN2FGd21PODR1YnJndjJfdGI4VTQ1SEg2bWU1ZlhFNUNCRkI1MmJR?oc=5",
-      "published_at": "Sun, 29 Nov 2026 13:30:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Gunmen kill 11 in ambush on vehicles carrying coal miners in restive southwestern Pakistan - Audacy"
-    },
-    {
-      "id": 139,
-      "category": "Global",
-      "title": "Magnitude 5 earthquake hits California - Sky News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBHZkRfM3ljdUFhaDdqV1JvX2Zxdm5kN3pfaUdNLXZPQWVWSUJFUlVFRkJDYllGY3J2Ml9nMzgtb2ppZkhfVE9wRUFmVVA2TTU3ZjRHZVVsdVFhQTc4VmRZeG9Hdm5RckhEOUYtNWRjZF",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHZkRfM3ljdUFhaDdqV1JvX2Zxdm5kN3pfaUdNLXZPQWVWSUJFUlVFRkJDYllGY3J2Ml9nMzgtb2ppZkhfVE9wRUFmVVA2TTU3ZjRHZVVsdVFhQTc4VmRZeG9Hdm5RckhEOUYtNWRjZF9QVjhQQjIxbzhCa1cwUW8?oc=5",
-      "published_at": "Sun, 29 Nov 2026 13:25:10 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Magnitude 5 earthquake hits California - Sky News"
-    },
-    {
-      "id": 243,
+      "id": 227,
       "category": "News",
-      "title": "尾上右近が結婚「大切な存在」 - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yenBHbDJqT0tOZFVSNzBKanh0MGhEeVNVd20zWkN0eFBCbGdyal9CajVRN0w1aWk4eXVVVjk3MVpyV0pSaFF6MGpsQzNNMlpr?oc=5\" target=\"_blank\">尾上右近が結婚「大切な",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yenBHbDJqT0tOZFVSNzBKanh0MGhEeVNVd20zWkN0eFBCbGdyal9CajVRN0w1aWk4eXVVVjk3MVpyV0pSaFF6MGpsQzNNMlpr?oc=5",
-      "published_at": "Sun, 29 Nov 2026 13:22:19 GMT",
+      "title": "【地震情報】鹿児島 長島町で震度3 津波の心配なし - NHKニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MYklLNEpnVl9yZzhDckhGSmNFQklCckZnZ0VGSGtObjFfalZmRDA2bm0yeHlWdVlSakxqRGVfVXpfZUJDSHl2VzBaamN5OUFHVExWdllvWEZyc3IyYmlZ?oc=5\" target=",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MYklLNEpnVl9yZzhDckhGSmNFQklCckZnZ0VGSGtObjFfalZmRDA2bm0yeHlWdVlSakxqRGVfVXpfZUJDSHl2VzBaamN5OUFHVExWdllvWEZyc3IyYmlZ?oc=5",
+      "published_at": "Sun, 29 Nov 2026 12:54:03 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "尾上右近が結婚「大切な存在」 - Yahoo!ニュース"
+      "translated_title": "【地震情報】鹿児島 長島町で震度3 津波の心配なし - NHKニュース"
     },
     {
-      "id": 247,
+      "id": 237,
       "category": "News",
-      "title": "増田陸、堤聖也下し“真の王者”に バム、井上拓真らと激突に意欲「強い選手とできればそれでいい」（THE ANSWER） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9INWRjeTRlc3ZqSFNLeEQ0VU84VXRVMjZwOHdqN012TkNvSVp6bjVoY3VNRXZ4a0ZZWUI3M1BwLXZmcWhWaFpneVJTcjNfRnJLNUI2bTFSRWFaaWRSMzZ6ajdLd2dTUzMwOH",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9INWRjeTRlc3ZqSFNLeEQ0VU84VXRVMjZwOHdqN012TkNvSVp6bjVoY3VNRXZ4a0ZZWUI3M1BwLXZmcWhWaFpneVJTcjNfRnJLNUI2bTFSRWFaaWRSMzZ6ajdLd2dTUzMwOHJnM2NWYXU2ekU0RHpFX3FLZWROZjg?oc=5",
-      "published_at": "Sun, 29 Nov 2026 13:21:37 GMT",
+      "title": "【速報】NHK文化センターで121万人分漏えい - 47NEWS",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE90eU5idlIxWnI4SS1qMHBpblczQjg2X3V1SzJ5RV9Pd0dlY2t2dFBkMUJOVThBXzVmUUwweUxBdk1OZ3U3T3lNYlNuQQ?oc=5\" target=\"_blank\">【速報】NHK文化センターで121",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90eU5idlIxWnI4SS1qMHBpblczQjg2X3V1SzJ5RV9Pd0dlY2t2dFBkMUJOVThBXzVmUUwweUxBdk1OZ3U3T3lNYlNuQQ?oc=5",
+      "published_at": "Sun, 29 Nov 2026 12:13:59 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "増田陸、堤聖也下し“真の王者”に バム、井上拓真らと激突に意欲「強い選手とできればそれでいい」（THE ANSWER） - Yahoo!ニュース"
+      "translated_title": "【速報】NHK文化センターで121万人分漏えい - 47NEWS"
     },
     {
-      "id": 137,
-      "category": "Global",
-      "title": "The European city 'on the edge of the free world' seals its gates to Russia - CBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5tSkdvVjJZWlVxT1dhZFZGTW1MblJ0YmFIcnZYaFpvOHZUMzVGQXlVeDRKQ0lRa1dCNFI5WTZrMklKQkc3Wm9RSFF3SzE5bFYzckJjWU55a2hPeFJRcW1pdEoxZHdDRzdEcC00LVdaRX",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tSkdvVjJZWlVxT1dhZFZGTW1MblJ0YmFIcnZYaFpvOHZUMzVGQXlVeDRKQ0lRa1dCNFI5WTZrMklKQkc3Wm9RSFF3SzE5bFYzckJjWU55a2hPeFJRcW1pdEoxZHdDRzdEcC00LVdaRXY3Z3U1MldURg?oc=5",
-      "published_at": "Sun, 29 Nov 2026 13:19:58 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "The European city 'on the edge of the free world' seals its gates to Russia - CBC"
-    },
-    {
-      "id": 229,
-      "category": "News",
-      "title": "ヒョウ死ぬ 同居したオスが首かみ - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLY2Zub2lINWd5UzY3QXRqeFhPenU4TDhfVmFEcWpBV2VpRm53LWFsYWVUclllWGQzUUNuOG10eGs5UHU2LTA1c0RCYkd0QVRu?oc=5\" target=\"_blank\">ヒョウ死ぬ 同居したオ",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLY2Zub2lINWd5UzY3QXRqeFhPenU4TDhfVmFEcWpBV2VpRm53LWFsYWVUclllWGQzUUNuOG10eGs5UHU2LTA1c0RCYkd0QVRu?oc=5",
-      "published_at": "Sun, 29 Nov 2026 13:19:26 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "ヒョウ死ぬ 同居したオスが首かみ - Yahoo!ニュース"
-    },
-    {
-      "id": 236,
-      "category": "News",
-      "title": "NHK文化センターで個人情報漏えい 121万人分か | NHKニュース | サイバー攻撃、ＡＩ・ネット・ＩＴ - NHKニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5UmZPRTAwNkVtRC1HZnhlQURkSTIxU2QyRG5FOHkxY1BIUG84UjBLV3pmZVpleGMyV195aTMzOUJjcU9CQWFyT2dsdElrUTNDN3JMaEg5U2paNFNqOEU0?oc=5\" target=",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5UmZPRTAwNkVtRC1HZnhlQURkSTIxU2QyRG5FOHkxY1BIUG84UjBLV3pmZVpleGMyV195aTMzOUJjcU9CQWFyT2dsdElrUTNDN3JMaEg5U2paNFNqOEU0?oc=5",
-      "published_at": "Sun, 29 Nov 2026 13:05:04 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "NHK文化センターで個人情報漏えい 121万人分か | NHKニュース | サイバー攻撃、ＡＩ・ネット・ＩＴ - NHKニュース"
-    },
-    {
-      "id": 157,
-      "category": "Global",
-      "title": "Eight foreign ministers urge PA to hold elections in early 2027 - JNS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2dxaWJMT1ZieFN2Uk1PblBJU0tzWXdSMXVQUU9rR0Y0Uk5LNml0YWxiMFBYcFVQMHYzaG5EYTQ3YU40WmlQaDdaNkZhY1k3ZzQ5UWQ3ZUpuRGdoT3hOWkhzc01mY0FTdHZ6MWsyTk",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2dxaWJMT1ZieFN2Uk1PblBJU0tzWXdSMXVQUU9rR0Y0Uk5LNml0YWxiMFBYcFVQMHYzaG5EYTQ3YU40WmlQaDdaNkZhY1k3ZzQ5UWQ3ZUpuRGdoT3hOWkhzc01mY0FTdHZ6MWsyTkJ1NUlseXJPWk94dHpRMnlyUnh2ckExek9sdXN0QW1XUHptTTE5OHVra3lR?oc=5",
-      "published_at": "Sun, 29 Nov 2026 12:45:18 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Eight foreign ministers urge PA to hold elections in early 2027 - JNS"
-    },
-    {
-      "id": 242,
-      "category": "News",
-      "title": "AndroidをPC化する無料アプリ。最初は半信半疑だったけど、これは便利だ - ライフハッカー",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWlRpZTk5RHBjMURlZFZRVjRaODZxSmVBaFplWE5LVmF1bUhCQW1hWkdrUk9DUGg1QmgzaTZhNXJCY3hNeC1jYUhLMTMySmFuU0xlS3pQZ3BKVUw5Mmk1d29Eb0RXQ1R5ZEkxcEp3?o",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWlRpZTk5RHBjMURlZFZRVjRaODZxSmVBaFplWE5LVmF1bUhCQW1hWkdrUk9DUGg1QmgzaTZhNXJCY3hNeC1jYUhLMTMySmFuU0xlS3pQZ3BKVUw5Mmk1d29Eb0RXQ1R5ZEkxcEp3?oc=5",
-      "published_at": "Sun, 29 Nov 2026 12:30:00 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "AndroidをPC化する無料アプリ。最初は半信半疑だったけど、これは便利だ - ライフハッカー"
-    },
-    {
-      "id": 121,
-      "category": "Global",
-      "title": "Spain’s bellwether election will have big repercussions – for Europe and the world - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPcU5kRGlfQ2dKRlBjZWdLUXFrSHJRR2Faa05ZbG1JSUZvTEdwOFFPNWphSnllN0p6Qk1hUnFqOS03OWtFT1BRS3ZLOFFQVzcwWm5EWW12S3Y5eWtMVmFzd2JyMFdmVmxsQ2pkM1RBZX",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcU5kRGlfQ2dKRlBjZWdLUXFrSHJRR2Faa05ZbG1JSUZvTEdwOFFPNWphSnllN0p6Qk1hUnFqOS03OWtFT1BRS3ZLOFFQVzcwWm5EWW12S3Y5eWtMVmFzd2JyMFdmVmxsQ2pkM1RBZXNtWE1rSjZHOVNTUnVqOUZ4NnNGYkd1RDBPNWxrenhsMHVpaWs4TzhNNTdZZUF5LUsySXJjMw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 12:19:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Spain’s bellwether election will have big repercussions – for Europe and the world - The Guardian"
-    },
-    {
-      "id": 222,
-      "category": "News",
-      "title": "首相会見の分析記事、公開停止 朝日新聞、専門家側に政治資金（共同通信） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5ERzVTWWZOdC10NG9KVUxNT3Y4OGdiUDNvVjJxbm5RRC1hXzV4Rms1MC1sazJVRWh6MGllZDJXNVRTQ21vS3dkbnpvUTJjOTVpX2tnTXZ5dWEwbXc0QlVadXZXOWlSX0FOaT",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ERzVTWWZOdC10NG9KVUxNT3Y4OGdiUDNvVjJxbm5RRC1hXzV4Rms1MC1sazJVRWh6MGllZDJXNVRTQ21vS3dkbnpvUTJjOTVpX2tnTXZ5dWEwbXc0QlVadXZXOWlSX0FOaTZfdkZsS3J1QUNkaWNmYzVFTzdySzA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 12:02:23 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "首相会見の分析記事、公開停止 朝日新聞、専門家側に政治資金（共同通信） - Yahoo!ニュース"
-    },
-    {
-      "id": 246,
-      "category": "News",
-      "title": "EXILE・ATSUSHI「みんなで50万円ずつ出して始めた小さな事務所が25年後、こんなステージに」 「PERFECT YEAR 2026」集大成ライブ（中日スポーツ） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5Wam9RRkxCeTFncDRHeVIzUl9lTzZRdFV0LVY4UzJGdUcwLUlicVJqWnA4em5aVEE5UHVHeURYQl9uQ2t6VlFKQVJ1d1dudU1MWEdtYWkzRXM3V2RLTHFkem1BMDdXY3Z3Mm",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Wam9RRkxCeTFncDRHeVIzUl9lTzZRdFV0LVY4UzJGdUcwLUlicVJqWnA4em5aVEE5UHVHeURYQl9uQ2t6VlFKQVJ1d1dudU1MWEdtYWkzRXM3V2RLTHFkem1BMDdXY3Z3MmlyaG9hcVFrdUdUa3lCalFxb3IzMkE?oc=5",
-      "published_at": "Sun, 29 Nov 2026 12:00:53 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "EXILE・ATSUSHI「みんなで50万円ずつ出して始めた小さな事務所が25年後、こんなステージに」 「PERFECT YEAR 2026」集大成ライブ（中日スポーツ） - Yahoo!ニュース"
-    },
-    {
-      "id": 132,
-      "category": "Global",
-      "title": "Pentecostal leaders pray with Pope Leo and discuss sharing the Gospel - Vatican News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNRElSd3BzZi1MT2pSRG1Id1BMeE5Bc3lUa3ZJV3otREw2ZVA0MUhXb2xBRVlUeFNIYzhPTnhwZ2VHS1F3ZHdXSkI5MEp6aGpqYUwtRUx0M19DTV9BYk1tVnhnMmpsTG9JRF84QmtpM0",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRElSd3BzZi1MT2pSRG1Id1BMeE5Bc3lUa3ZJV3otREw2ZVA0MUhXb2xBRVlUeFNIYzhPTnhwZ2VHS1F3ZHdXSkI5MEp6aGpqYUwtRUx0M19DTV9BYk1tVnhnMmpsTG9JRF84QmtpM01oVlpqLTVyMHBFcUp5MlRHemIxRmFhNjA3eWdqYkZOM3VlVTgxQ2YtT3hGU3hnX2tXRkhHR3dCeDdkdndGMno4MWZpNA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 12:00:01 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Pentecostal leaders pray with Pope Leo and discuss sharing the Gospel - Vatican News"
-    },
-    {
-      "id": 103,
+      "id": 107,
       "category": "Product",
       "title": "Technicsの新作ヘッドホン使ってみた。低音好きは検討すべき逸品でした",
       "summary": "パナソニック公式価格5万9400円のTechnics製ヘッドホンEAH-A1000を米Gizmodoがレビュー。磁性流体ドライバーによる歪みのない低音と高い装着感を評価する一方、ANC性能は他社ライバルに及ばない。",
@@ -640,7 +937,7 @@
       "translated_title": "Technicsの新作ヘッドホン使ってみた。低音好きは検討すべき逸品でした"
     },
     {
-      "id": 148,
+      "id": 167,
       "category": "Global",
       "title": "Philippines' VP Duterte to Testify in Her Impeachment Trial, Lawyer Says - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXZOdFB0UU1SbnVZSFd6SENWdHBxb0hTWjI0bDV3QkxLaDN1aXpTOS14RXQ1QnBQd2w4OUdhZ201X1pnV3gtX0JQSXpTdkFjb0Y5bkRINm9IOF94cEt4TEZ4bEFrUDQwYTFPUGV3Zk",
@@ -651,7 +948,7 @@
       "translated_title": "Philippines' VP Duterte to Testify in Her Impeachment Trial, Lawyer Says - U.S. News & World Report"
     },
     {
-      "id": 140,
+      "id": 169,
       "category": "Global",
       "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use - KSAT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVhUN25YUWJ1WWtaYzBUTEI2Wk04bW1icUpjdkF5NFRfZ01YRi1IWWFLdVhIeEt4SDdnemkzRUNvam1PaTZ1Z2hHanpjdjU5RWEtMUJwd0lOTEVWSDVyNnFEemtJWXFCQ0l2NWRTMD",
@@ -665,7 +962,7 @@
       "id": 231,
       "category": "News",
       "title": "イランが米軍基地攻撃に「スターリンク」利用か イーロン・マスク氏が怒り＆不満も 米紙報道 - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNDkxUmJadEVScC01eVJqd3l4RHAwdzBfQVE4UktwejQxNkY2aEpkZTlsdzYtTndrZU50UmZFWF85RzJGRXdBZGUyT3hWVEtTTnAtREk2Wks0WnNiN3k2bzVlNDZ4MnIwb0",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNDkxUmJadEVScC01eVJqd3l4RHAwdzBfQVE4UktwejQxNkY2aEpkZTlsdzYtTndrZU50UmZFWF85RzJGRXdBZGUyT3hWVEtTTnAtREk2Wks0WnNiN3k2bzVlNDZ4MnIwb0h5elZVV2",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNDkxUmJadEVScC01eVJqd3l4RHAwdzBfQVE4UktwejQxNkY2aEpkZTlsdzYtTndrZU50UmZFWF85RzJGRXdBZGUyT3hWVEtTTnAtREk2Wks0WnNiN3k2bzVlNDZ4MnIwb0h5elZVV25Cd2w2Nk1nd2RkWU5RN00?oc=5",
       "published_at": "Sun, 29 Nov 2026 11:50:33 GMT",
       "importance": 1,
@@ -673,7 +970,40 @@
       "translated_title": "イランが米軍基地攻撃に「スターリンク」利用か イーロン・マスク氏が怒り＆不満も 米紙報道 - Yahoo!ニュース"
     },
     {
-      "id": 134,
+      "id": 243,
+      "category": "News",
+      "title": "「豊臣兄弟！」の足利義昭、尾上右近が結婚 ネット「決して奥方のそばを離れるでないぞ」将軍さま口調で祝福 - Yahoo!ニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1yanNrbE5UWHZRQnRqSjNNbEc0TFgyX1VvRVBWS201MmpIN3pFMjJtLXFsRHJzZk5XenFoREV0YndidkRhRzU3dERHeDJ2TVczR0hBY2M4N2gySW54M2pVNVVUMGZ4YTRBOE1MQlNJNj",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yanNrbE5UWHZRQnRqSjNNbEc0TFgyX1VvRVBWS201MmpIN3pFMjJtLXFsRHJzZk5XenFoREV0YndidkRhRzU3dERHeDJ2TVczR0hBY2M4N2gySW54M2pVNVVUMGZ4YTRBOE1MQlNJNjg0eEtseFFrYm9sdHBtc0E?oc=5",
+      "published_at": "Sun, 29 Nov 2026 11:40:10 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "「豊臣兄弟！」の足利義昭、尾上右近が結婚 ネット「決して奥方のそばを離れるでないぞ」将軍さま口調で祝福 - Yahoo!ニュース"
+    },
+    {
+      "id": 250,
+      "category": "News",
+      "title": "【ボクシング】増田陸が3－0判定勝ちで初防衛成功「拳で語り合えた」前王者堤聖也を返り討ち - 日刊スポーツ",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB0T1lGY2dNdENYLWxzZXZ3ZFp5WEtkZ2hOOENDRUVkaGtPQ0Y1UWNSTGFOeEpudllmUkhJd0w2ZVU4cVpEMFBkcWo1Q2dHTnR0ZWZtVHY5Rm5Ham1Vb04xQW5zcW5NVzEtQz",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0T1lGY2dNdENYLWxzZXZ3ZFp5WEtkZ2hOOENDRUVkaGtPQ0Y1UWNSTGFOeEpudllmUkhJd0w2ZVU4cVpEMFBkcWo1Q2dHTnR0ZWZtVHY5Rm5Ham1Vb04xQW5zcW5NVzEtQzc2Mnp1S0NKZ19OUjJ30gF_QVVfeXFMTWxVVHRGQ01nelNFX04weG5MaUU2M3JQUkd3WkRGc0lNUFhXNy1fSFdWUHhBT1JVVS1TQ0V3RkN1SFF0TjBONU9HeW5ZQ3lXVkktZnBpOTBHc2d0ZFM3bmJER3RNQVBSUUNSVGZMSUdsZ3cxMGRqdVRjVGtxVVdsWQ?oc=5",
+      "published_at": "Sun, 29 Nov 2026 11:38:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "【ボクシング】増田陸が3－0判定勝ちで初防衛成功「拳で語り合えた」前王者堤聖也を返り討ち - 日刊スポーツ"
+    },
+    {
+      "id": 127,
+      "category": "Global",
+      "title": "Israel’s Netanyahu and Eisenkot hold talks on a unity government as postelection deadlock continues - NBC News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPeEJsX0RabXhRYVcwVW5odGlORUwxalVSejVWbGl3WVBGazRVMEFVZnRMVDllSUF5OGhhSTV5ZW5MS3EzR25ReW4zelhkT3ZwbmJUUFVrVEVtWGFiWDRXVlZkNW9MbjE3S0dCOHhZd0",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeEJsX0RabXhRYVcwVW5odGlORUwxalVSejVWbGl3WVBGazRVMEFVZnRMVDllSUF5OGhhSTV5ZW5MS3EzR25ReW4zelhkT3ZwbmJUUFVrVEVtWGFiWDRXVlZkNW9MbjE3S0dCOHhZd0NwSl9OVk9BLVNNem96WGZldkpscmloY3J6YmlVLWxQM0Nrek1qR05QNUhIeURTUzJCYnlYbXRMZ3FvSDBpYnhFcFduemkwcFE2Q2c?oc=5",
+      "published_at": "Sun, 29 Nov 2026 11:34:05 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Israel’s Netanyahu and Eisenkot hold talks on a unity government as postelection deadlock continues - NBC News"
+    },
+    {
+      "id": 147,
       "category": "Global",
       "title": "Yemen War Can End 'Tomorrow' if Houthis Come to the Table, Saudi-Led Coalition Official Says - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZjR5NVhCeWtOTUoxcGNMNW1IVUd1YUh0NmgyUEhJUGVycXphZGtiZU9RWk84TmRwSERFbjJvWHBmQ1hvVktPWDRQVVdqU1FyWmNFaU50M0pVU09sTDlXNklUTlZvMjV5ZHVzSHdHSk",
@@ -684,29 +1014,7 @@
       "translated_title": "Yemen War Can End 'Tomorrow' if Houthis Come to the Table, Saudi-Led Coalition Official Says - U.S. News & World Report"
     },
     {
-      "id": 142,
-      "category": "Global",
-      "title": "Neutral Switzerland Set to Vote to Ease Weapons Exports - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQbDhQZ0x5Y3p0dW5IeWNFRVVvSVdqRVVGNkRXYmd1bUhWQ05md3JQQTRCV3JBSDdmQ1Zwc3lXdWNMN2pQMVp4UXcxQWxDRDBwcFhrUFhyWmRtUXcwaDBVQnlDT0hTREhCWEV2VndaM0",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbDhQZ0x5Y3p0dW5IeWNFRVVvSVdqRVVGNkRXYmd1bUhWQ05md3JQQTRCV3JBSDdmQ1Zwc3lXdWNMN2pQMVp4UXcxQWxDRDBwcFhrUFhyWmRtUXcwaDBVQnlDT0hTREhCWEV2VndaM09HRE9LOUdVeVhCczZzVlZKdnRsczMzckk3Qi1xR1Q4c242eFczSlFxa2JoNVRYVGQweXY3MFlPQjJZc0w5aDY4WTJB?oc=5",
-      "published_at": "Sun, 29 Nov 2026 11:28:55 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Neutral Switzerland Set to Vote to Ease Weapons Exports - U.S. News & World Report"
-    },
-    {
-      "id": 249,
-      "category": "News",
-      "title": "鹿島、サポーター1人を無期限の入場禁止処分 岡山戦の試合中にピッチへ「大旗の投げ込み」 - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9XbDBoVnpzRjBmUlZVNE1JcHAweGdYSEhleC1XNXRPZHRuZVZqLTN6VEVIT09IN0ZoUkxGVTBGSkhmc2JDQTd4b1FtNzdlMEhtYnJ2cmZYVU9FWFdlRUp3d0VHZVczUVp0VE",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XbDBoVnpzRjBmUlZVNE1JcHAweGdYSEhleC1XNXRPZHRuZVZqLTN6VEVIT09IN0ZoUkxGVTBGSkhmc2JDQTd4b1FtNzdlMEhtYnJ2cmZYVU9FWFdlRUp3d0VHZVczUVp0VEtDLWE3NVNYb2FKUTBwZWRQNA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 11:26:48 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "鹿島、サポーター1人を無期限の入場禁止処分 岡山戦の試合中にピッチへ「大旗の投げ込み」 - Yahoo!ニュース"
-    },
-    {
-      "id": 104,
+      "id": 108,
       "category": "Product",
       "title": "沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定",
       "summary": "2026年11月、沖ノ鳥島南東の海底地形ゴジラメガムリオンが国際地質科学連合の地質遺産100選に認定された。長さ約125km、東京都の約3倍の面積を持つ最大級のメガムリオンであり、地下のマントル岩石が露出している。",
@@ -717,40 +1025,18 @@
       "translated_title": "沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定"
     },
     {
-      "id": 224,
+      "id": 228,
       "category": "News",
-      "title": "台湾の統一地方選 与党、全体得票率で逆転「上げ潮」 野党は総統選候補選び混沌 - 産経ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONFZUMEdEVEQwYnBQNy1IQUFlSHcxNGg2V1V4dHBZaFlLRzdEOXlzZzIxMmlGUjlYRndxRFM0cF9nSWFyM2FtUjY3b0xLbUJ4WEdCekdPZnExUjNPOUpuSzlUQmo2MVNtSm",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONFZUMEdEVEQwYnBQNy1IQUFlSHcxNGg2V1V4dHBZaFlLRzdEOXlzZzIxMmlGUjlYRndxRFM0cF9nSWFyM2FtUjY3b0xLbUJ4WEdCekdPZnExUjNPOUpuSzlUQmo2MVNtSmRuajBaclpnU3V1aVVuOFhqMWFiUG1NWDUwOVRVUWpFNFdhSg?oc=5",
-      "published_at": "Sun, 29 Nov 2026 10:52:00 GMT",
+      "title": "板柳町議会が解散／住民投票「賛成」が多数｜速報｜Web東奥 - 東奥日報社",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMlE0cjNNRGpyVDd2SEQ2RG0wZUFpSXljcjNMY1E2SFNBbmJyUlk3UHc1VVJaTGV5Y1AtSWFQSnh6VmY3VFFyT0lZdkVHSlF0UWs5ckdRY1E?oc=5\" target=\"_blank\">",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMlE0cjNNRGpyVDd2SEQ2RG0wZUFpSXljcjNMY1E2SFNBbmJyUlk3UHc1VVJaTGV5Y1AtSWFQSnh6VmY3VFFyT0lZdkVHSlF0UWs5ckdRY1E?oc=5",
+      "published_at": "Sun, 29 Nov 2026 10:41:00 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "台湾の統一地方選 与党、全体得票率で逆転「上げ潮」 野党は総統選候補選び混沌 - 産経ニュース"
+      "translated_title": "板柳町議会が解散／住民投票「賛成」が多数｜速報｜Web東奥 - 東奥日報社"
     },
     {
-      "id": 221,
-      "category": "News",
-      "title": "高市内閣支持41％ 不支持は45％で逆転 毎日新聞世論調査 - 毎日新聞",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XekkxSFdCVDY5UkVxMVJxYVRmQ3FpZ25VMmFZMUxlTU96T2RvOE1lS0xTa1FmU043UV9TWFRhN21GWGZoNk9zbGVZRnJ3aW91VjYwV29STllGV0RCTk5nMU1leVYtYlZE?o",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XekkxSFdCVDY5UkVxMVJxYVRmQ3FpZ25VMmFZMUxlTU96T2RvOE1lS0xTa1FmU043UV9TWFRhN21GWGZoNk9zbGVZRnJ3aW91VjYwV29STllGV0RCTk5nMU1leVYtYlZE?oc=5",
-      "published_at": "Sun, 29 Nov 2026 10:47:00 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "高市内閣支持41％ 不支持は45％で逆転 毎日新聞世論調査 - 毎日新聞"
-    },
-    {
-      "id": 248,
-      "category": "News",
-      "title": "【ボクシング】寺地拳四朗　初防衛成功　新しい家族の存在を力に、世界戦20戦目の節目を飾る - 日刊スポーツ",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9JRkpTOGM1WFdjd0FUYTQxbkQ4eTZ0b2lYOXJGamVwcTMxa3VhUUwwdk1RQ0gyZmFJOXVRVmFiSUJlR2g5d3lVaWVXUmhhWFVjZjdXQlBlMGcyNkVZckVmUzlnanRGZTVUZl",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JRkpTOGM1WFdjd0FUYTQxbkQ4eTZ0b2lYOXJGamVwcTMxa3VhUUwwdk1RQ0gyZmFJOXVRVmFiSUJlR2g5d3lVaWVXUmhhWFVjZjdXQlBlMGcyNkVZckVmUzlnanRGZTVUZlpLMFpPcVdwTkR3ZHVn0gF_QVVfeXFMTXBlWml1QTdGSlBDTzZ0NFdnVFV1RkVoWWt1TWw5LU9wQVZBc1ZNU1lkRFktbExlMHFsSFR5eThsSFJ1ZkRvSWhPRl9vVkxENXRsaGZRUFhrS1hmMHlXLWdkMDVMSVktTzFZVzRJWU1KMWFrcDJYeUtLS2puVkcxbw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 10:44:00 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "【ボクシング】寺地拳四朗　初防衛成功　新しい家族の存在を力に、世界戦20戦目の節目を飾る - 日刊スポーツ"
-    },
-    {
-      "id": 105,
+      "id": 109,
       "category": "Product",
       "title": "データセンターの熱でトマトを育てよう。東京ドーム約14個分の巨大温室計画が始動",
       "summary": "米コロラド州で計画中の約110ヘクタールの農業施設では、データセンターの排熱を温室の暖房に利用する。温室の面積は最大約65ヘクタールで、トマトやベリー類などを栽培。2027年春の着工を目指している。",
@@ -772,7 +1058,18 @@
       "translated_title": "Bangladesh would face ‘kicks from the boots of the Pakistani military’ without independence: Hasina | World News - Hindustan Times"
     },
     {
-      "id": 106,
+      "id": 186,
+      "category": "Global",
+      "title": "Russian attack kills 7 in northern Ukraine | NHK WORLD-JAPAN News - NHKニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GMy1BOXJxV1pWQjhWRS1KTHVrUEh2enZyTG9VV0hXTzItSWM5NElIMjl3TnRMLUlhX2VPbnY1cmhFTjdoRzdwcUdCN1JxaE1Ecm1Yc0lNVUJNZ2VFS3djZl95MA?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GMy1BOXJxV1pWQjhWRS1KTHVrUEh2enZyTG9VV0hXTzItSWM5NElIMjl3TnRMLUlhX2VPbnY1cmhFTjdoRzdwcUdCN1JxaE1Ecm1Yc0lNVUJNZ2VFS3djZl95MA?oc=5",
+      "published_at": "Sun, 29 Nov 2026 10:15:16 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Russian attack kills 7 in northern Ukraine | NHK WORLD-JAPAN News - NHKニュース"
+    },
+    {
+      "id": 110,
       "category": "Product",
       "title": "サムスン太っ腹。Galaxy Z Fold8 Ultraが4.4万円OFFになりました",
       "summary": "Amazonブラックフライデー先行セールにてSamsungのGalaxy Z Fold8 Ultraが約4万4000円オフの過去最安値で登場している。",
@@ -783,337 +1080,40 @@
       "translated_title": "サムスン太っ腹。Galaxy Z Fold8 Ultraが4.4万円OFFになりました"
     },
     {
-      "id": 223,
+      "id": 229,
       "category": "News",
-      "title": "東京 三軒茶屋駅通路で男性殴り死亡させた疑い 32歳会社員逮捕 - NHKニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uZ1NadjdSbGc0eUlJeFlzemVvbWpMa3RKWTgyM0xmOTRIWjZqU2dlRVdUa0hlempIcGhIUkp1NjluTXVlcVgtSHI1Snp6VTd4OHlqNzNRNXNiS1hoZDlB?oc=5\" target=",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uZ1NadjdSbGc0eUlJeFlzemVvbWpMa3RKWTgyM0xmOTRIWjZqU2dlRVdUa0hlempIcGhIUkp1NjluTXVlcVgtSHI1Snp6VTd4OHlqNzNRNXNiS1hoZDlB?oc=5",
-      "published_at": "Sun, 29 Nov 2026 10:01:00 GMT",
+      "title": "辺野古転覆事故、乗船生徒の保護者に同志社が説明会…武石知華さんの父「引き続き説明求めていきたい」 - 読売新聞",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pUTJZbUdSZ3Q4QXVpNzNZRVE0STd3bG12X1AtcldZeVROQlQyeWx4MEZOeF9YZkZ2QUp4TzBiOFFuQ240UDk2QVZoMnVqTnlMMm9lMmpFZ2E0a0M1SlI5Y2dSLU5nZw?oc=",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pUTJZbUdSZ3Q4QXVpNzNZRVE0STd3bG12X1AtcldZeVROQlQyeWx4MEZOeF9YZkZ2QUp4TzBiOFFuQ240UDk2QVZoMnVqTnlMMm9lMmpFZ2E0a0M1SlI5Y2dSLU5nZw?oc=5",
+      "published_at": "Sun, 29 Nov 2026 10:15:00 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "東京 三軒茶屋駅通路で男性殴り死亡させた疑い 32歳会社員逮捕 - NHKニュース"
+      "translated_title": "辺野古転覆事故、乗船生徒の保護者に同志社が説明会…武石知華さんの父「引き続き説明求めていきたい」 - 読売新聞"
     },
     {
-      "id": 107,
-      "category": "Product",
-      "title": "オーロラの下から、緑のレーザーが空中へ。北極圏の観測所で一体なにが？",
-      "summary": "NASAがノルウェーのスバールバル諸島にある観測所から人工衛星に向けて緑色のレーザーを照射する理由と、北極圏という立地が氷の正確な観測に果たす役割を解説。",
-      "url": "https://www.gizmodo.jp/article/2611-nasa-laser-aurora-satellite/",
-      "published_at": "Sun, 29 Nov 2026 10:00:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "オーロラの下から、緑のレーザーが空中へ。北極圏の観測所で一体なにが？"
-    },
-    {
-      "id": 241,
+      "id": 224,
       "category": "News",
-      "title": "壊れたSwitchを任天堂へ修理に出したら……返ってきた“まさかの状態”が27万表示「すごい」「ホスピタリティー」（ねとらぼ） - Yahoo!ニュース",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZQi1xc1ZhczluOGdxWHlKQXRsM29Dak1HZDF1dVRGV3NmRDY4YUhZNG5kc3FmMi15aEUwYk4yb3JFSVRseHkxNndDUGJIWmpPMThQY2pNRTBNY2dSZVZqNjFYX05pckNMMFZqN3dNbE",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZQi1xc1ZhczluOGdxWHlKQXRsM29Dak1HZDF1dVRGV3NmRDY4YUhZNG5kc3FmMi15aEUwYk4yb3JFSVRseHkxNndDUGJIWmpPMThQY2pNRTBNY2dSZVZqNjFYX05pckNMMFZqN3dNbEhhMHFpUW5GeUVQSG42V3M?oc=5",
-      "published_at": "Sun, 29 Nov 2026 10:00:00 GMT",
+      "title": "宮城山中2人遺体 女子高校生を地理詳しい千葉県に呼び出しか - NHKニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSEs1SzlicE9Sa2Nta0RwbU1QTGdLYXFTRXV6VFV2NWxjWExncU9RMEcyNEtqS0cwUFdnRHJ0WnVGTnlVQzZRLVBXUGhGeFY1OWhiTDlna19kNHRUYU9r?oc=5\" target=",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSEs1SzlicE9Sa2Nta0RwbU1QTGdLYXFTRXV6VFV2NWxjWExncU9RMEcyNEtqS0cwUFdnRHJ0WnVGTnlVQzZRLVBXUGhGeFY1OWhiTDlna19kNHRUYU9r?oc=5",
+      "published_at": "Sun, 29 Nov 2026 10:04:17 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "壊れたSwitchを任天堂へ修理に出したら……返ってきた“まさかの状態”が27万表示「すごい」「ホスピタリティー」（ねとらぼ） - Yahoo!ニュース"
-    },
-    {
-      "id": 250,
-      "category": "News",
-      "title": "ユーリ阿久井政悟は２階級制覇ならず 王者ヒメネスに判定０－３完敗 序盤にペース握られ押し切られる（デイリースポーツ） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9DSU5tZHoyUVlFR19qREVFekdXc3NtMk9NV0JzTDlnSGpsV1A3WnF6eXRIaEE5SnZFd2psLUQxMXBuQ3g1S1F3dnJuZmdNVEdvVk5YVzNaVDdvRGItMXdISHY4QktLVEdSTE",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DSU5tZHoyUVlFR19qREVFekdXc3NtMk9NV0JzTDlnSGpsV1A3WnF6eXRIaEE5SnZFd2psLUQxMXBuQ3g1S1F3dnJuZmdNVEdvVk5YVzNaVDdvRGItMXdISHY4QktLVEdSTERDWEhhckd3M3hVUUlFZEJBc3dPTFE?oc=5",
-      "published_at": "Sun, 29 Nov 2026 09:55:59 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "ユーリ阿久井政悟は２階級制覇ならず 王者ヒメネスに判定０－３完敗 序盤にペース握られ押し切られる（デイリースポーツ） - Yahoo!ニュース"
-    },
-    {
-      "id": 163,
-      "category": "Global",
-      "title": "Partnerships can be essential to delivering fair access - University World News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9aOXV0TkIyU1lFSVpKRjRjeEFDaVpUQWpWOWNIZFpKWlBBSkRMSW5acEJLUVRKMWIybFhOQWNIcTNNVFJadkg4NVZFYjB3ZVNjZzV6VGRoV3RhYVluRmoxd3F3RnRzOHVZalplT0paUz",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aOXV0TkIyU1lFSVpKRjRjeEFDaVpUQWpWOWNIZFpKWlBBSkRMSW5acEJLUVRKMWIybFhOQWNIcTNNVFJadkg4NVZFYjB3ZVNjZzV6VGRoV3RhYVluRmoxd3F3RnRzOHVZalplT0paUzF2OGNvUWN3?oc=5",
-      "published_at": "Sun, 29 Nov 2026 09:44:38 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Partnerships can be essential to delivering fair access - University World News"
-    },
-    {
-      "id": 234,
-      "category": "News",
-      "title": "アフガンの鉱山会社で大規模爆発 近くの学校の生徒ら120人死傷 (2026年11月29日掲載) - ライブドアニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tOXNYeUhuTWR0bWhXY0cyYlJaTVFRazJCV0pHcUl1MENyX0xUMlgydWU0ZWlFTmVmdGtYZG1qWVhaa05WSG8zdzEyaUJ0Nk9mUzJMRUJ6MTEtcHVLQmc?oc=5\" target=\"",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tOXNYeUhuTWR0bWhXY0cyYlJaTVFRazJCV0pHcUl1MENyX0xUMlgydWU0ZWlFTmVmdGtYZG1qWVhaa05WSG8zdzEyaUJ0Nk9mUzJMRUJ6MTEtcHVLQmc?oc=5",
-      "published_at": "Sun, 29 Nov 2026 09:07:00 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "アフガンの鉱山会社で大規模爆発 近くの学校の生徒ら120人死傷 (2026年11月29日掲載) - ライブドアニュース"
-    },
-    {
-      "id": 151,
-      "category": "Global",
-      "title": "Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish! - Sky Sports",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1ZydDJuaVg4NlhNMlEtdGRUYmRzdE83bmw2ODBhb0tlaFVHcWE4N2NDb0VNa3k4UDk4SDdSSzA1TVN0QWtRZ0ZlWnoxVWZ0cXBzaDhCMXcxSkhVRVpuei10WXk0SHJiaHRBdE5iNH",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1ZydDJuaVg4NlhNMlEtdGRUYmRzdE83bmw2ODBhb0tlaFVHcWE4N2NDb0VNa3k4UDk4SDdSSzA1TVN0QWtRZ0ZlWnoxVWZ0cXBzaDhCMXcxSkhVRVpuei10WXk0SHJiaHRBdE5iNHJsRTMzbXFhckhBNUlFbzhIcjhQNWh1bWZ6UDlfMkpydjBocC1ET0RHS3hxeUQxbHdRNEx0WEJmWTkwZkdaSjdRVg?oc=5",
-      "published_at": "Sun, 29 Nov 2026 09:06:40 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish! - Sky Sports"
-    },
-    {
-      "id": 126,
-      "category": "Global",
-      "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones - Click2Houston",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVJ0RHhuVk80T2JvUG1PTUlXMnpGZGUxS3FIdlIyTVBCam41Y2ZPTUNDS2JyTksyb09aclo2R1ZOVFFBTFprdHVSXzN6NzZnVWhPcTAzY0xfdlNVU3ZtRGNZelpZSnAxbVlreDBXWD",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVJ0RHhuVk80T2JvUG1PTUlXMnpGZGUxS3FIdlIyTVBCam41Y2ZPTUNDS2JyTksyb09aclo2R1ZOVFFBTFprdHVSXzN6NzZnVWhPcTAzY0xfdlNVU3ZtRGNZelpZSnAxbVlreDBXWDBHS3hYTy1NR1ZoYmV5NzRjUG1NcGRESjdMWGM4U3BUTUc0QU5pMTBTQVdBX1pRNlFxOHJzSTEtZHY2MUlJSTZmUFB4a1FZdnl2WkZyZUNDbkJsNFJUdTRUajlVV05xbE93QUhsT0dxUGxMNWM?oc=5",
-      "published_at": "Sun, 29 Nov 2026 09:05:56 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones - Click2Houston"
-    },
-    {
-      "id": 143,
-      "category": "Global",
-      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again - Audacy",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnE0MVlnZDlCeTRGbEtKYVBXb2w3c0ltOHoxdFpKUURHbWJYekVzalozX1dveXYxQXY5TUpUbnNJdzFrZ3U5UjBIM0hrZ3pReWJTV1p2N2hPeWk1dnR6Z1BSS1F2OGZObG9LV0ZEUD",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnE0MVlnZDlCeTRGbEtKYVBXb2w3c0ltOHoxdFpKUURHbWJYekVzalozX1dveXYxQXY5TUpUbnNJdzFrZ3U5UjBIM0hrZ3pReWJTV1p2N2hPeWk1dnR6Z1BSS1F2OGZObG9LV0ZEUDR2dnk0cFVCanhHd3E0NE9MdnFDcXRJNmVHc0lhSjlIakNuQldYQ09XTG1mLWVGc3dyQWJYa2xrZGlMUVRW?oc=5",
-      "published_at": "Sun, 29 Nov 2026 09:05:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again - Audacy"
-    },
-    {
-      "id": 108,
-      "category": "Product",
-      "title": "テーブルにもベッドにもフロアにも。スズキの軽バンには「万能ボード」がついてくる",
-      "summary": "スズキの新型軽バン「スペーシアベース」に付属する2枚のマルチボードは、7種のモードを使い分けて車中泊や作業スペースなどに活用できます。",
-      "url": "https://www.gizmodo.jp/article/2611-suzuki-spacia-base-multi-board/",
-      "published_at": "Sun, 29 Nov 2026 09:00:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "テーブルにもベッドにもフロアにも。スズキの軽バンには「万能ボード」がついてくる"
-    },
-    {
-      "id": 136,
-      "category": "Global",
-      "title": "What you need to know about Advent - EWTN News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9mTURxWWZyem1lRFp3WElJbnVjY1hnaVVBRkI0Vm1mcmRYSldjdEl2ZG5waTRkMTRLWF94Z2M1c2tHaFBDMW1PVzFjbWlhRDFYUUdIMkNTdkNBV0JOVXpxdG03U09PVjZXMS1QaFcyan",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mTURxWWZyem1lRFp3WElJbnVjY1hnaVVBRkI0Vm1mcmRYSldjdEl2ZG5waTRkMTRLWF94Z2M1c2tHaFBDMW1PVzFjbWlhRDFYUUdIMkNTdkNBV0JOVXpxdG03U09PVjZXMS1QaFcyanpuOXF5dUlWaTJNdzBLQVE?oc=5",
-      "published_at": "Sun, 29 Nov 2026 09:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "What you need to know about Advent - EWTN News"
-    },
-    {
-      "id": 192,
-      "category": "Global",
-      "title": "'Cancer does change you': Princess of Wales shares a personal story of diagnosis and recovery in documentary - CBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFg1TXdaNGp4NzVsaGwxVVQwdVVRQ3k0QXd5elZZeURXUG05LWNrVUVsN09pcVpuMVhMelNJNUZtQjkwMHJBMFd1T0RaMGtvR19USXo3U1RkdDlrSzFrOTJxQjNZS090MjY1OUhNLV",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFg1TXdaNGp4NzVsaGwxVVQwdVVRQ3k0QXd5elZZeURXUG05LWNrVUVsN09pcVpuMVhMelNJNUZtQjkwMHJBMFd1T0RaMGtvR19USXo3U1RkdDlrSzFrOTJxQjNZS090MjY1OUhNLVVjZXZ2cENSbS02VWV0TmxkMnQyMnFIVXlwVFpZSElyMkNqcElLUndvclE1aklrNFdaNHNwVHBENA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 09:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "'Cancer does change you': Princess of Wales shares a personal story of diagnosis and recovery in documentary - CBC"
-    },
-    {
-      "id": 233,
-      "category": "News",
-      "title": "JNNカメラが捉えた「一時フェンス設置」 中朝国境付近中国・丹東市の鉄道橋周囲で 北京・北朝鮮大使館の新施設も完成か 習主席と会談の可能性 韓国メディア（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAtQVNVOGxPUDNPZ255Z19QU2dwODlzWklkRjZBYWNGckpKQjZQOEZRc0NTenE2NTRCOHlBNE9OSTNRQkNsV3ZGdWxuWnk3bUpKdWRiaHQ5WUZPak8wZGhwRkR0LTEwZDlyTE",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtQVNVOGxPUDNPZ255Z19QU2dwODlzWklkRjZBYWNGckpKQjZQOEZRc0NTenE2NTRCOHlBNE9OSTNRQkNsV3ZGdWxuWnk3bUpKdWRiaHQ5WUZPak8wZGhwRkR0LTEwZDlyTEFrU2tuMmNoTkZaTmdTYmhYa0t5Nk0?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:55:50 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "JNNカメラが捉えた「一時フェンス設置」 中朝国境付近中国・丹東市の鉄道橋周囲で 北京・北朝鮮大使館の新施設も完成か 習主席と会談の可能性 韓国メディア（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース"
-    },
-    {
-      "id": 138,
-      "category": "Global",
-      "title": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news - News4JAX",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWWppWXlYOWp4NXMwTmxVcG8zenpWMUJDNlBrdXJPWHpqX2lCbFplWVI2VE00T1ZKaDlPejhYUmpaTWx6ZVM0WEI1RHFYYWliajlQWERnWUF4QzNwX3o5a2dxNTRzZm5FekJaQVVBWW",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWWppWXlYOWp4NXMwTmxVcG8zenpWMUJDNlBrdXJPWHpqX2lCbFplWVI2VE00T1ZKaDlPejhYUmpaTWx6ZVM0WEI1RHFYYWliajlQWERnWUF4QzNwX3o5a2dxNTRzZm5FekJaQVVBWWJubHBJTFFib1pJOEN3eEg5M0w3UmVyNXFySWxXdDRDVWFrZi1MREp1MVNDWmp1eHlzb2xVcGdBelQ5Nkk5Z1U2MjY2VmhMX3BNRjZYTTl3MDMwc3VkY2V3bDNIUHZBcXRUTXc?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:52:18 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news - News4JAX"
-    },
-    {
-      "id": 145,
-      "category": "Global",
-      "title": "Israel shoots and kills Palestinian man in the occupied West Bank, and other Mideast news - Audacy",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmlMMGtIZEdqRlA1OVQzX25IWl9FYUpxYlp1UzR5c1BDamF2OGZBUlVnT1pZc0l3eWFqcUxNTTlPZWNBS08wOEpSLWhXeFRIa2p4T1VLYzE4OVFNNWhOdnR3aXRKdUFwWXlRU3M4Tm",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmlMMGtIZEdqRlA1OVQzX25IWl9FYUpxYlp1UzR5c1BDamF2OGZBUlVnT1pZc0l3eWFqcUxNTTlPZWNBS08wOEpSLWhXeFRIa2p4T1VLYzE4OVFNNWhOdnR3aXRKdUFwWXlRU3M4Tm1PUFZjM3pJR3VVRzl5QmdGNV9tUWlLMDViaEJ6MEpzcW1JS3JlLXVibnlmUTcwT1V5akw5X2FEZ1JpVnNPRDFN?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:52:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Israel shoots and kills Palestinian man in the occupied West Bank, and other Mideast news - Audacy"
-    },
-    {
-      "id": 147,
-      "category": "Global",
-      "title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks - Audacy",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUtNNnRGN1l2dFdBZXg0Ul8yTzNSaHcwS1hORi1sREI1Vzcyd2JuRHNjVW53aFhEOTNULXNTamJFOWkxWi1zbDcyQVRFVHJ3c0lISWZDQ2lDUkJBU2kxcEd4Xy1kUV8zNEM5cFoydX",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUtNNnRGN1l2dFdBZXg0Ul8yTzNSaHcwS1hORi1sREI1Vzcyd2JuRHNjVW53aFhEOTNULXNTamJFOWkxWi1zbDcyQVRFVHJ3c0lISWZDQ2lDUkJBU2kxcEd4Xy1kUV8zNEM5cFoydXlIY2JIUnp5X211UkJKb0JHT1JYSUNubkpBU0dQVmNJcGozMnF3eFVJa2xiYmNQT0tCeFgzUS1ieFdRQXYxVFp2V2llVQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:51:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks - Audacy"
-    },
-    {
-      "id": 152,
-      "category": "Global",
-      "title": "Australian PGA Championship: Nicolai Von Dellingshausen wins DP World Tour opener - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpSUVkLUhzeFJldEt2cVZ4WWI4S1UyYVphOUgzaFp6Ui16R1lnaWJOSjlfS2ZiOHRKVndnUGJ3YnlNV0d5eFpCRktHRlZIQS1fWUJiZXROV0JXNE1uVmJOampqQQ?oc=5\" target=\"_",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpSUVkLUhzeFJldEt2cVZ4WWI4S1UyYVphOUgzaFp6Ui16R1lnaWJOSjlfS2ZiOHRKVndnUGJ3YnlNV0d5eFpCRktHRlZIQS1fWUJiZXROV0JXNE1uVmJOampqQQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:49:36 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Australian PGA Championship: Nicolai Von Dellingshausen wins DP World Tour opener - BBC"
-    },
-    {
-      "id": 109,
-      "category": "Product",
-      "title": "「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも",
-      "summary": "重量55gのMatador製鍵付きカラビナ「BetaLock」は、税込4950円で自転車のサブロックや旅行時の簡易ロックとして活用できる。",
-      "url": "https://www.gizmodo.jp/article/matador-betalock-bike-lock/",
-      "published_at": "Sun, 29 Nov 2026 08:35:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも"
-    },
-    {
-      "id": 146,
-      "category": "Global",
-      "title": "South Korea's Lee Says North Korea-China Summit Hard to Predict, Though Desirable - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzRYWWJ5Ymd4V1lhbjZpRXpVZ2tON0pUSjBwMUxsczlnd0hPcWc2WHBPcFZKYjV5UHRwa2dqd3RocTFlSUI2cFU4UWRteldfekIyUU5BVEsza3JyWllGOUZ2REhsRDVaeEdzU3ZzdD",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzRYWWJ5Ymd4V1lhbjZpRXpVZ2tON0pUSjBwMUxsczlnd0hPcWc2WHBPcFZKYjV5UHRwa2dqd3RocTFlSUI2cFU4UWRteldfekIyUU5BVEsza3JyWllGOUZ2REhsRDVaeEdzU3ZzdDFvZThlV2pyNFpmZE1jcHNYOGswa0hKYzM5SmktZmQ4bGxjTTVHVld6QklyWmNHR3FXc1RablREZFlDTDIwUlFzUVVfeEdLdVdSTGZNLVFaZW9lb0V5dGJ5MDVJSURXZw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:24:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "South Korea's Lee Says North Korea-China Summit Hard to Predict, Though Desirable - U.S. News & World Report"
-    },
-    {
-      "id": 240,
-      "category": "News",
-      "title": "「小児性愛者の集団が関与している」森で見つかったのは“8歳少年の頭蓋骨”…長男を殺された父親に届いた【謎の電話】（昭和56年・海外の事件）（文春オンライン） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE16SDIzN0NaMW8zX2RpYjYyeDJ4SlhKSm1vRjJpT2YwdnI2anN3SUdVS0o3M1ZIU2ZBbGRvNkVVQ25wdl8yRXBEeW82X1JuVG1PTjk0b0tJaUVjb2p3UUNUZ0dtdUg5Nk05OD",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16SDIzN0NaMW8zX2RpYjYyeDJ4SlhKSm1vRjJpT2YwdnI2anN3SUdVS0o3M1ZIU2ZBbGRvNkVVQ25wdl8yRXBEeW82X1JuVG1PTjk0b0tJaUVjb2p3UUNUZ0dtdUg5Nk05ODE3UkpCSWRiLWNtSkNqQ1JaRU5MMWM?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:12:16 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "「小児性愛者の集団が関与している」森で見つかったのは“8歳少年の頭蓋骨”…長男を殺された父親に届いた【謎の電話】（昭和56年・海外の事件）（文春オンライン） - Yahoo!ニュース"
-    },
-    {
-      "id": 244,
-      "category": "News",
-      "title": "【 出口夏希 】舞台挨拶で〝中学校の担任の先生が来ていて、かっこつけようとしてたのに…〟誤字発見で大テレ - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE41dE52cWNLdEkxdm9OdVlnSTktcTFibldFZG9jalRfV2RqVGFhajFMbDBVMi1wX3RiRU5UZjBhR0JadVdUWTR5djVINzBCc3BLQU9oLUhjM3RxNkFjUzh2V1BFZEdUZ29Tby",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41dE52cWNLdEkxdm9OdVlnSTktcTFibldFZG9jalRfV2RqVGFhajFMbDBVMi1wX3RiRU5UZjBhR0JadVdUWTR5djVINzBCc3BLQU9oLUhjM3RxNkFjUzh2V1BFZEdUZ29Tby1xMFpST1pEdXFMdTN4VEwxWFZQNjQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:06:18 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "【 出口夏希 】舞台挨拶で〝中学校の担任の先生が来ていて、かっこつけようとしてたのに…〟誤字発見で大テレ - Yahoo!ニュース"
-    },
-    {
-      "id": 245,
-      "category": "News",
-      "title": "STARTO社カウコン出演者13組64人が発表 KEY TO LIT&ふぉ～ゆ～がメイン初参加&MCは櫻井翔「共に、最高の年越しを過ごしましょう」 - オリコンニュース",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qdmV4UzZPV1ZhX1lvUzR0SjBsVzBDejRTRGlobFdyQ1dlOTkwNkdPRzNXTWlsU0FJOVp3cXc3czVVNW90OG9SQVlkNTFEMzA?oc=5\" target=\"_blank\">STARTO社カウコン出演者13組64人",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qdmV4UzZPV1ZhX1lvUzR0SjBsVzBDejRTRGlobFdyQ1dlOTkwNkdPRzNXTWlsU0FJOVp3cXc3czVVNW90OG9SQVlkNTFEMzA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:02:05 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "STARTO社カウコン出演者13組64人が発表 KEY TO LIT&ふぉ～ゆ～がメイン初参加&MCは櫻井翔「共に、最高の年越しを過ごしましょう」 - オリコンニュース"
-    },
-    {
-      "id": 235,
-      "category": "News",
-      "title": "NVIDIA Blackwell搭載AIラックが中国データセンターに設置。アリス・フアン氏に関連する企業（テクノエッジ） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1yWmFHN28tZVJFRmk0WTY4TUdrYVNJWDBpWXFRLUdtUHhTM1Z1U2lKZ1E3U3VHbEx1X2Z2UmdsVHVlZ1NHTkRoQXhLVFB6OGp5SmhvaVVJaDQwMXRlSzNIcGhkTzdkb3NLV3",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yWmFHN28tZVJFRmk0WTY4TUdrYVNJWDBpWXFRLUdtUHhTM1Z1U2lKZ1E3U3VHbEx1X2Z2UmdsVHVlZ1NHTkRoQXhLVFB6OGp5SmhvaVVJaDQwMXRlSzNIcGhkTzdkb3NLV3FzLTVuUktZTzhZcnM4MGhNMXVRNFU?oc=5",
-      "published_at": "Sun, 29 Nov 2026 08:00:03 GMT",
-      "importance": 3,
-      "source_name": "Google News JP",
-      "translated_title": "NVIDIA Blackwell搭載AIラックが中国データセンターに設置。アリス・フアン氏に関連する企業（テクノエッジ） - Yahoo!ニュース"
-    },
-    {
-      "id": 110,
-      "category": "Product",
-      "title": "アルミボディの左右分割キーボード。遊舎工房 × Keychronの「Valkey Orb」最新情報をゲットした",
-      "summary": "遊舎工房とKeychronによるアルミボディの左右分割キーボードValkey Orbの最新情報。US配列をベースにした馴染みやすいキー配置、Cherryプロファイルの採用など、ディティールが明らかに。",
-      "url": "https://www.gizmodo.jp/article/valkey-orb-update/",
-      "published_at": "Sun, 29 Nov 2026 08:00:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "アルミボディの左右分割キーボード。遊舎工房 × Keychronの「Valkey Orb」最新情報をゲットした"
-    },
-    {
-      "id": 111,
-      "category": "Product",
-      "title": "ギズモードが選ぶ【ベスト・レゴ・プレゼント 2026】",
-      "summary": "2026年おすすめの大型レゴセット24選、まとめてご紹介！",
-      "url": "https://www.gizmodo.jp/article/the-best-lego-gifts-of-2026/",
-      "published_at": "Sun, 29 Nov 2026 07:35:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "ギズモードが選ぶ【ベスト・レゴ・プレゼント 2026】"
-    },
-    {
-      "id": 177,
-      "category": "Global",
-      "title": "Russian attack kills 7 in northern Ukraine | NHK WORLD-JAPAN News - NHKニュース",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GMy1BOXJxV1pWQjhWRS1KTHVrUEh2enZyTG9VV0hXTzItSWM5NElIMjl3TnRMLUlhX2VPbnY1cmhFTjdoRzdwcUdCN1JxaE1Ecm1Yc0lNVUJNZ2VFS3djZl95MA?oc=5\" target=\"_",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GMy1BOXJxV1pWQjhWRS1KTHVrUEh2enZyTG9VV0hXTzItSWM5NElIMjl3TnRMLUlhX2VPbnY1cmhFTjdoRzdwcUdCN1JxaE1Ecm1Yc0lNVUJNZ2VFS3djZl95MA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 07:16:16 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Russian attack kills 7 in northern Ukraine | NHK WORLD-JAPAN News - NHKニュース"
-    },
-    {
-      "id": 230,
-      "category": "News",
-      "title": "核兵器禁止条約 30日から初の再検討会議 国連本部で開催 - NHKニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTMVBibWRMa09wVnlra1JHdkJVNk5pdWhqSmtCN0pMZmJXQ3FHWl9uTjhBR1dUbnU1QXZvRTZ3a1AxS0l4bTVURnJlc1ZSaGtBNmtJVUV6Sm1SamY4Uy1r?oc=5\" target=",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTMVBibWRMa09wVnlra1JHdkJVNk5pdWhqSmtCN0pMZmJXQ3FHWl9uTjhBR1dUbnU1QXZvRTZ3a1AxS0l4bTVURnJlc1ZSaGtBNmtJVUV6Sm1SamY4Uy1r?oc=5",
-      "published_at": "Sun, 29 Nov 2026 07:13:00 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "核兵器禁止条約 30日から初の再検討会議 国連本部で開催 - NHKニュース"
-    },
-    {
-      "id": 203,
-      "category": "Global",
-      "title": "Controversial ‘cash bribes’ aimed at ending world’s worst civil war - The Telegraph",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVdmOWsxd3BISWxmUVcwUDBmeDYzTy1aMXI1MTR4TDcwVEd4MHYwd3VJNEotNmtLc2g4ZE5tWXZzSmRUU0NwOHdxaDAyTjFFTi1CaWtSYlZvSGRJYktrTjR0LUhyZVl3c0xGM1dPWG",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVdmOWsxd3BISWxmUVcwUDBmeDYzTy1aMXI1MTR4TDcwVEd4MHYwd3VJNEotNmtLc2g4ZE5tWXZzSmRUU0NwOHdxaDAyTjFFTi1CaWtSYlZvSGRJYktrTjR0LUhyZVl3c0xGM1dPWG5DOURZRmZwNnBJRTR2d05pbXBja1ZGZXdaWXRkaUxfMUJEdw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 07:00:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Controversial ‘cash bribes’ aimed at ending world’s worst civil war - The Telegraph"
-    },
-    {
-      "id": 198,
-      "category": "Global",
-      "title": "Locals remember Spain train accident victims 1 month on | NHK WORLD-JAPAN News - NHKニュース",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qLXJ4R2NyTF8yTGVKT3VScnlITWlwb1QweUd0LW5DaXdyXzRNcEhmS0g2Vk95MEwzUUZ2RFMwbS05ODd5cDVDQTRibXFVOUlfNGxPOGlKOFh1SzdjV0JlZWViNA?oc=5\" target=\"_",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qLXJ4R2NyTF8yTGVKT3VScnlITWlwb1QweUd0LW5DaXdyXzRNcEhmS0g2Vk95MEwzUUZ2RFMwbS05ODd5cDVDQTRibXFVOUlfNGxPOGlKOFh1SzdjV0JlZWViNA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 06:14:52 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Locals remember Spain train accident victims 1 month on | NHK WORLD-JAPAN News - NHKニュース"
+      "translated_title": "宮城山中2人遺体 女子高校生を地理詳しい千葉県に呼び出しか - NHKニュース"
     }
   ],
   "trends": [
     "news",
     "world",
-    "ニュ",
-    "yahoo",
-    "nhk",
-    "says",
     "report",
+    "ニュ",
+    "spain",
+    "election",
     "robot",
-    "audacy",
-    "nvidia",
-    "may",
-    "brief"
+    "netanyahu",
+    "eisenkot",
+    "nhk",
+    "brief",
+    "right"
   ]
 }
