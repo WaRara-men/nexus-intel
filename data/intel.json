@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-19T04:05:42.088781",
+  "last_updated": "2026-12-19T09:59:01.306534",
   "items": [
     {
-      "id": 507,
+      "id": 27,
       "category": "Mechanical",
       "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/a-helmeted-woman-calling-out-to-a-quadruped-robot-during-a-simulated-field-disaster.jpg?id=68752154&amp;width=2000&amp;height=1500&amp;coordinates=320",
@@ -13,7 +13,7 @@
       "translated_title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage"
     },
     {
-      "id": 501,
+      "id": 21,
       "category": "Mechanical",
       "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&amp;width=2000&amp;height=1500&amp;coordinat",
@@ -24,7 +24,7 @@
       "translated_title": "Ping-Pong Robot Is a Breakthrough for Humanoids"
     },
     {
-      "id": 649,
+      "id": 164,
       "category": "Global",
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap - BBC",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6STNoT2NEYnNNV1Z3OHlRb19CLUk0NWVySjBqUy1jR1gwNlRtYlJlZnJhTTRUYzk1V09sYUlBSG5PX09zcWExcHlrVzJQUFd2bzZ4UGVqcWNCcGs?oc=5\" target=\"_blank\">US e",
@@ -35,7 +35,7 @@
       "translated_title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap - BBC"
     },
     {
-      "id": 640,
+      "id": 159,
       "category": "Global",
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not - BBC",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTC1PU25yN0xMUXF3cHR5eUFfbEhxQ1lVdHo5REtZdkFqdTN6dkRQTkpNZEJUS1JuSHJOcmhMM3p3eDFvT09nUFpPNzV6aGZSWmJ6WEZDN3l3bTg?oc=5\" target=\"_blank\">Trum",
@@ -46,7 +46,7 @@
       "translated_title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not - BBC"
     },
     {
-      "id": 648,
+      "id": 162,
       "category": "Global",
       "title": "Watch: G20 exposes rifts between Trump and allies on Russia - BBC",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Pdm45UWFJV3BjNXB3eFZxWk9SSlRsSnVudmZIMmlWZFF2MHVsTXVPQVpZektfNzNuTEdxUEFqa21jcW1HNEtIdlRkeVlTak9XWWlOamlPVXo?oc=5\" target=\"_blank\">Watch: G",
@@ -57,7 +57,18 @@
       "translated_title": "Watch: G20 exposes rifts between Trump and allies on Russia - BBC"
     },
     {
-      "id": 636,
+      "id": 209,
+      "category": "Global",
+      "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen - UN News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FZEp1NE5lekxNMFMzRU5nV2tzTjcyRnRBaDZ0aThvVjNSbVhkRFdKMEZFRFpFVHpGU2NHTTg5ZnNabUlIZTllWTFZNkpVbXpVcXotQzNPcw?oc=5\" target=\"_blank\">World New",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FZEp1NE5lekxNMFMzRU5nV2tzTjcyRnRBaDZ0aThvVjNSbVhkRFdKMEZFRFpFVHpGU2NHTTg5ZnNabUlIZTllWTFZNkpVbXpVcXotQzNPcw?oc=5",
+      "published_at": "Wed, 09 Dec 2026 21:53:07 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen - UN News"
+    },
+    {
+      "id": 157,
       "category": "Global",
       "title": "WATCH: Rubio holds year-end news conference as U.S. tackles ongoing global crises - PBS",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1hoZ3I2Y1RTUkdlWkQtLUlBN2p6QmJvTzhJWjdtNVlQRXBfR0dZZ1hZSE91akg3TVlnekRjUEszb3RRY0tqcGFvSFJxRW5iSWJQN2IzcWh5cW1GVXVyeE5vWE1CRHJuVzdCQWk0YW",
@@ -68,7 +79,7 @@
       "translated_title": "WATCH: Rubio holds year-end news conference as U.S. tackles ongoing global crises - PBS"
     },
     {
-      "id": 524,
+      "id": 44,
       "category": "Mechanical",
       "title": "HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object Interaction",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/noitom-robotics-logo-with-stylized-nr-monogram-on-transparent-background.png?id=68382308&amp;width=980\" /><br /><br /><p><span>This White Paper gives ",
@@ -79,7 +90,7 @@
       "translated_title": "HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object Interaction"
     },
     {
-      "id": 515,
+      "id": 35,
       "category": "Mechanical",
       "title": "Are Drone Ports the Next Annoying Tech Neighbor?",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/a-worker-walking-amid-several-delivery-drones-on-a-launchpad-in-a-chinese-city.jpg?id=68592213&amp;width=2000&amp;height=1500&amp;coordinates=416%2C0%",
@@ -90,7 +101,7 @@
       "translated_title": "Are Drone Ports the Next Annoying Tech Neighbor?"
     },
     {
-      "id": 634,
+      "id": 153,
       "category": "Global",
       "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique | UN News - UN News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE13a2dHUERQVDN2WnIxRGUwdk5mQlp6RHJZOFRxWnFBU1FwUUFYWGhBejVvbE5ESE5fSXp5QVlNbFRyYTZPMDVhODlkejd6VDMzc0lPem9GZw?oc=5\" target=\"_blank\">World New",
@@ -101,7 +112,7 @@
       "translated_title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique | UN News - UN News"
     },
     {
-      "id": 517,
+      "id": 37,
       "category": "Mechanical",
       "title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/humanoid-robot-and-robot-dog-meet-a-woman-on-a-sunny-terrace-at-sunset.jpg?id=68002098&amp;width=2000&amp;height=1500&amp;coordinates=134%2C0%2C134%2C",
@@ -112,7 +123,7 @@
       "translated_title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?"
     },
     {
-      "id": 530,
+      "id": 50,
       "category": "Mechanical",
       "title": "Barbara Mazzolai Wants to Build a New Field of Robotics",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/photo-of-a-woman-standing-in-front-of-greenery-holding-a-device-shaped-like-a-small-octopus-arm.png?id=67787635&amp;width=2000&amp;height=1500&amp;coo",
@@ -123,7 +134,7 @@
       "translated_title": "Barbara Mazzolai Wants to Build a New Field of Robotics"
     },
     {
-      "id": 502,
+      "id": 22,
       "category": "Mechanical",
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&amp;width=2000&amp;height=1500&amp;coordinates=71",
@@ -134,7 +145,7 @@
       "translated_title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors"
     },
     {
-      "id": 521,
+      "id": 41,
       "category": "Mechanical",
       "title": "Q&A: Mars Perseverance Rover Sets a Distance Record",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/a-long-trail-of-tire-tracks-left-across-mars-dusty-surface-by-a-space-rover.jpg?id=68423735&amp;width=2000&amp;height=1500&amp;coordinates=0%2C0%2C0%2",
@@ -145,7 +156,7 @@
       "translated_title": "Q&A: Mars Perseverance Rover Sets a Distance Record"
     },
     {
-      "id": 504,
+      "id": 24,
       "category": "Mechanical",
       "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/illustration-of-a-large-data-center-facility.jpg?id=68823283&amp;width=2000&amp;height=1500&amp;coordinates=400%2C0%2C400%2C0\" /><br /><br /><p>In Oct",
@@ -156,7 +167,7 @@
       "translated_title": "Russia Wants to Protect Its Data Centers From Drone Attacks"
     },
     {
-      "id": 670,
+      "id": 179,
       "category": "Global",
       "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis - UN News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE90aTFKSHdHUTdHcFROMzgySzNnX2tHQ3pjVGl1ZjdUZW9XdjEwSW9VSDE2ZzBjU2pKUnB4SWQ0bWRXMGtpN2h0Z0dPNmF6ODQ1VDFkTEQ4QQ?oc=5\" target=\"_blank\">World New",
@@ -167,7 +178,7 @@
       "translated_title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis - UN News"
     },
     {
-      "id": 529,
+      "id": 49,
       "category": "Mechanical",
       "title": "Mexican EPICS in IEEE Team Builds Portable Educational Platform",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/four-young-adult-students-laugh-together-while-one-of-them-holds-a-robot-shaped-like-a-hexagonal-cylinder.jpg?id=67845427&amp;width=2000&amp;height=15",
@@ -178,7 +189,7 @@
       "translated_title": "Mexican EPICS in IEEE Team Builds Portable Educational Platform"
     },
     {
-      "id": 492,
+      "id": 12,
       "category": "AI/IT",
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
@@ -189,7 +200,7 @@
       "translated_title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion"
     },
     {
-      "id": 493,
+      "id": 13,
       "category": "AI/IT",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
@@ -200,18 +211,18 @@
       "translated_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
     },
     {
-      "id": 605,
+      "id": 208,
       "category": "Global",
-      "title": "Cyber attacks could cut off entire cities, warns Canadian PM - Sky News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0lOOXM1WGFSX2NNZDlHcEpVbVhVWGNuT3ZGU28tMlBDOC00QmJfZzVOMzJMaGVsLUtjNzI0VVVhazVETjRZemxLTWpydmVOLU1NTmJZd3JaUkNta21EanFESGotSld1dVBodkt4bl",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0lOOXM1WGFSX2NNZDlHcEpVbVhVWGNuT3ZGU28tMlBDOC00QmJfZzVOMzJMaGVsLUtjNzI0VVVhazVETjRZemxLTWpydmVOLU1NTmJZd3JaUkNta21EanFESGotSld1dVBodkt4blNWWHlIN2ZNc04yNks4VEF1TnRKU0pRUUpQeTE0LVk0VlREZ3IyV1UtQWZuNA?oc=5",
-      "published_at": "Thu, 17 Dec 2026 21:46:33 GMT",
-      "importance": 1,
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace - The Guardian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ddk9VcWJ1WHlucWh4cms1SmRtcDFkaVI5VlRTRWdjWGkzaUFvR2VZc0pZZk1CY2NEZWxteXRsem9waHZ4STNCM0czTk1mY0pXVDNNaE1JbGtqdUxqWFcxcGJhc3NyWEZ2ZU5wbFFlb0",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ddk9VcWJ1WHlucWh4cms1SmRtcDFkaVI5VlRTRWdjWGkzaUFvR2VZc0pZZk1CY2NEZWxteXRsem9waHZ4STNCM0czTk1mY0pXVDNNaE1JbGtqdUxqWFcxcGJhc3NyWEZ2ZU5wbFFlb09VQW01UlVEYQ?oc=5",
+      "published_at": "Thu, 17 Dec 2026 21:58:00 GMT",
+      "importance": 3,
       "source_name": "Google News World",
-      "translated_title": "Cyber attacks could cut off entire cities, warns Canadian PM - Sky News"
+      "translated_title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace - The Guardian"
     },
     {
-      "id": 494,
+      "id": 14,
       "category": "AI/IT",
       "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
       "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
@@ -222,7 +233,7 @@
       "translated_title": "VW spinoff Scout Motors will build an off-road Audi for the US market"
     },
     {
-      "id": 495,
+      "id": 15,
       "category": "AI/IT",
       "title": "Mercor acknowledges customers paused projects after security incident",
       "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
@@ -233,7 +244,7 @@
       "translated_title": "Mercor acknowledges customers paused projects after security incident"
     },
     {
-      "id": 496,
+      "id": 16,
       "category": "AI/IT",
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
@@ -244,7 +255,18 @@
       "translated_title": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
     },
     {
-      "id": 497,
+      "id": 213,
+      "category": "Global",
+      "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case - ESPN",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDhoemllQmk1cWhsU1dfdW1tbkczRTg2eGptaENwczMyWXlWa2Voc21NWXRkWkNrSVo1Tmtzb04zODJ4QndRbDkzN2p1SGIySGFUN2xINEV3d0hENTJ1YWhRdVluT3BNWHFBblZfZn",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDhoemllQmk1cWhsU1dfdW1tbkczRTg2eGptaENwczMyWXlWa2Voc21NWXRkWkNrSVo1Tmtzb04zODJ4QndRbDkzN2p1SGIySGFUN2xINEV3d0hENTJ1YWhRdVluT3BNWHFBblZfZndWVFp3NFNrQ1hQMnFObjRFYXpVcEI2MFk?oc=5",
+      "published_at": "Thu, 17 Dec 2026 20:23:00 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case - ESPN"
+    },
+    {
+      "id": 17,
       "category": "AI/IT",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
@@ -255,7 +277,7 @@
       "translated_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
     },
     {
-      "id": 498,
+      "id": 18,
       "category": "AI/IT",
       "title": "Small pipes could be a big business — if Autofac can automate it",
       "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs ",
@@ -266,7 +288,7 @@
       "translated_title": "Small pipes could be a big business — if Autofac can automate it"
     },
     {
-      "id": 499,
+      "id": 19,
       "category": "AI/IT",
       "title": "Google Finance lands on iPhone with a dedicated iOS app",
       "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
@@ -277,7 +299,7 @@
       "translated_title": "Google Finance lands on iPhone with a dedicated iOS app"
     },
     {
-      "id": 500,
+      "id": 20,
       "category": "AI/IT",
       "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
@@ -288,7 +310,18 @@
       "translated_title": "Mistral takes aim at China’s open AI dominance with 2 new models"
     },
     {
-      "id": 630,
+      "id": 211,
+      "category": "Global",
+      "title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNj",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA?oc=5",
+      "published_at": "Thu, 17 Dec 2026 17:35:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows - Reuters"
+    },
+    {
+      "id": 150,
       "category": "Global",
       "title": "First criticality for Kaleidos microreactor - World Nuclear News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaWN1Q2lPUk9lazVxRU9kQ1lremN2UF9zQ2lUeWowZVlLaTNLR3dsbXNkME9oc0ZxOHZvelBBOGdHNW1mYXAtSVA3b293VVlvcUx2Z3laQk5lV1JaRlFkWjVnVVJPUXlUYVhxOWVfX1",
@@ -299,7 +332,18 @@
       "translated_title": "First criticality for Kaleidos microreactor - World Nuclear News"
     },
     {
-      "id": 626,
+      "id": 189,
+      "category": "Global",
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity - The Guardian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUFiOGdSTzdnR3RmMnpYd0tmZW05eUppRWdyWlZMcGRLVWZBbXFSaU5waElZdHUtZFRRSml2cllmUGhLQnc2b2ZDQU4wcW52VTBkSjRTcTVmdWppZHVaU3dOTDdHamliR2xaMndFcm",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUFiOGdSTzdnR3RmMnpYd0tmZW05eUppRWdyWlZMcGRLVWZBbXFSaU5waElZdHUtZFRRSml2cllmUGhLQnc2b2ZDQU4wcW52VTBkSjRTcTVmdWppZHVaU3dOTDdHamliR2xaMndFcmx3QjdYSVk0eVRsM3QtQVdyd2NIQjdYeGFZeFRNOXJB?oc=5",
+      "published_at": "Thu, 17 Dec 2026 13:24:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity - The Guardian"
+    },
+    {
+      "id": 140,
       "category": "Global",
       "title": "News | CoStar World News for Dec. 17 - CoStar",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9aVGZyMGlEeE1zZWZydklWal96MEJJMnRkRVFsTmE4TXNVWDNjMEx1MjFBVVNvNlFqcGxhU3lMNUJVT19ObUYyVFVPb1BsODBfTTZtTF91V3JwT19OUkw4T0dPV3djR01PS0NBaldoV2",
@@ -310,7 +354,29 @@
       "translated_title": "News | CoStar World News for Dec. 17 - CoStar"
     },
     {
-      "id": 641,
+      "id": 215,
+      "category": "Global",
+      "title": "Sara Duterte convicted: Impeachment court votes to oust Philippines vice-president - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5\" target=\"_blank\">Sara",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
+      "published_at": "Thu, 17 Dec 2026 11:20:14 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Sara Duterte convicted: Impeachment court votes to oust Philippines vice-president - BBC"
+    },
+    {
+      "id": 220,
+      "category": "Global",
+      "title": "Republicans Confront Their Gen Z Problem at Conservative Youth Summit - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHI1YjVpX2dyWW12MG1FVF9vWFhGcDA4bEpXMnZZU3FQcHhEV1ctQ3JpSXNTZWJCRWlGMS1waWFTVDJrZmtlZDN0OXNmcm41RXVIMjJIVzVLal9td3JBR091Z3pBT3AyRVYwbVRMT2",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHI1YjVpX2dyWW12MG1FVF9vWFhGcDA4bEpXMnZZU3FQcHhEV1ctQ3JpSXNTZWJCRWlGMS1waWFTVDJrZmtlZDN0OXNmcm41RXVIMjJIVzVLal9td3JBR091Z3pBT3AyRVYwbVRMT2U4ZDdyTmFvMVhJVnlTOEZJdVlkTDVEeG5nTXBabTNrVkJDZXpLaFpsOWJkT3R5ZnFfSnBRZ3I5UFJraW5zZTdmdzVsQ3g4YnFPdHVYYjI1UHY?oc=5",
+      "published_at": "Thu, 17 Dec 2026 11:05:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Republicans Confront Their Gen Z Problem at Conservative Youth Summit - U.S. News & World Report"
+    },
+    {
+      "id": 158,
       "category": "Global",
       "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen | UN News - UN News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE53YVFGVnc4T2ItaHk4LWpfaE9mNWIydHBsNG1CYi1hdlZ6M04wdDlvZWNseThCOFE4Ui12MG5zajJMSmkwemxFSElVM1lIZjY3aUhnTUpzbw?oc=5\" target=\"_blank\">World New",
@@ -321,7 +387,7 @@
       "translated_title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen | UN News - UN News"
     },
     {
-      "id": 523,
+      "id": 43,
       "category": "Mechanical",
       "title": "This Disembodied Hand Is All the Robot You Need",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/a-detached-robotic-hand-using-its-five-fingers-to-walk.jpg?id=68383398&amp;width=2000&amp;height=1500&amp;coordinates=0%2C0%2C0%2C0\" /><br /><br /><p>",
@@ -332,7 +398,7 @@
       "translated_title": "This Disembodied Hand Is All the Robot You Need"
     },
     {
-      "id": 526,
+      "id": 46,
       "category": "Mechanical",
       "title": "Atlas Robot’s New Hand May Outperform Humanlike Designs",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/close-up-of-a-robotic-hand-with-three-fingers-and-a-thumb-making-a-gesture-similar-to-the-sign-of-the-horns.jpg?id=67879402&amp;width=2000&amp;height=",
@@ -343,7 +409,7 @@
       "translated_title": "Atlas Robot’s New Hand May Outperform Humanlike Designs"
     },
     {
-      "id": 511,
+      "id": 31,
       "category": "Mechanical",
       "title": "Why Skydio Built a Lopsided Drone",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/an-asymmetrical-drone-flies-above-a-rural-road-and-farmland.jpg?id=68671751&amp;width=2000&amp;height=1500&amp;coordinates=0%2C0%2C0%2C1\" /><br /><br ",
@@ -354,7 +420,7 @@
       "translated_title": "Why Skydio Built a Lopsided Drone"
     },
     {
-      "id": 690,
+      "id": 205,
       "category": "Global",
       "title": "Is the world still on the menu for Trump at the G20 after his loss of grip at home? - The Guardian",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOZHZnZkdRb3NWdEsyd0ZNYmlWVHNQQW1XcVhFM1ZDeThhQWNSRjFYbkZ3ME5nX0s1RzFfSW82S0x5ZThwSGJFdC1RSlh2c0xDekJ3di1aU0o0cjdyTU1GN2FybWhULWh4bUhtZjN2ME",
@@ -365,18 +431,348 @@
       "translated_title": "Is the world still on the menu for Trump at the G20 after his loss of grip at home? - The Guardian"
     },
     {
-      "id": 652,
+      "id": 198,
       "category": "Global",
-      "title": "What would happen if Putin stopped the war now? - Sky News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOWk0xczFVNmVPajdEZUEtYWZBZ2pYQlI2T0hpb3Rua2l1aXB3WENEalM1NTZ0Z2pDRDQ3ajdDLUU2dXRGYzJyUHppVWlKdjQ1alRON2ZNT1RsRlA2Q0NvNFZOWXVFM05zUjNhZ1FmdG",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWk0xczFVNmVPajdEZUEtYWZBZ2pYQlI2T0hpb3Rua2l1aXB3WENEalM1NTZ0Z2pDRDQ3ajdDLUU2dXRGYzJyUHppVWlKdjQ1alRON2ZNT1RsRlA2Q0NvNFZOWXVFM05zUjNhZ1FmdGtHWkZzOVd0cDRiQk1NbWRNTndhcFRrYnJUZWc?oc=5",
-      "published_at": "Sat, 19 Dec 2026 04:00:53 GMT",
+      "title": "N.Korea's Workers' Party Central Committee meeting begins - NHKニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1SWRzUzJvYXVLN3lmeDFGWjRGb2J4LS1sVUtOSDJMWmxyOHoyemlzYzVhaHpMUFpUTlFKNl8tNlUyS21tZVlGWTZ2ZDQ0Ukd2VkZwVm9zYkJjOEVxSUNQQUpKMA?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1SWRzUzJvYXVLN3lmeDFGWjRGb2J4LS1sVUtOSDJMWmxyOHoyemlzYzVhaHpMUFpUTlFKNl8tNlUyS21tZVlGWTZ2ZDQ0Ukd2VkZwVm9zYkJjOEVxSUNQQUpKMA?oc=5",
+      "published_at": "Sat, 19 Dec 2026 09:53:11 GMT",
       "importance": 1,
       "source_name": "Google News World",
-      "translated_title": "What would happen if Putin stopped the war now? - Sky News"
+      "translated_title": "N.Korea's Workers' Party Central Committee meeting begins - NHKニュース"
     },
     {
-      "id": 581,
+      "id": 250,
+      "category": "News",
+      "title": "【川崎F】小林悠の現役ラストマッチ終え涙、選手たちと抱き合う ベテラン家長昭博の目にも涙（日刊スポーツ） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1vNE9NamxvV09lX1JpM3dqVzliTDZaOVd0S1ByQTM2MklaaTdXazZEb3lndE9peWRINjQyVUM5blNSSThYR05yTTFReVM5THFfbS1WUVVjQ3VHVWxHUkU3Zl95cDdZaVZjQz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vNE9NamxvV09lX1JpM3dqVzliTDZaOVd0S1ByQTM2MklaaTdXazZEb3lndE9peWRINjQyVUM5blNSSThYR05yTTFReVM5THFfbS1WUVVjQ3VHVWxHUkU3Zl95cDdZaVZjQzVHVEoyUGEzVUZ5UUQtckNKdGdPVEk?oc=5",
+      "published_at": "Sat, 19 Dec 2026 09:08:28 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "【川崎F】小林悠の現役ラストマッチ終え涙、選手たちと抱き合う ベテラン家長昭博の目にも涙（日刊スポーツ） - Yahoo!ニュース"
+    },
+    {
+      "id": 152,
+      "category": "Global",
+      "title": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news - Audacy",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2xmTVY4Mms2SmdNZTRxVnZtTXBZLUc1NTg3OS1DVzY1S2dVanc4QmpZQ2lWcTdHWkY5UzJ2SE93eERJUnRKR3BoT0dGUGczSEdqbHNoVlNtWlg2X1JzSmRtdnFTdGJUUkNVWXJENl",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2xmTVY4Mms2SmdNZTRxVnZtTXBZLUc1NTg3OS1DVzY1S2dVanc4QmpZQ2lWcTdHWkY5UzJ2SE93eERJUnRKR3BoT0dGUGczSEdqbHNoVlNtWlg2X1JzSmRtdnFTdGJUUkNVWXJENlpiaF9NTUt0Um1oNC1hUW02S0xKTlM?oc=5",
+      "published_at": "Sat, 19 Dec 2026 09:01:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news - Audacy"
+    },
+    {
+      "id": 101,
+      "category": "Product",
+      "title": "家でも外でも着けっぱなし。2種類のPOLARTECを使った指なしグローブ",
+      "summary": "香川県東かがわ市のhandson gripが手がける、税込7,700円のハーフフィンガーグローブをレビュー。2種類のPOLARTEC素材を使い分け、デスクワークでも蒸れにくい着用感を実現している。",
+      "url": "https://www.gizmodo.jp/article/polartec_fingerless-gloves/",
+      "published_at": "Sat, 19 Dec 2026 09:00:00 GMT",
+      "importance": 1,
+      "source_name": "Gizmodo JP",
+      "translated_title": "家でも外でも着けっぱなし。2種類のPOLARTECを使った指なしグローブ"
+    },
+    {
+      "id": 239,
+      "category": "News",
+      "title": "数字もインデックスも針もない腕時計。「ベル＆ロス」の新作は、月を中心に天体が時を刻む！【世界250本限定】 - UOMO",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQN1lseVBPbnhsZ3NTSEJyQ0l6ZkNkNU5YSjlwNkdrM0pmY0dGTE9jSXRhcXNlVFRPeWd3ek5VRHRkcjVoT3F4N01hRGhUVF8tY1Y4?oc=5\" target=\"_blank\">数字もインデッ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQN1lseVBPbnhsZ3NTSEJyQ0l6ZkNkNU5YSjlwNkdrM0pmY0dGTE9jSXRhcXNlVFRPeWd3ek5VRHRkcjVoT3F4N01hRGhUVF8tY1Y4?oc=5",
+      "published_at": "Sat, 19 Dec 2026 09:00:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "数字もインデックスも針もない腕時計。「ベル＆ロス」の新作は、月を中心に天体が時を刻む！【世界250本限定】 - UOMO"
+    },
+    {
+      "id": 237,
+      "category": "News",
+      "title": "「ランチ忘年会」開催の動き拡大 - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ZlRHZWNwSWp3SXQ5WTVwamlDYWRQYlFIdUQzUVdCSnMxSDh0NEk3RVNhakFWMlVObjE5WmZYSmRacnNYMEVkMUdNSzFyZXBi?oc=5\" target=\"_blank\">「ランチ忘年会」開催の",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ZlRHZWNwSWp3SXQ5WTVwamlDYWRQYlFIdUQzUVdCSnMxSDh0NEk3RVNhakFWMlVObjE5WmZYSmRacnNYMEVkMUdNSzFyZXBi?oc=5",
+      "published_at": "Sat, 19 Dec 2026 08:47:56 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "「ランチ忘年会」開催の動き拡大 - Yahoo!ニュース"
+    },
+    {
+      "id": 102,
+      "category": "Product",
+      "title": "アメリカ陸軍の「ミリタリー用USB-C」。ロマンなスペックです",
+      "summary": "米陸軍が宇宙や戦場での使用を想定した頑丈なUSB Type-C規格の策定を進行中。要求スペックにロマンあり〼。",
+      "url": "https://www.gizmodo.jp/article/2612-militarized-usb-c/",
+      "published_at": "Sat, 19 Dec 2026 08:35:00 GMT",
+      "importance": 1,
+      "source_name": "Gizmodo JP",
+      "translated_title": "アメリカ陸軍の「ミリタリー用USB-C」。ロマンなスペックです"
+    },
+    {
+      "id": 245,
+      "category": "News",
+      "title": "映画「デューン3」中国で上映中止の危機 チベット問題影響か（毎日新聞） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9pWWlvT2ZvZENYNklvZURST085Zi1FS3ZOWkNsOW91VncxQnJwUnBxZ3htQ1BMQ29kTEo3UmdKT3JQeFcyV2p1MU5NMG40bWZ4V3ExYWQ2amxTdEZINGNBSURiZXZVRmdJWl",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pWWlvT2ZvZENYNklvZURST085Zi1FS3ZOWkNsOW91VncxQnJwUnBxZ3htQ1BMQ29kTEo3UmdKT3JQeFcyV2p1MU5NMG40bWZ4V3ExYWQ2amxTdEZINGNBSURiZXZVRmdJWlNGYmFQb3NkeGdhWG1hYzN2dzdsR1k?oc=5",
+      "published_at": "Sat, 19 Dec 2026 08:19:07 GMT",
+      "importance": 3,
+      "source_name": "Google News JP",
+      "translated_title": "映画「デューン3」中国で上映中止の危機 チベット問題影響か（毎日新聞） - Yahoo!ニュース"
+    },
+    {
+      "id": 230,
+      "category": "News",
+      "title": "【速報】腹部に刃物が刺さった女性みつかる 搬送先で死亡確認 群馬･太田市の住宅 女性は住人か…事件の可能性あるとみて捜査（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1IR1hjdXpWUXVzSHFnSjZuNzlpcGV0bkstbkF6RFBRUVl2aFlyR2VqUmlfeDdJbEhsMWhPX0FVNHg1UURUWm5ZUTZlR3F6QWN4bk1Jdmw2TjRfeWxJcmp2S2thajBkWFM0OE",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IR1hjdXpWUXVzSHFnSjZuNzlpcGV0bkstbkF6RFBRUVl2aFlyR2VqUmlfeDdJbEhsMWhPX0FVNHg1UURUWm5ZUTZlR3F6QWN4bk1Jdmw2TjRfeWxJcmp2S2thajBkWFM0OEtZZW56Q2pNNldzY0IzN3FPSE91cTA?oc=5",
+      "published_at": "Sat, 19 Dec 2026 08:00:35 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "【速報】腹部に刃物が刺さった女性みつかる 搬送先で死亡確認 群馬･太田市の住宅 女性は住人か…事件の可能性あるとみて捜査（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース"
+    },
+    {
+      "id": 103,
+      "category": "Product",
+      "title": "このLANケーブル、ほっっそいな！ LANが取り回ししにくい…はもう過去の話か",
+      "summary": "UGREENの超絶細いLANケーブルは直径2.8mmと通常タイプの半分以下を実現し、狭いスキマにも配線しやすい。フラットタイプよりもこっちのほうがすっきりしますね",
+      "url": "https://www.gizmodo.jp/article/2612-ugreen-ultra-slim-lan-cable/",
+      "published_at": "Sat, 19 Dec 2026 08:00:00 GMT",
+      "importance": 1,
+      "source_name": "Gizmodo JP",
+      "translated_title": "このLANケーブル、ほっっそいな！ LANが取り回ししにくい…はもう過去の話か"
+    },
+    {
+      "id": 236,
+      "category": "News",
+      "title": "外貨建て社債とは 円よりも巨額調達が可能 - 日本経済新聞",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1naVllWUlCbkNSZHVYTTZtNXo5WWtJYkJuZ0hvWUNkdG9ualFqektHS3ViYWRzcjZ5QlJEVkhzS3o1dU50ZW1fSHRkd196UTFITFp2NWdhQldaV3Y0NXhKVXVjLUZ5MWhhQkR1dA?oc=",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1naVllWUlCbkNSZHVYTTZtNXo5WWtJYkJuZ0hvWUNkdG9ualFqektHS3ViYWRzcjZ5QlJEVkhzS3o1dU50ZW1fSHRkd196UTFITFp2NWdhQldaV3Y0NXhKVXVjLUZ5MWhhQkR1dA?oc=5",
+      "published_at": "Sat, 19 Dec 2026 07:46:06 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "外貨建て社債とは 円よりも巨額調達が可能 - 日本経済新聞"
+    },
+    {
+      "id": 226,
+      "category": "News",
+      "title": "明日12月20日(日)の天気予報 南岸低気圧が通過 関東平野部では雨が雪に変化 - ウェザーニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE93TkI4bFp0SHZrb2x4OWlMOThBcjdKamJrVGJ2N3hKN2RaeTdGZjZIWmp1TzdnZjlXcC1CbXV1T1FBWW4teXhTbEVtdU9pUVNUdF9xMw?oc=5\" target=\"_blank\">明日12月",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93TkI4bFp0SHZrb2x4OWlMOThBcjdKamJrVGJ2N3hKN2RaeTdGZjZIWmp1TzdnZjlXcC1CbXV1T1FBWW4teXhTbEVtdU9pUVNUdF9xMw?oc=5",
+      "published_at": "Sat, 19 Dec 2026 07:35:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "明日12月20日(日)の天気予報 南岸低気圧が通過 関東平野部では雨が雪に変化 - ウェザーニュース"
+    },
+    {
+      "id": 104,
+      "category": "Product",
+      "title": "ガジェットに「カチッと感」がほしいときは8BitDoのマイクロ・コントローラー",
+      "summary": "重さ25グラム、フィジェット感のある8BitDo Microは、カチッとした物理的なフィードバックが特徴のミニコントローラー。キーボードの代わりになるので出番が多い。",
+      "url": "https://www.gizmodo.jp/article/2612-8bitdo-micro-controller/",
+      "published_at": "Sat, 19 Dec 2026 07:30:00 GMT",
+      "importance": 1,
+      "source_name": "Gizmodo JP",
+      "translated_title": "ガジェットに「カチッと感」がほしいときは8BitDoのマイクロ・コントローラー"
+    },
+    {
+      "id": 210,
+      "category": "Global",
+      "title": "Meet Donut - a deaf cat with the world's loudest miaow - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE52SFBNd3RQUUl4Z2dkYVVRX3BKMkgxeEZ2akZGMUFrdDZfeGh4LUljaEZGdTZjOURpU0hkSkVUYW5aREIzaFB1VjNna0tlREwybU1pMW5NS0x3QndDb0E?oc=5\" target=\"_blank\">",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52SFBNd3RQUUl4Z2dkYVVRX3BKMkgxeEZ2akZGMUFrdDZfeGh4LUljaEZGdTZjOURpU0hkSkVUYW5aREIzaFB1VjNna0tlREwybU1pMW5NS0x3QndDb0E?oc=5",
+      "published_at": "Sat, 19 Dec 2026 07:19:50 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Meet Donut - a deaf cat with the world's loudest miaow - BBC"
+    },
+    {
+      "id": 142,
+      "category": "Global",
+      "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - FOX40",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalktSm8wTnF4Y3AwaEU2RUIzUWhvdDlWLVNlVmk2TnUxTkZ3dEpEZGlIZ004SUE4TkIwckt5ZzduY1BuM3huVUhud2VwXzVWaDJPNVdEYzM3T2ZkalgwWWZST2ozRmxvWXZyYWpEaG",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalktSm8wTnF4Y3AwaEU2RUIzUWhvdDlWLVNlVmk2TnUxTkZ3dEpEZGlIZ004SUE4TkIwckt5ZzduY1BuM3huVUhud2VwXzVWaDJPNVdEYzM3T2ZkalgwWWZST2ozRmxvWXZyYWpEaG9UU255R3NMMWRSWmRxVEVGWGFiZElQOTVmNVZ2UDJwdVp3Rk05dFpDWHROS05TNDdxTUdSQ0ROMlRLbFgxelNranBMOXNBUTBmTXJjZjI1eTd6U2YyMTVnY2RrWkN2Y2FaZmhpd0h30gHbAUFVX3lxTE5GZkxiUjVGczJwWDVjb3ctX2NMandDT0lMaDJ6SGdHZzYybGJDUU5mVmtqSFdtbDdwallsV0RlaWtfdzBCdkUyYXRNUzRQZk5EMHVmNXZYYkxPUmJUR2Utakk1WTBydmczX25BTHJHaWc4cHFfSzlOWW5MVExaNmF6M1I4SlhYZFhXSnBRanRCeXRIVFh2Ukw5eENQbngxcDRnc2JwZzhEdnQyOU13SnplcG1VeG16ZE0xMDNmcG00cHFfcWlSek9fWUZFZzJMajdWT3BoV1lMbmxBWQ?oc=5",
+      "published_at": "Sat, 19 Dec 2026 07:11:27 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - FOX40"
+    },
+    {
+      "id": 192,
+      "category": "Global",
+      "title": "Japan is expected to join ICC contact group | NHK WORLD-JAPAN News - NHKニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjZ2hxX215Z3ZIT0ZzcFlvNXFPaHNZaDFxSFRybmNQTzVILWo1NkxiYm5OcnI5SUl5akNJMEd4b3ppcGE4bG1XdnBNUVNjcWxXLVRuUUpBSzdOQkgxVV9Ib0MyWQ?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjZ2hxX215Z3ZIT0ZzcFlvNXFPaHNZaDFxSFRybmNQTzVILWo1NkxiYm5OcnI5SUl5akNJMEd4b3ppcGE4bG1XdnBNUVNjcWxXLVRuUUpBSzdOQkgxVV9Ib0MyWQ?oc=5",
+      "published_at": "Sat, 19 Dec 2026 06:48:29 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Japan is expected to join ICC contact group | NHK WORLD-JAPAN News - NHKニュース"
+    },
+    {
+      "id": 221,
+      "category": "News",
+      "title": "大阪・岸和田の公園で車にはねられたとみられる女性が車の下敷きに、女児はマンホールのような穴に転落 - 読売新聞",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9vY1V3cjhxTjZvUl9PQzdUV24wUlZQUGRxVGg1ZS1LZHJHT2c4RHBmOVdCS3puZmlUdl8zc3JrOXVkM0lFb05TWXplT3JjaXR4RVVmQzl2THB5bThiTjZKNkdMTDhJLTIzZ0",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vY1V3cjhxTjZvUl9PQzdUV24wUlZQUGRxVGg1ZS1LZHJHT2c4RHBmOVdCS3puZmlUdl8zc3JrOXVkM0lFb05TWXplT3JjaXR4RVVmQzl2THB5bThiTjZKNkdMTDhJLTIzZ0t6ZmJBWGpxZw?oc=5",
+      "published_at": "Sat, 19 Dec 2026 06:48:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "大阪・岸和田の公園で車にはねられたとみられる女性が車の下敷きに、女児はマンホールのような穴に転落 - 読売新聞"
+    },
+    {
+      "id": 247,
+      "category": "News",
+      "title": "織田翔希の巨人入りに筒香嘉智が持論「全員が尊重してあげないと」 米挑戦の先輩からエール - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZMVNXYUZVdEMwcWNIQWN1eFFmV1VTZjNORWpQMnY0WVplODlsOU1DZndmeTlybkNpZU1IdFBMV3JsdHJvUlNxVndsOTJJV2xN?oc=5\" target=\"_blank\">織田翔希の巨人入りに筒",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZMVNXYUZVdEMwcWNIQWN1eFFmV1VTZjNORWpQMnY0WVplODlsOU1DZndmeTlybkNpZU1IdFBMV3JsdHJvUlNxVndsOTJJV2xN?oc=5",
+      "published_at": "Sat, 19 Dec 2026 06:47:27 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "織田翔希の巨人入りに筒香嘉智が持論「全員が尊重してあげないと」 米挑戦の先輩からエール - Yahoo!ニュース"
+    },
+    {
+      "id": 233,
+      "category": "News",
+      "title": "米大統領 台湾製半導体「中国製」 - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9xTUF0enBKbmhYcmZoLU9tbEcyN2R1TXhuNkxsUEF6UmZ5UlhHd2dVaVpLcmdyTTgwZm10cFFKMHBWR3R1S2x4U1JzVXNUUlBtb3NpNUREbjg0Rzk2N0RvalphQ3hTUmN5dj",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xTUF0enBKbmhYcmZoLU9tbEcyN2R1TXhuNkxsUEF6UmZ5UlhHd2dVaVpLcmdyTTgwZm10cFFKMHBWR3R1S2x4U1JzVXNUUlBtb3NpNUREbjg0Rzk2N0RvalphQ3hTUmN5djdsOXRub19kYUlUT1p1UlpLYw?oc=5",
+      "published_at": "Sat, 19 Dec 2026 06:45:58 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "米大統領 台湾製半導体「中国製」 - Yahoo!ニュース"
+    },
+    {
+      "id": 137,
+      "category": "Global",
+      "title": "Hopes for India Coal-Mine Blast Survivors Fade as Flooding Hampers Rescue - U.S. News & World Report",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2N5QW5aSHhUR3lCREJRUG1ORjBfdmt6MlF1TXhjWWV2RHZFcVh4Qkg4MEJWS0NJOUVpb1FMN0NxY01Sdm1hSnBGVUttc0tnbE9uenJPeEZPaVJGT0RVMjkxdDA5WW9UNVRCenNMYU",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2N5QW5aSHhUR3lCREJRUG1ORjBfdmt6MlF1TXhjWWV2RHZFcVh4Qkg4MEJWS0NJOUVpb1FMN0NxY01Sdm1hSnBGVUttc0tnbE9uenJPeEZPaVJGT0RVMjkxdDA5WW9UNVRCenNMYURkUjNSOHpjdWhIa1VuR2hJaGFHbEdsVTlBV1VGak53bVBndEEzcHl3Z2xUeFMyUGdpd2NhQ1Q2WXdlLWY1MktXMU5WUW5YNU0?oc=5",
+      "published_at": "Sat, 19 Dec 2026 06:32:23 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Hopes for India Coal-Mine Blast Survivors Fade as Flooding Hampers Rescue - U.S. News & World Report"
+    },
+    {
+      "id": 242,
+      "category": "News",
+      "title": "36万円超の折りたたみiPhone、評価は「80点」――折りたたみ歴7年の専門家が購入して、1カ月使ってわかった実力と弱点 - Yahoo!ニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5aY1paZ0FFRWpiWE9SWWNrRkxkOUdkTDZPVkRBZVF4VHdYMWhUeFcwQ1p3OWQ2cnZ0QjRQbEFOWFk2QlRSLUs3T3JEbmpvVUpPMFY2UkJ1VU1FZmowZjJyZE9BQ25NdXNocHV0VzJhTz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aY1paZ0FFRWpiWE9SWWNrRkxkOUdkTDZPVkRBZVF4VHdYMWhUeFcwQ1p3OWQ2cnZ0QjRQbEFOWFk2QlRSLUs3T3JEbmpvVUpPMFY2UkJ1VU1FZmowZjJyZE9BQ25NdXNocHV0VzJhTzBnV0tUZER5eGs4Y2ZYZjQ?oc=5",
+      "published_at": "Sat, 19 Dec 2026 06:10:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "36万円超の折りたたみiPhone、評価は「80点」――折りたたみ歴7年の専門家が購入して、1カ月使ってわかった実力と弱点 - Yahoo!ニュース"
+    },
+    {
+      "id": 127,
+      "category": "Global",
+      "title": "Why cartels are gunning down social media influencers - Jamaica Gleaner",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQd00zVmw2T3pVclZ6WFNQRVRtLThaMkhGUFc3Znd6R0hUVzRrMzJ0OTBsRDBfcmg4bzBBVmN4QnhJQ3JIMF9iakVrVTFIWW1mR1M2SEpUYXZZNjdrdVRINnotdWlPM19uUlZRQndJUE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd00zVmw2T3pVclZ6WFNQRVRtLThaMkhGUFc3Znd6R0hUVzRrMzJ0OTBsRDBfcmg4bzBBVmN4QnhJQ3JIMF9iakVrVTFIWW1mR1M2SEpUYXZZNjdrdVRINnotdWlPM19uUlZRQndJUE1CcF94UXRfR0ZOWFpiR2JIbzFUX21ZMWI3UnFzVVM2NDFMV2Nid1VLU3FNaVZrWkZhbXhlRXBMQVZ2d3BFQ0E?oc=5",
+      "published_at": "Sat, 19 Dec 2026 06:06:12 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "Why cartels are gunning down social media influencers - Jamaica Gleaner"
+    },
+    {
+      "id": 182,
+      "category": "Global",
+      "title": "UNSC Denounces Israeli Attack Killing four Nepali Peacekeepers in Syria - World news - Tasnim News Agency - Tasnim",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXZWUGRPNDQwVUJZeGdvMGV6OFJmbGF4dFJhdEtpQVVqVUJNV2xkLXBERjh5bjhLSlNBT0hPd3RRaXl5Qnk4NC05Y1ItX1pyT0JNYmstS1h0WTZjMENKVkxUeEZCcTAzYmw0c29sZF",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXZWUGRPNDQwVUJZeGdvMGV6OFJmbGF4dFJhdEtpQVVqVUJNV2xkLXBERjh5bjhLSlNBT0hPd3RRaXl5Qnk4NC05Y1ItX1pyT0JNYmstS1h0WTZjMENKVkxUeEZCcTAzYmw0c29sZFlzdkRDZEQ2WC1WYkZwV3R5S3FGWGhsUDFXRTlfWjFnU1dJT1pJOUhFMlNsOE1VankzTjVoaTdQaWNweHNjRl8yU25UMEkwdUJwVlNiUXAzZG5Udw?oc=5",
+      "published_at": "Sat, 19 Dec 2026 06:01:37 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "UNSC Denounces Israeli Attack Killing four Nepali Peacekeepers in Syria - World news - Tasnim News Agency - Tasnim"
+    },
+    {
+      "id": 105,
+      "category": "Product",
+      "title": "吸うときはサイクロン、捨てるときは紙パック。掃除機はこれでいいじゃない",
+      "summary": "XiaomiのMijia コードレス掃除機 4 Maxは、280AWの強力な吸引力と充電ステーションの自動集塵機能を搭載し、5万9800円。3リットルの紙パックにより約100日間のゴミをためられます。",
+      "url": "https://www.gizmodo.jp/article/2612-xiaomi-cordless-vacuum-4-max/",
+      "published_at": "Sat, 19 Dec 2026 06:00:00 GMT",
+      "importance": 1,
+      "source_name": "Gizmodo JP",
+      "translated_title": "吸うときはサイクロン、捨てるときは紙パック。掃除機はこれでいいじゃない"
+    },
+    {
+      "id": 248,
+      "category": "News",
+      "title": "ＬＡギャラクシー退団の吉田麻也、Ｖ・ファーレン長崎に完全移籍「持っているものをすべてクラブに」 - 読売新聞",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB6c1NLS3EyNFp1SlNuZTcxTlJEQlBfYjlNVUhZdnRudUo1dENIcWVCQ2xWcThkM24tc1dyUUNNUF91NFhHb3NINERLb3VJWk4xQ2dWbTRqYlRDVHBkMk1uNndYV19Tc3RoQm",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6c1NLS3EyNFp1SlNuZTcxTlJEQlBfYjlNVUhZdnRudUo1dENIcWVCQ2xWcThkM24tc1dyUUNNUF91NFhHb3NINERLb3VJWk4xQ2dWbTRqYlRDVHBkMk1uNndYV19Tc3RoQmdGZmxhTWZVSUsySG5B?oc=5",
+      "published_at": "Sat, 19 Dec 2026 05:58:28 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "ＬＡギャラクシー退団の吉田麻也、Ｖ・ファーレン長崎に完全移籍「持っているものをすべてクラブに」 - 読売新聞"
+    },
+    {
+      "id": 231,
+      "category": "News",
+      "title": "トランプ氏はもう怖くない 拒否権行使は「政治的ハラキリ」、弱まる党内支配力（ＡＦＰ＝時事） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9JOGlIV3hJYVBzX19Bc2xiQUNBQnN1S1dDazFRUlJKZWNCTkI4dTh0VDFhLUtaZGl4VEtKeUsycHc2ZTZ5aG0yVlN2X0VOc3pWaUZWRTdoMVVvRnJvOXJtNlhwbTVseHBYZT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JOGlIV3hJYVBzX19Bc2xiQUNBQnN1S1dDazFRUlJKZWNCTkI4dTh0VDFhLUtaZGl4VEtKeUsycHc2ZTZ5aG0yVlN2X0VOc3pWaUZWRTdoMVVvRnJvOXJtNlhwbTVseHBYZTJEbXdUcTVDaV9sQmlDaTdha1lyM3M?oc=5",
+      "published_at": "Sat, 19 Dec 2026 05:33:48 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "トランプ氏はもう怖くない 拒否権行使は「政治的ハラキリ」、弱まる党内支配力（ＡＦＰ＝時事） - Yahoo!ニュース"
+    },
+    {
+      "id": 134,
+      "category": "Global",
+      "title": "World Trigger Anime Reboot Project Premieres in October 2027 - Crunchyroll",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnVzZ0JpSjgzRHUxRnJrcmdtaDAyWkFiX2NWeWE1b3piM1NVbEtySUJqRmVlTTZsNlJKcTlBeG1jUXotMjBwWXNtQlFIRHAxdnpTQkx3dUc1YTZxZXJ4NkhMdE1pN1FiWldrZmhVU1",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnVzZ0JpSjgzRHUxRnJrcmdtaDAyWkFiX2NWeWE1b3piM1NVbEtySUJqRmVlTTZsNlJKcTlBeG1jUXotMjBwWXNtQlFIRHAxdnpTQkx3dUc1YTZxZXJ4NkhMdE1pN1FiWldrZmhVU1JZUW0yT29OSFptdTNtaUlyMzFXSVZiWlBQeGZYUEd5TXVGNnpSaGl1bWtPRF90TGVO?oc=5",
+      "published_at": "Sat, 19 Dec 2026 05:32:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "World Trigger Anime Reboot Project Premieres in October 2027 - Crunchyroll"
+    },
+    {
+      "id": 234,
+      "category": "News",
+      "title": "トランプの女性軽視発言に、メキシコ大統領がさらりと返答⇒「強烈な一撃」「メキシコが羨ましい」と反響（ハフポスト日本版） - Yahoo!ニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE15ZVNZeEFjNnFVcmVYclRTclBKSF9LNElYYTktcWlwczRSaF9NdXVqeTNqd1FoVkYwS1pmOVZfUmp6cGxhVU9HMWx5OUhqalVwSXVjYmF6bUpuQjZWNHZ2Wk1RZlktLXBKQ1V3NENTU0",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15ZVNZeEFjNnFVcmVYclRTclBKSF9LNElYYTktcWlwczRSaF9NdXVqeTNqd1FoVkYwS1pmOVZfUmp6cGxhVU9HMWx5OUhqalVwSXVjYmF6bUpuQjZWNHZ2Wk1RZlktLXBKQ1V3NENTU0c5RC1HSFJ1X3RZM0dIVmM?oc=5",
+      "published_at": "Sat, 19 Dec 2026 05:32:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "トランプの女性軽視発言に、メキシコ大統領がさらりと返答⇒「強烈な一撃」「メキシコが羨ましい」と反響（ハフポスト日本版） - Yahoo!ニュース"
+    },
+    {
+      "id": 224,
+      "category": "News",
+      "title": "安保文書 注釈に安倍元首相の名前 - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mNkk3RVVKc3pVc2JrTHhfQzh5MjZXS29YY2lwekpaeUJVOG9IVjZMOWxBMUlPN29vZzdVeHdxM3Nla1YtZG9qQWhGTkV6aXB2?oc=5\" target=\"_blank\">安保文書 注釈に安倍元",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mNkk3RVVKc3pVc2JrTHhfQzh5MjZXS29YY2lwekpaeUJVOG9IVjZMOWxBMUlPN29vZzdVeHdxM3Nla1YtZG9qQWhGTkV6aXB2?oc=5",
+      "published_at": "Sat, 19 Dec 2026 05:24:05 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "安保文書 注釈に安倍元首相の名前 - Yahoo!ニュース"
+    },
+    {
+      "id": 128,
+      "category": "Global",
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next - The Guardian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2tYeWphSVRQdUJmTDVfOFNGcU9DVkRGdzg3REN0emVlQksxOHJxTHh6TFp6YmZzWUNNNHJDRUc3WkhWSFhGQUl2REJndHJDRWJnNHhFWlVwNVhXWW1BSHRYdHJDeUh4RWNCUlByWk",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2tYeWphSVRQdUJmTDVfOFNGcU9DVkRGdzg3REN0emVlQksxOHJxTHh6TFp6YmZzWUNNNHJDRUc3WkhWSFhGQUl2REJndHJDRWJnNHhFWlVwNVhXWW1BSHRYdHJDeUh4RWNCUlByWkFHMWF3VUhXa3BTREVFLUQxMW5ieEdyb1U3RXhwa2hOQU5XOU1EV2xrSVNrWDY4Y004R1oxaDRhajJpc3N4?oc=5",
+      "published_at": "Sat, 19 Dec 2026 05:00:00 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "Will Russia attack Europe? Spy agencies on what could happen next - The Guardian"
+    },
+    {
+      "id": 133,
+      "category": "Global",
+      "title": "A National Call to Action: Northeastern University’s Leadership - Northeastern Global News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UclRUMDVWM2loMnZaRDAtUzVSbWxiaGdCRFh0T1FFZzdKZXlDVGRnUkVldXh5NVpqOTJQWFF3dm1zWVJfTlJoVVFQUDZFZjNjYWJTa0lad2ljUjZ4Y1F1UmZ5Q28?oc=5\" target=\"",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UclRUMDVWM2loMnZaRDAtUzVSbWxiaGdCRFh0T1FFZzdKZXlDVGRnUkVldXh5NVpqOTJQWFF3dm1zWVJfTlJoVVFQUDZFZjNjYWJTa0lad2ljUjZ4Y1F1UmZ5Q28?oc=5",
+      "published_at": "Sat, 19 Dec 2026 04:05:28 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "A National Call to Action: Northeastern University’s Leadership - Northeastern Global News"
+    },
+    {
+      "id": 106,
       "category": "Product",
       "title": "宇宙忍者が無双する“ファミコン用 新作ソフト”が発売。チートONでほぼ無敵だ",
       "summary": "コロンバスサークルからファミコン用新作ソフトアストロ忍者マンEXが発売。4年前のDX版から難易度が調整されチート機能で分身を増やして無敵状態でのプレイが可能となっている。",
@@ -387,7 +783,18 @@
       "translated_title": "宇宙忍者が無双する“ファミコン用 新作ソフト”が発売。チートONでほぼ無敵だ"
     },
     {
-      "id": 645,
+      "id": 229,
+      "category": "News",
+      "title": "韓国「安保3文書改定」に抑制的反応 「日本の原潜導入検討」対米交渉に追い風との見方も - 産経ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTEM0NVJkSXM0QzdhUTJienNPNlJQalZlbDNHOTNLQVBSUnU4RkpCbjVtTy1lT1lIZ2plMXBaWGRTMFJJcW5xT1ByZmNYU0VzNVJaT3ByTnh3OERjaHkwdFU4NktFVWVSWj",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTEM0NVJkSXM0QzdhUTJienNPNlJQalZlbDNHOTNLQVBSUnU4RkpCbjVtTy1lT1lIZ2plMXBaWGRTMFJJcW5xT1ByZmNYU0VzNVJaT3ByTnh3OERjaHkwdFU4NktFVWVSWjRFSXR6b2ZRSjctMUw4WW9LUE5makxPS1V0bTUta2ozQ2g0NEZTaVRWQ2Rud3NIaGxUVmI3cDduOTlhSkdJRGs?oc=5",
+      "published_at": "Sat, 19 Dec 2026 03:50:57 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "韓国「安保3文書改定」に抑制的反応 「日本の原潜導入検討」対米交渉に追い風との見方も - 産経ニュース"
+    },
+    {
+      "id": 160,
       "category": "Global",
       "title": "Rubio Lays Groundwork to Deport Somali Refugees From US - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGFSNEI2TnRYSm9WWVQ3ZGc5R0paai1hZXhfblA2SEktQzY4R2RjOUVlcDFBT0wxeVk2ZHN0NDFpclVnNjV3dkJPend1ZHp2STdwSkNmdlV3YnVvcDBDVVQ2SWVJYU41aWhFX1JkSD",
@@ -398,7 +805,7 @@
       "translated_title": "Rubio Lays Groundwork to Deport Somali Refugees From US - U.S. News & World Report"
     },
     {
-      "id": 619,
+      "id": 151,
       "category": "Global",
       "title": "Japan Earthquake - KTVN",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNQXJPU2wtZXd3eE9KMzdCRGZ6aUR0aTlfQ2hmam82UnRZVERHaFJpbFdRUkxCaFIzajdQQU9pNnJQTjVNNmF0UWhDZFZhQmVpaS1Yb3UzWFAyLUo0VjRGQmU0cmRwOXA2UXp3SkhTMz",
@@ -409,18 +816,7 @@
       "translated_title": "Japan Earthquake - KTVN"
     },
     {
-      "id": 650,
-      "category": "Global",
-      "title": "Hopes Fade for Survivors of India Coal Mine Blast With 42 Dead - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2N5QW5aSHhUR3lCREJRUG1ORjBfdmt6MlF1TXhjWWV2RHZFcVh4Qkg4MEJWS0NJOUVpb1FMN0NxY01Sdm1hSnBGVUttc0tnbE9uenJPeEZPaVJGT0RVMjkxdDA5WW9UNVRCenNMYU",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2N5QW5aSHhUR3lCREJRUG1ORjBfdmt6MlF1TXhjWWV2RHZFcVh4Qkg4MEJWS0NJOUVpb1FMN0NxY01Sdm1hSnBGVUttc0tnbE9uenJPeEZPaVJGT0RVMjkxdDA5WW9UNVRCenNMYURkUjNSOHpjdWhIa1VuR2hJaGFHbEdsVTlBV1VGak53bVBndEEzcHl3Z2xUeFMyUGdpd2NhQ1Q2WXdlLWY1MktXMU5WUW5YNU0?oc=5",
-      "published_at": "Sat, 19 Dec 2026 03:34:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Hopes Fade for Survivors of India Coal Mine Blast With 42 Dead - U.S. News & World Report"
-    },
-    {
-      "id": 582,
+      "id": 107,
       "category": "Product",
       "title": "車内の充電ケーブルがすっきり。しかも愛車まで探せるカーチャージャーがCIOから新登場",
       "summary": "CIOから税込6,480円で発売された巻き取り式カーチャージャーは、最大65Wの出力でノートPCも充電できるほか、AppleとGoogleの位置情報サービスに対応しており駐車位置の確認にも役立つ。",
@@ -431,18 +827,29 @@
       "translated_title": "車内の充電ケーブルがすっきり。しかも愛車まで探せるカーチャージャーがCIOから新登場"
     },
     {
-      "id": 676,
-      "category": "Global",
-      "title": "Prepare for possibility of war, NATO warns industries - Sky News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW5LTXl5ZzRudnUwVTJkWENoa3pGVnVlRHpERk1rN2hUZ0plQ1VZaENMLXBCWlktQzNRdWpHSUIwMUU5eGVQMUotbldGbllyTTMzbl9EeldWMU5qaTIzak12enYtMC1NTUoxUHh5UU",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW5LTXl5ZzRudnUwVTJkWENoa3pGVnVlRHpERk1rN2hUZ0plQ1VZaENMLXBCWlktQzNRdWpHSUIwMUU5eGVQMUotbldGbllyTTMzbl9EeldWMU5qaTIzak12enYtMC1NTUoxUHh5UUlnSmFWdWNlT21MS2ZPUzZEZDZ1YTE0T25QSm0zYUVSLTRrUQ?oc=5",
-      "published_at": "Sat, 19 Dec 2026 03:15:53 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Prepare for possibility of war, NATO warns industries - Sky News"
+      "id": 244,
+      "category": "News",
+      "title": "スピッツ「レコ大」初出演決定 特別賞受賞で 「Tシャツが乾くまで」主題歌披露【全出演者＆歌唱曲一覧】 - ｄメニューニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1wcGtOQ1hfbC1jVXNRNTBUNUxlQzZtMVE5MjBBenVtaGRBTU02OU83SkdKXzVpVWVlY3pVeWpBZm9ydklaZ2E5T0NLUWFocXFlNTlUc1NWRU5aTjc5eEVsVjBXbDVSVFZHaH",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wcGtOQ1hfbC1jVXNRNTBUNUxlQzZtMVE5MjBBenVtaGRBTU02OU83SkdKXzVpVWVlY3pVeWpBZm9ydklaZ2E5T0NLUWFocXFlNTlUc1NWRU5aTjc5eEVsVjBXbDVSVFZHaHluOFFLQktlZU4weTBfeEJsVdIBgAFBVV95cUxQU0c0SnB4V1JDc2hBLVN0WVBrMGFuRmtEcU9fYzBuNVl0UnBEai1STjhxM3RBNzRyYlJQNmtTRGJoVHRQMV9hTEptTkZ2ZXpobzUtYURNa0lXTEtZdy1taUNPQVY5YlUtanlxTF9uakdpQVpmemJXc1BORi0yZTRpeQ?oc=5",
+      "published_at": "Sat, 19 Dec 2026 03:30:00 GMT",
+      "importance": 3,
+      "source_name": "Google News JP",
+      "translated_title": "スピッツ「レコ大」初出演決定 特別賞受賞で 「Tシャツが乾くまで」主題歌披露【全出演者＆歌唱曲一覧】 - ｄメニューニュース"
     },
     {
-      "id": 611,
+      "id": 186,
+      "category": "Global",
+      "title": "US sees 'historic' low in immigration | NHK WORLD-JAPAN News - NHKニュース",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yd1RQdy1mRHEwUTZHSUVFYnJhdW9LbWpsZ2NodHhHX3ZqbThOYjRMOGtWVUVpNHVFWFQ3RXlMa1BucTZNbUM5d2pveUhPN0tnbzk2ZmR5UkxIcEJfVDc3TU45Yw?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yd1RQdy1mRHEwUTZHSUVFYnJhdW9LbWpsZ2NodHhHX3ZqbThOYjRMOGtWVUVpNHVFWFQ3RXlMa1BucTZNbUM5d2pveUhPN0tnbzk2ZmR5UkxIcEJfVDc3TU45Yw?oc=5",
+      "published_at": "Sat, 19 Dec 2026 03:22:16 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "US sees 'historic' low in immigration | NHK WORLD-JAPAN News - NHKニュース"
+    },
+    {
+      "id": 131,
       "category": "Global",
       "title": "Made in America on 'World News Tonight with David Muir' is back for 15th year - ABC News - Breaking News, Latest News and Videos",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVk4TDlMOVYtdlpOcE44LTFoY1FSV1pUVFpFMm9QRUZ5d0RVaV9zVXJ5SXZZTFJpbUNhMzE1d1ZBbGpjcG1tWE1RTzBRS0F1XzB0ak85d3pwN1JBTU9EWU04bW9QZjBPbkNNQTU4WW",
@@ -453,7 +860,18 @@
       "translated_title": "Made in America on 'World News Tonight with David Muir' is back for 15th year - ABC News - Breaking News, Latest News and Videos"
     },
     {
-      "id": 583,
+      "id": 126,
+      "category": "Global",
+      "title": "US To Attack Cuba? Trump Says 'Something Very Dramatic, Positive Coming' - NDTV",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjlhb1R2X1VrZFFLUi1KU1JlVTRWMWRjcmdKOG9yQm1zc2VFREw0aDZoakRrbnBLbjZpWHF6R2tzSFdzNmlUWWtkSXVNeTFFa0dzNGwwQU1RQ1IyUDlIR0pwa1lta2d6YWlMVFJEWW",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjlhb1R2X1VrZFFLUi1KU1JlVTRWMWRjcmdKOG9yQm1zc2VFREw0aDZoakRrbnBLbjZpWHF6R2tzSFdzNmlUWWtkSXVNeTFFa0dzNGwwQU1RQ1IyUDlIR0pwa1lta2d6YWlMVFJEWWNoYWg4aTQ4M0JjZlNiYVM3R0FUeU1idTNWZW10NEc4MzcxYm9VMVlEYzMyYmItNUFCNjNpejJ30gGuAUFVX3lxTE9EaGlVdHBPUEFnb3JWdHJobXlPd1VSUUV3LW9nZ1IySUprRnRJQjVqVDFQUzlZdDFmVE5mSGs4TVhDaFZlNEp2cXNoRFhaZUx3SC1MMDRxaF9SdXlTUllOeE5EODh6QVk2RzJUZUtDal9DaHNzdGhEZjJHSjNKOFFmZjVMMWVvNF9FMllZN3lHSTE1eEJ2RE5Ic0VTYUlVMXFhMWFOaVJOOV9oRDhYZw?oc=5",
+      "published_at": "Sat, 19 Dec 2026 03:06:22 GMT",
+      "importance": 1,
+      "source_name": "Google News World",
+      "translated_title": "US To Attack Cuba? Trump Says 'Something Very Dramatic, Positive Coming' - NDTV"
+    },
+    {
+      "id": 108,
       "category": "Product",
       "title": "スイス発のミニサイズな電動SUV。自分で屋根やドアを交換できます",
       "summary": "日本の軽自動車よりちっちゃい、スイス発の電動SUV「マイクロヴェルディ」。ユーザーがパーツを脱着して、バギーやソフトトップにお着替えできます。日本にもハマりそう！",
@@ -464,29 +882,40 @@
       "translated_title": "スイス発のミニサイズな電動SUV。自分で屋根やドアを交換できます"
     },
     {
-      "id": 724,
+      "id": 223,
       "category": "News",
-      "title": "『アンガー0』ムロツヨシ＆仲里依紗、『格付けチェック！』初参戦「床に座らなきゃいけないことを考えて…」（オリコン） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFA5cVFYMFRaNldmUWFHQ2tkeGp0cndnRmhrR2U3R3BfbmQxU2hqZGNETDlJQVFQZkc2RWJycGdlaEt0MTNCZ0ppODlUMkFabmJtUVlvbnhRR3FuUkwxWVUyeXc3UGFfaGwwb2",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5cVFYMFRaNldmUWFHQ2tkeGp0cndnRmhrR2U3R3BfbmQxU2hqZGNETDlJQVFQZkc2RWJycGdlaEt0MTNCZ0ppODlUMkFabmJtUVlvbnhRR3FuUkwxWVUyeXc3UGFfaGwwb2g2bVc1ZDFaRnZ2cTducDZ6V1A4VVk?oc=5",
-      "published_at": "Sat, 19 Dec 2026 03:00:00 GMT",
+      "title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を - NHKニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAySUp1aEJ6aDdXdVdPb2IwdW5Nek85R3NmcEh0TmRLVlV6Vkp2TDN3RTdrcWVTT3VFbDR6US12cEtjY0hnZ0NONkRMNmoyLWxYSG1VVVk2alpnb2hRWjN3?oc=5\" target=",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAySUp1aEJ6aDdXdVdPb2IwdW5Nek85R3NmcEh0TmRLVlV6Vkp2TDN3RTdrcWVTT3VFbDR6US12cEtjY0hnZ0NONkRMNmoyLWxYSG1VVVk2alpnb2hRWjN3?oc=5",
+      "published_at": "Sat, 19 Dec 2026 02:58:01 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "『アンガー0』ムロツヨシ＆仲里依紗、『格付けチェック！』初参戦「床に座らなきゃいけないことを考えて…」（オリコン） - Yahoo!ニュース"
+      "translated_title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を - NHKニュース"
     },
     {
-      "id": 727,
+      "id": 249,
       "category": "News",
-      "title": "「相当悩んだんだろうな」織田翔希、約2カ月間で起きた”変化”にネット共感「もともと玉のような肌なのに…」「ストレス半端なかったんやろ」（中日スポーツ） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE52dUkxQjlTdzEzcFoyNTVJLXdfa2ZTTGN4ZHc3LUJtWnhwZVBNSUVHTVdZOUh2TmJJaGxlM0N1WC1RYkZKWFptRXRqdi1IRXdmMzY4aV9fVDE1VnBOZm1PWGhUa1FQb3hmeU",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52dUkxQjlTdzEzcFoyNTVJLXdfa2ZTTGN4ZHc3LUJtWnhwZVBNSUVHTVdZOUh2TmJJaGxlM0N1WC1RYkZKWFptRXRqdi1IRXdmMzY4aV9fVDE1VnBOZm1PWGhUa1FQb3hmeU9Hd21wRWN1YkFacTRSNjNIem5VdGc?oc=5",
-      "published_at": "Sat, 19 Dec 2026 02:50:53 GMT",
+      "title": "【朝日杯FS】買えばプラスになる「騎手」「種牡馬」「調教師」先週のシルバーウィルに続いて狙い目！ - 東スポ競馬",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0RmFhNUpsSDBnNlpPNktoTlk3a1R4NkEzWUtDMjE0eThOSXprX2Ftc3puWERaY3VCQ05Ra240SXdtWHhFTlI4aU90T0JMdw?oc=5\" target=\"_blank\">【朝日杯FS】買えばプラス",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0RmFhNUpsSDBnNlpPNktoTlk3a1R4NkEzWUtDMjE0eThOSXprX2Ftc3puWERaY3VCQ05Ra240SXdtWHhFTlI4aU90T0JMdw?oc=5",
+      "published_at": "Sat, 19 Dec 2026 02:55:00 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "「相当悩んだんだろうな」織田翔希、約2カ月間で起きた”変化”にネット共感「もともと玉のような肌なのに…」「ストレス半端なかったんやろ」（中日スポーツ） - Yahoo!ニュース"
+      "translated_title": "【朝日杯FS】買えばプラスになる「騎手」「種牡馬」「調教師」先週のシルバーウィルに続いて狙い目！ - 東スポ競馬"
     },
     {
-      "id": 481,
+      "id": 227,
+      "category": "News",
+      "title": "愛媛県沖の小型機墜落、水深６６ｍの海底に沈んでいた機体を引き揚げ…教官と訓練生の３人が死亡 - 読売新聞",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1WeHZRMHZERHBvS1NKVUNxdjhuM2I0TEltZkNVajh1UEE0Yi1BUXNoajVYa0JFaHZSLW01ZXVqYnk1M1BocDNNcHhuMGNxcDhVcmFRSUNuWUVVZ3pJOUlCMExFd2c0ekRhbk",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WeHZRMHZERHBvS1NKVUNxdjhuM2I0TEltZkNVajh1UEE0Yi1BUXNoajVYa0JFaHZSLW01ZXVqYnk1M1BocDNNcHhuMGNxcDhVcmFRSUNuWUVVZ3pJOUlCMExFd2c0ekRhbkh4QU9HejB4Zw?oc=5",
+      "published_at": "Sat, 19 Dec 2026 02:53:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "愛媛県沖の小型機墜落、水深６６ｍの海底に沈んでいた機体を引き揚げ…教官と訓練生の３人が死亡 - 読売新聞"
+    },
+    {
+      "id": 1,
       "category": "AI/IT",
       "title": "Cybersecurity leaders are not alright",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to ",
@@ -497,18 +926,7 @@
       "translated_title": "Cybersecurity leaders are not alright"
     },
     {
-      "id": 715,
-      "category": "News",
-      "title": "日銀、政策金利1.5％程度に 物価高に対応 変動金利で住宅購入者「想定外」（テレビ朝日系（ANN）） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMlBtM1BsY3pRMnRRYW55Nnc5Y0FfRmZmUFhyaWMwQjU5VkNoTXA4Nkt1V29NdHdScjJYX3lnRG5vZDhpMUFYdkNkWkstSWJ3Ylh0Sl85ZzZHQ2pKeVNud2FyQ1c1X0thZU",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMlBtM1BsY3pRMnRRYW55Nnc5Y0FfRmZmUFhyaWMwQjU5VkNoTXA4Nkt1V29NdHdScjJYX3lnRG5vZDhpMUFYdkNkWkstSWJ3Ylh0Sl85ZzZHQ2pKeVNud2FyQ1c1X0thZU9IcXhkalBWQ09CUnVGSGVYZGJkSHM?oc=5",
-      "published_at": "Sat, 19 Dec 2026 02:40:28 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "日銀、政策金利1.5％程度に 物価高に対応 変動金利で住宅購入者「想定外」（テレビ朝日系（ANN）） - Yahoo!ニュース"
-    },
-    {
-      "id": 584,
+      "id": 109,
       "category": "Product",
       "title": "水素コンロの燃費がエグい。100mlの水と1kWhの電力で6時間調理",
       "summary": "インドのエネルギースタートアップ「Greenvize」が開発した水素調理コンロは、わずかな水と電力から水素を自らつくり調理ができるというシロモノ。しかも排気は水蒸気だけ。",
@@ -519,51 +937,40 @@
       "translated_title": "水素コンロの燃費がエグい。100mlの水と1kWhの電力で6時間調理"
     },
     {
-      "id": 707,
-      "category": "News",
-      "title": "墜落の小型機を引き揚げ 3人死亡 - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DT0w3dU9xVTFzdWZsZEtrWnliNzd0V1hhNzFzOTlSSGczWHRfNjV5WkRMRklLdElhOHZiQ3BLVUpfNVI1Mmt1czMwMDd3NjZK?oc=5\" target=\"_blank\">墜落の小型機を引き揚げ",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DT0w3dU9xVTFzdWZsZEtrWnliNzd0V1hhNzFzOTlSSGczWHRfNjV5WkRMRklLdElhOHZiQ3BLVUpfNVI1Mmt1czMwMDd3NjZK?oc=5",
-      "published_at": "Sat, 19 Dec 2026 02:34:38 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "墜落の小型機を引き揚げ 3人死亡 - Yahoo!ニュース"
-    },
-    {
-      "id": 628,
+      "id": 155,
       "category": "Global",
-      "title": "Trump Administration Moved to Send $7 Billion in Arms to Israel, NY Times Reports - U.S. News & World Report",
+      "title": "Trump Administration Moves to Send Israel $7 Billion in Arms, NY Times Reports - U.S. News & World Report",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQcm9ORjVURHVIVU0yekZXdG5wR2g2Z1hBZnFzWFdJWXR3Q2lnanBKeWpLVW5NLVJKdjlGSzVsN2E0cHc0c1o2SWZ1NGh3cXNaWjhLMTk0R2tUMFRENFZlZS1FU29mZEF2MlZSM0RwMF",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcm9ORjVURHVIVU0yekZXdG5wR2g2Z1hBZnFzWFdJWXR3Q2lnanBKeWpLVW5NLVJKdjlGSzVsN2E0cHc0c1o2SWZ1NGh3cXNaWjhLMTk0R2tUMFRENFZlZS1FU29mZEF2MlZSM0RwMFJUUjNpZjBmeThKYW5pYkVqdFBqdkYwT2syeWFnQ0I1RFVnVmZkM08xT2dQamJOUmhtNkcxUkp6QWtTMVpFWTVtdEtDaTRwUVRJM2p2QmQ3d1BCTGVNSUk4cjhvSzItZw?oc=5",
       "published_at": "Sat, 19 Dec 2026 02:32:00 GMT",
       "importance": 1,
       "source_name": "Google News World",
-      "translated_title": "Trump Administration Moved to Send $7 Billion in Arms to Israel, NY Times Reports - U.S. News & World Report"
+      "translated_title": "Trump Administration Moves to Send Israel $7 Billion in Arms, NY Times Reports - U.S. News & World Report"
     },
     {
-      "id": 726,
+      "id": 241,
       "category": "News",
-      "title": "アニメ『遊☆戯☆王』シリーズライブイベント「Duelist Live Kingdom2027」開催決定！ - yu-gi-oh.jp",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE00WUJ1QU5BdTVtR3VSS1NrUkRWeDc3UTBqYlFfaFVDWEJhQW9xZ2RiM0NiUHFfdmI0NVlSaTRlLW4yQjZjcWlLaGFlRQ?oc=5\" target=\"_blank\">アニメ『遊☆戯☆王』シリーズライブイベント「Due",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00WUJ1QU5BdTVtR3VSS1NrUkRWeDc3UTBqYlFfaFVDWEJhQW9xZ2RiM0NiUHFfdmI0NVlSaTRlLW4yQjZjcWlLaGFlRQ?oc=5",
-      "published_at": "Sat, 19 Dec 2026 02:30:06 GMT",
+      "title": "Apple WatchでChatGPTの「dot」と音声で対話 iPhoneを家に置いたままでOK - CNET Japan",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVeEZrU09HbUhSQ1hURktmazFHSTJxOWxQUzBXZlV3WWpZZUFYalF1bW5ZZDlhR25WcEMyWDk3V1h2WklXQWt6WjRUSm43OHZ3QWc?oc=5\" target=\"_blank\">Apple WatchでChat",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVeEZrU09HbUhSQ1hURktmazFHSTJxOWxQUzBXZlV3WWpZZUFYalF1bW5ZZDlhR25WcEMyWDk3V1h2WklXQWt6WjRUSm43OHZ3QWc?oc=5",
+      "published_at": "Sat, 19 Dec 2026 02:30:00 GMT",
+      "importance": 3,
+      "source_name": "Google News JP",
+      "translated_title": "Apple WatchでChatGPTの「dot」と音声で対話 iPhoneを家に置いたままでOK - CNET Japan"
+    },
+    {
+      "id": 243,
+      "category": "News",
+      "title": "「我が家」杉山裕之さん、契約解除…坪倉由幸「谷田部と二人『我が家』として活動していきます」（テレビ朝日系（ANN）） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1wbjNlX0I3NGpLZHhHc0dmbzBfeDRDdzNZUkFKSG5xTkVUSndkQnZGWTVlc0NSeVUxVGQ2aFM1WG8tWnZpU1B2OUUyV3NHanJRV29QcXRRSnJwNXloTEhia3ZoV3NJLURTTW",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wbjNlX0I3NGpLZHhHc0dmbzBfeDRDdzNZUkFKSG5xTkVUSndkQnZGWTVlc0NSeVUxVGQ2aFM1WG8tWnZpU1B2OUUyV3NHanJRV29QcXRRSnJwNXloTEhia3ZoV3NJLURTTWswMnppYWpUOWp3UGVKT1h2UTViT3c?oc=5",
+      "published_at": "Sat, 19 Dec 2026 02:24:15 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "アニメ『遊☆戯☆王』シリーズライブイベント「Duelist Live Kingdom2027」開催決定！ - yu-gi-oh.jp"
+      "translated_title": "「我が家」杉山裕之さん、契約解除…坪倉由幸「谷田部と二人『我が家』として活動していきます」（テレビ朝日系（ANN）） - Yahoo!ニュース"
     },
     {
-      "id": 701,
-      "category": "News",
-      "title": "「1週間はすぐに逃げられる態勢を」 後発地震注意情報で気象庁・防災庁 - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UeFB3eFl0Wlg4ZE5EcHd6Ri1EVUFkQUtweXFkX3ZNTDJqMGJ1N052T3ZuUFJZdTZqaURvY3B4NURFVHI1ZkFrM3A5bmltMWw4?oc=5\" target=\"_blank\">「1週間はすぐに逃げら",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UeFB3eFl0Wlg4ZE5EcHd6Ri1EVUFkQUtweXFkX3ZNTDJqMGJ1N052T3ZuUFJZdTZqaURvY3B4NURFVHI1ZkFrM3A5bmltMWw4?oc=5",
-      "published_at": "Sat, 19 Dec 2026 02:18:35 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "「1週間はすぐに逃げられる態勢を」 後発地震注意情報で気象庁・防災庁 - Yahoo!ニュース"
-    },
-    {
-      "id": 620,
+      "id": 141,
       "category": "Global",
       "title": "Why a Missouri kindergarten class sent Jerry the gingerbread man on an around-the-world adventure - CBS News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOalF2c3gzbEtFWF9DVWdodzZEaXRLYjQ3NTJXZC1yUjJsNncwT0xUZGFUUTJxZ2RpLWtZb2RqQ3NDamNVS1BnUF9kbHNUTmJ4Mi10bjJfUWNuZEZ1NzZpcGt5aFdFdnBDVkR1eHNjR0",
@@ -574,7 +981,7 @@
       "translated_title": "Why a Missouri kindergarten class sent Jerry the gingerbread man on an around-the-world adventure - CBS News"
     },
     {
-      "id": 585,
+      "id": 110,
       "category": "Product",
       "title": "AIと静かに会話する「サイレントスピーチ」知っていますか？ 口パクで会話を読み取るガジェットが急増中?!",
       "summary": "声を出さずにAIに指示を出す「サイレントスピーチ」。口や耳の中の動き、歯に伝わる振動を手がかりに、言葉を入力するヘッドホンやイヤホン、奥歯クリップが開発されています。",
@@ -585,29 +992,18 @@
       "translated_title": "AIと静かに会話する「サイレントスピーチ」知っていますか？ 口パクで会話を読み取るガジェットが急増中?!"
     },
     {
-      "id": 702,
+      "id": 246,
       "category": "News",
-      "title": "トランプ氏、韓国大統領に駐留経費の負担増迫る「合意達しなければ米軍は撤退しなければいけなくなる」 - 読売新聞",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yaVNrS2xsMXdsdWwtOS1sd2VBUnZ0RjhGV0NiaDdCZDFsVHdjbDEyblFqbEhmVXVMM3ZtRlRzVFVsMTBBd0JLcV9sRk5FSkp1OUVERG12SzI0aWdqZUtZbHVB?oc=5\" tar",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yaVNrS2xsMXdsdWwtOS1sd2VBUnZ0RjhGV0NiaDdCZDFsVHdjbDEyblFqbEhmVXVMM3ZtRlRzVFVsMTBBd0JLcV9sRk5FSkp1OUVERG12SzI0aWdqZUtZbHVB?oc=5",
-      "published_at": "Sat, 19 Dec 2026 02:00:00 GMT",
+      "title": "M!LK曽野舜太、サイン数万冊対応も腱鞘炎回避「普段から勉強しているおかげ」（ENCOUNT） - Yahoo!ニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9oTTE4WVpLSFRzR2VjVmhpTm5RUUhTa1VCc0s0VzhGWloyU3ZHUzhYaUl3aEMzV0g0M1V6ZzZ3VldSbVItSjN2NG14MjAzTjk5WlFXTFloc29Id0xFRFU2dnN4YmpUOTlRWT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oTTE4WVpLSFRzR2VjVmhpTm5RUUhTa1VCc0s0VzhGWloyU3ZHUzhYaUl3aEMzV0g0M1V6ZzZ3VldSbVItSjN2NG14MjAzTjk5WlFXTFloc29Id0xFRFU2dnN4YmpUOTlRWTlmY25WaS15UHdwT0ptb2hMNUxKeDg?oc=5",
+      "published_at": "Sat, 19 Dec 2026 01:50:16 GMT",
       "importance": 1,
       "source_name": "Google News JP",
-      "translated_title": "トランプ氏、韓国大統領に駐留経費の負担増迫る「合意達しなければ米軍は撤退しなければいけなくなる」 - 読売新聞"
+      "translated_title": "M!LK曽野舜太、サイン数万冊対応も腱鞘炎回避「普段から勉強しているおかげ」（ENCOUNT） - Yahoo!ニュース"
     },
     {
-      "id": 728,
-      "category": "News",
-      "title": "永野猛蔵騎手が２年２か月ぶりのＪＲＡ参戦でいきなり勝利「やっぱりうれしいです」 スタンドから大きな拍手 スマホ不正使用で引退も１２月に佐賀で“再デビュー”（馬トク報知） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9UMV8wZm9mUm9kdnd4OG1BSmVZTU5VRUtET240aEdXZkdLZWpuWGdyMmJETjBTSjg1Zmdudi1zRjV0OWF3SlEyenljaWc0WWIwV0J6LWkxMm8zV1VidVBnWk9HYlZ6SEZqbV",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UMV8wZm9mUm9kdnd4OG1BSmVZTU5VRUtET240aEdXZkdLZWpuWGdyMmJETjBTSjg1Zmdudi1zRjV0OWF3SlEyenljaWc0WWIwV0J6LWkxMm8zV1VidVBnWk9HYlZ6SEZqbV85OFpzc184NTloYjRIV3M3T056eUk?oc=5",
-      "published_at": "Sat, 19 Dec 2026 01:53:15 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "永野猛蔵騎手が２年２か月ぶりのＪＲＡ参戦でいきなり勝利「やっぱりうれしいです」 スタンドから大きな拍手 スマホ不正使用で引退も１２月に佐賀で“再デビュー”（馬トク報知） - Yahoo!ニュース"
-    },
-    {
-      "id": 604,
+      "id": 124,
       "category": "Global",
       "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions - Fox News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNanFXN2NrMGZzT0hVamx3RWJLc01SeEdtVWk1U2RBWktaY3lNOHdxODFqRmZqbVFOLWVRWS1sZ1JPN2xPazhMc2xhRGFyQWJfOHNZbFFIb1FZRENyZ2t4NUJxdTVrc0JLSXBRZ2lGNj",
@@ -618,18 +1014,7 @@
       "translated_title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions - Fox News"
     },
     {
-      "id": 665,
-      "category": "Global",
-      "title": "WoW: Forever Hotfixes - December 18, 2026 — World of Warcraft - Blizzard News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHlhaGRGbU9pbmdUMDlYUFFKU3QwQUJZTkhBb1NHbkhYSExkNkZtbG40ZUpfU0l3YUtmTzNjWm90RjI3VzREZHIxY2FzNUVzdXctN1BLSUstNkpVYjZrNzdFeFpuRlh6R0N4dG1hQV",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHlhaGRGbU9pbmdUMDlYUFFKU3QwQUJZTkhBb1NHbkhYSExkNkZtbG40ZUpfU0l3YUtmTzNjWm90RjI3VzREZHIxY2FzNUVzdXctN1BLSUstNkpVYjZrNzdFeFpuRlh6R0N4dG1hQVhzQ0wzVGVETzlpNGRVdmJxUHdNdDI5Q2xlNzN4X0RoVQ?oc=5",
-      "published_at": "Sat, 19 Dec 2026 01:23:35 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "WoW: Forever Hotfixes - December 18, 2026 — World of Warcraft - Blizzard News"
-    },
-    {
-      "id": 482,
+      "id": 2,
       "category": "AI/IT",
       "title": "What Colossal didn’t say about its dire wolves",
       "summary": "The dire wolf story is coming apart.",
@@ -640,18 +1025,7 @@
       "translated_title": "What Colossal didn’t say about its dire wolves"
     },
     {
-      "id": 711,
-      "category": "News",
-      "title": "国連次期事務総長の年内選出断念 - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iQVRxR1RZRTR3WHJEckhrTjQ3enJBWmdUNXV5U0hQVVA1aENiV2ZSRG96ai1IRVQyaU5ZeUdJVkRhS0lmb1loUU0tMEIxR1BU?oc=5\" target=\"_blank\">国連次期事務総長の年内",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iQVRxR1RZRTR3WHJEckhrTjQ3enJBWmdUNXV5U0hQVVA1aENiV2ZSRG96ai1IRVQyaU5ZeUdJVkRhS0lmb1loUU0tMEIxR1BU?oc=5",
-      "published_at": "Sat, 19 Dec 2026 01:09:13 GMT",
-      "importance": 3,
-      "source_name": "Google News JP",
-      "translated_title": "国連次期事務総長の年内選出断念 - Yahoo!ニュース"
-    },
-    {
-      "id": 716,
+      "id": 235,
       "category": "News",
       "title": "米商務省、「ユビタス」など日本企業３社も先端半導体の輸出規制対象に…ＡＩ半導体横流しに関与と指摘 - 読売新聞",
       "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE43TmFfNU0weG9kR2lycEo5czdxRk1kSklMWV8wbkdRMm5xWHN3VHRyaEp4U0UtaksyVTM4bjhobHBUVmVzMGI5cTVWNjJpSVZCVzFDeUprN0UwVWJDXzdyMlFJSGI?oc=5\" ",
@@ -662,18 +1036,29 @@
       "translated_title": "米商務省、「ユビタス」など日本企業３社も先端半導体の輸出規制対象に…ＡＩ半導体横流しに関与と指摘 - 読売新聞"
     },
     {
-      "id": 713,
-      "category": "News",
-      "title": "トランプ氏の台湾巡る発言「不正確な引用」 中国が分断狙ったか - 毎日新聞",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFByN3FqcTYyQ0ZNRVdiNmFNNXdJOC11M0xrSndRS0p1TkJkTlAyVjJ6S3pEdTNieVppV2U1RUt4ek01RHVXYS1ZWkE2eEsyT3hyVFNzREZaNnZHZjhBZzYxbVNQYy1hamp3?o",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByN3FqcTYyQ0ZNRVdiNmFNNXdJOC11M0xrSndRS0p1TkJkTlAyVjJ6S3pEdTNieVppV2U1RUt4ek01RHVXYS1ZWkE2eEsyT3hyVFNzREZaNnZHZjhBZzYxbVNQYy1hamp3?oc=5",
-      "published_at": "Sat, 19 Dec 2026 00:37:15 GMT",
+      "id": 121,
+      "category": "Global",
+      "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech - The Guardian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFZ1dGdadEsxeUt5T2p2WlJTcUl0WnNOT1F6X3l2VTZxSDBXN1JaZlpVTUhBZmtVekdUTjRuNW5GWElQbDZmX2Jjb2VEM3hWM3ZoZDhSMzJiNjh0Unl0MGpXM3doMHlHd3VzVW5wSE",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFZ1dGdadEsxeUt5T2p2WlJTcUl0WnNOT1F6X3l2VTZxSDBXN1JaZlpVTUhBZmtVekdUTjRuNW5GWElQbDZmX2Jjb2VEM3hWM3ZoZDhSMzJiNjh0Unl0MGpXM3doMHlHd3VzVW5wSElwdVBySE5qZDZPaXpNS3FuS1NYeGdyN1No?oc=5",
+      "published_at": "Sat, 19 Dec 2026 00:44:00 GMT",
       "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "トランプ氏の台湾巡る発言「不正確な引用」 中国が分断狙ったか - 毎日新聞"
+      "source_name": "Google News World",
+      "translated_title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech - The Guardian"
     },
     {
-      "id": 602,
+      "id": 232,
+      "category": "News",
+      "title": "国連レバノン軍、段階的撤収へ＝安保理可決、年末で任期終了 - ｄメニューニュース",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBCR29yUWQ5WWg0V1JQUC11QUpQODJMSk16RTlQbTEzSm9pd0dkcUZINmk2Y1dtYVEyOU1Sckh2VXlFdUdJUnlCLWxocTl2Q193bnN2NEN5OEU0NTdUcEJHdVdjTXdPTlJ5TX",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCR29yUWQ5WWg0V1JQUC11QUpQODJMSk16RTlQbTEzSm9pd0dkcUZINmk2Y1dtYVEyOU1Sckh2VXlFdUdJUnlCLWxocTl2Q193bnN2NEN5OEU0NTdUcEJHdVdjTXdPTlJ5TXJ3bkhJYklka1lRRWJQZ9IBfkFVX3lxTE8ySnJLSXhDNWprSVBHOEs0bXR6c3ROVzA0Tm83TXlUbmFwNjRJUHZldVFKc0tRa1BTYzE0Ri14SlY3SUh1eFdWOW5qdy1jc21mMmZSbkg2ZUJub3R6bmQ0dmNKa2dmYm5Pem9COGhqd2t5UUpjT3Qza0tOWVRNZw?oc=5",
+      "published_at": "Sat, 19 Dec 2026 00:44:00 GMT",
+      "importance": 1,
+      "source_name": "Google News JP",
+      "translated_title": "国連レバノン軍、段階的撤収へ＝安保理可決、年末で任期終了 - ｄメニューニュース"
+    },
+    {
+      "id": 129,
       "category": "Global",
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony - BBC",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPYTQtaHdGMEN1OHc2dENNalh5bEdCOW5ySkxkcnkzNk5FeHBaZ0FRbW9UNk54d3h1R2FHN3gxMTB0WXhkMXNuaTVERjlzTk52MHFuaDFkRnJRU3c?oc=5\" target=\"_blank\">'Spi",
@@ -684,7 +1069,7 @@
       "translated_title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony - BBC"
     },
     {
-      "id": 720,
+      "id": 240,
       "category": "News",
       "title": "JAXAの火星衛星探査機「MMX」が目指す火星を初めて撮影 NHKと共同開発したカメラで（sorae 宇宙へのポータルサイト） - Yahoo!ニュース",
       "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBzbTgzT05NZ3ZSekFtRnA5VTVLcXR2djV0Uk1BX3BsTFl0VmpBR0lxNFlNYWZLanAzR1VLNUFQelNCdWNCdi03R2pXdV9oLXhUOWVjdm5ORXkwSUFtWGpfMW9pcWxSTkh6OU",
@@ -695,18 +1080,18 @@
       "translated_title": "JAXAの火星衛星探査機「MMX」が目指す火星を初めて撮影 NHKと共同開発したカメラで（sorae 宇宙へのポータルサイト） - Yahoo!ニュース"
     },
     {
-      "id": 705,
-      "category": "News",
-      "title": "福岡県議会の前事務局長、蔵内氏ら「５人衆」の影響力は絶大で「反感買えば議会運営に支障が出ると…」 - 読売新聞",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WeDlrNDNQNmxQVUcwZmYzRG5keXhINEJOcnFoX1M3cDdIbWlkYkxSZkxLR2lJSFJrbklGTTUyNjJEMlh5TGstMUdUQ1dka3BzQmswYWltVE0wb2ZEUlI0Q2VJUTIyZw?oc=",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WeDlrNDNQNmxQVUcwZmYzRG5keXhINEJOcnFoX1M3cDdIbWlkYkxSZkxLR2lJSFJrbklGTTUyNjJEMlh5TGstMUdUQ1dka3BzQmswYWltVE0wb2ZEUlI0Q2VJUTIyZw?oc=5",
-      "published_at": "Sat, 19 Dec 2026 00:30:00 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "福岡県議会の前事務局長、蔵内氏ら「５人衆」の影響力は絶大で「反感買えば議会運営に支障が出ると…」 - 読売新聞"
+      "id": 125,
+      "category": "Global",
+      "title": "'Going too fast': Google engineer resigns publicly amid AI concerns | World News - Hindustan Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV0MzQzY5d0tGbldka0xxMFNfOG5DT1pfSGJJM3cwWldPYXZFdTdEeWwwTzlRaFU1QzhiN1p6bG9GWnYtdDBkMjFZdk1xTWhmX0k2ZUFfOE9hdTZqaG50Wms0LXRRbzhyd2p1empjMF",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV0MzQzY5d0tGbldka0xxMFNfOG5DT1pfSGJJM3cwWldPYXZFdTdEeWwwTzlRaFU1QzhiN1p6bG9GWnYtdDBkMjFZdk1xTWhmX0k2ZUFfOE9hdTZqaG50Wms0LXRRbzhyd2p1empjMFRJNmZBSGQtTWtRQ2RSM2VTNGdrZW5KMXMyNlYxdEYxZ08wRnd5SVprLU91N0gwc0hsUzZtcVdTeGpiNmd6eF9obTJ0aEwzaDVWeWdEbjNULVMzMjVLNFFYVHlFSUZWckJsa09leWFQLW5VUnBYSE5kcFhxdEPSAeoBQVVfeXFMTXFOZTFRTEVwR25yM1gwelEtYVkzZ0ZJQTk0WWZpWDU2cDU2YmM0VmhMRmZUbnA4RzdQRDctSlA2VndYUE5oaDduSVY4ZGxERFE2THY0QlV3Qmw1bzd6bklwTEgyaU50N1JJMTJ3SnhORnFoMEFoT19mRTBZbGd6eVZmenFpdVgtNHR3NHdNQ29UM0w0VVF1VEZGTGZaUDNfSXVfS0NGRThMRlFvNnRIUFZ0R2tyZ19GQlptVUtEamMyWnZUQWRDWkpFRTNoQUpzb2hHM3ktZFdRdWc3Z3VNX3J6RGRSR25aUEJn?oc=5",
+      "published_at": "Sat, 19 Dec 2026 00:26:20 GMT",
+      "importance": 3,
+      "source_name": "Google News World",
+      "translated_title": "'Going too fast': Google engineer resigns publicly amid AI concerns | World News - Hindustan Times"
     },
     {
-      "id": 637,
+      "id": 166,
       "category": "Global",
       "title": "Kindergarten teacher sends gingerbread man on worldwide adventure - CBS News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPYzJka1Z6Nkl4M19fY0M2b3FkbXpibFhuZTZFaWpaYkc2MmExeUdrUzdhNVJscXZnUkpDZVIzYVNWSUl5OHFXbzlTenFlZ1RJNjU4RTZQVFVrM1U0WFBWMlo0TnZXVlk0RllDQld2a2",
@@ -715,405 +1100,20 @@
       "importance": 1,
       "source_name": "Google News World",
       "translated_title": "Kindergarten teacher sends gingerbread man on worldwide adventure - CBS News"
-    },
-    {
-      "id": 644,
-      "category": "Global",
-      "title": "Russia Accuses Ukraine of Black Sea Escalation - U.S. News & World Report",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVF3MFF3RHdkZURlZWVPU3FrOTJLTXEwTWRCN2laOERqQ1JqRUw4UHpXZkhwRGNTUWVjVU1uZXAzV1RQRkhiZnRHU3NqaEdBYzZWUlYySkRIaVQ1cUJ4SW5HMWZNVERGYVFkWjNQMX",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVF3MFF3RHdkZURlZWVPU3FrOTJLTXEwTWRCN2laOERqQ1JqRUw4UHpXZkhwRGNTUWVjVU1uZXAzV1RQRkhiZnRHU3NqaEdBYzZWUlYySkRIaVQ1cUJ4SW5HMWZNVERGYVFkWjNQMXVkcFlEZXlpSUtpSHpUaXZ1Tm9LcUpIaENTUFNSdzhWdmpodnFhNnZ6OWRYbTU1SHdacHc?oc=5",
-      "published_at": "Sat, 19 Dec 2026 00:21:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Russia Accuses Ukraine of Black Sea Escalation - U.S. News & World Report"
-    },
-    {
-      "id": 675,
-      "category": "Global",
-      "title": "Zelenskyy pushes for longer holiday truce | NHK WORLD-JAPAN News - NHKニュース",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BUHVuS1R1M1ZyczIzZjZ5ZW4xdzhFUEJCWnNjaXpzaG0zUGRUNXF2LWpaWmZ1dW9GNUswYnRhRHY3bm9qaERqQWZfblJaRms1NjVNSlgzMVBxWm5wbVZuSW5oVQ?oc=5\" target=\"_",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BUHVuS1R1M1ZyczIzZjZ5ZW4xdzhFUEJCWnNjaXpzaG0zUGRUNXF2LWpaWmZ1dW9GNUswYnRhRHY3bm9qaERqQWZfblJaRms1NjVNSlgzMVBxWm5wbVZuSW5oVQ?oc=5",
-      "published_at": "Sat, 19 Dec 2026 00:13:24 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Zelenskyy pushes for longer holiday truce | NHK WORLD-JAPAN News - NHKニュース"
-    },
-    {
-      "id": 606,
-      "category": "Global",
-      "title": "Trump Says He'll Meet Next Year With Kim Jong Un - NDTV",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPOE5mYlhXNjF2amxGMkZaV1JlZnl4REpVZDdUdExwVGE4dUJrS1V3SHpyTVU1TG5tNXhWMHFIcDFPVkdDek5LbDBNX2NlQ2ktVmEzN0RSSzU4VG90emFSMXQ0VVJXakpDaWFEM1JTTk",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOE5mYlhXNjF2amxGMkZaV1JlZnl4REpVZDdUdExwVGE4dUJrS1V3SHpyTVU1TG5tNXhWMHFIcDFPVkdDek5LbDBNX2NlQ2ktVmEzN0RSSzU4VG90emFSMXQ0VVJXakpDaWFEM1JTTkR0N1lYZjlRa01EXzFROWJ0UGE0YUdOMDNITFpCZTB0UWRodUtVTWw5bE5SONIBowFBVV95cUxNOXloSWxnY0ZsZXE4VkdKS2FsWHhUbVlVcjNVSEY2S0JYeUhSYXM4dlRNTl9oSU9sT0FzS2ZwemhfQUtaRnlvU0diTFF6cUNTbXZFYXN5U1Joa253NUhCNTZTNWlsbVVmM2hJQktGb1YyYTRpd3dNYjBDZXQ2UHdqd1g3RmNMVWwxSFRCV3hRRW9NeEFUMXhacEg5bjNRTnpUeUpr?oc=5",
-      "published_at": "Sat, 19 Dec 2026 00:12:45 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Trump Says He'll Meet Next Year With Kim Jong Un - NDTV"
-    },
-    {
-      "id": 632,
-      "category": "Global",
-      "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert - UN News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acmp0dTBlanFGblNXOVBwT0lHLVJSTmVBSUZnVFM2VWh2NXNzbk9lVzVWSjJJVzRadUNMcl9FdjdGUUZLM0tFQ21xYk5hWFhBdEc3OFF4dw?oc=5\" target=\"_blank\">World New",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acmp0dTBlanFGblNXOVBwT0lHLVJSTmVBSUZnVFM2VWh2NXNzbk9lVzVWSjJJVzRadUNMcl9FdjdGUUZLM0tFQ21xYk5hWFhBdEc3OFF4dw?oc=5",
-      "published_at": "Sat, 05 Dec 2026 21:00:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert - UN News"
-    },
-    {
-      "id": 505,
-      "category": "Mechanical",
-      "title": "The Ups and Downs of Robot Sounds",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/pink-robotic-arm-reaching-toward-pixelated-speech-bubble-on-purple-background.jpg?id=68563172&amp;width=2000&amp;height=1500&amp;coordinates=361%2C0%2",
-      "url": "https://spectrum.ieee.org/robot-sounds",
-      "published_at": "Sat, 05 Dec 2026 14:00:01 +0000",
-      "importance": 3,
-      "source_name": "IEEE Robotics",
-      "translated_title": "The Ups and Downs of Robot Sounds"
-    },
-    {
-      "id": 657,
-      "category": "Global",
-      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan - UN News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TMlRZcnZrSzFtUFNXZnpkRG5sQ1JnYTFIQ2dmWWZ3QTBlN1lpdldDLThQd0Q2cWRxbWtGY3IzV2E1bDd4M0d2d0hrOGFVS0ZQbV85TzNXbw?oc=5\" target=\"_blank\">World New",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TMlRZcnZrSzFtUFNXZnpkRG5sQ1JnYTFIQ2dmWWZ3QTBlN1lpdldDLThQd0Q2cWRxbWtGY3IzV2E1bDd4M0d2d0hrOGFVS0ZQbV85TzNXbw?oc=5",
-      "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan - UN News"
-    },
-    {
-      "id": 687,
-      "category": "Global",
-      "title": "SURF program draws undergraduate researchers from around the world - Purdue University",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFlJQm9kSkNYc3ExZ3duZ0xmV2tQcWtYdTQ4cnJnVnR0U1lyNE96UFNRQmVfQnNZRmo4MjZfU2JjbDVkZTEtbnI2YVh0TXU4QnhMM3o5RzZXdHpyM3YwdVZwTlduZEd3UkpUQ3lQLU",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFlJQm9kSkNYc3ExZ3duZ0xmV2tQcWtYdTQ4cnJnVnR0U1lyNE96UFNRQmVfQnNZRmo4MjZfU2JjbDVkZTEtbnI2YVh0TXU4QnhMM3o5RzZXdHpyM3YwdVZwTlduZEd3UkpUQ3lQLUZVMG9hMzRZSi1TMFdyR1dPLVN3V2t5RElQYjBVclV2MjVNYkpxY05LaUt0c2lETVR1RmVRXzgyX3NTQQ?oc=5",
-      "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "SURF program draws undergraduate researchers from around the world - Purdue University"
-    },
-    {
-      "id": 527,
-      "category": "Mechanical",
-      "title": "A Day in the Life of a Roboticist: Charlie Kemp",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/man-standing-beside-a-tall-wheeled-robot-smiling-and-waving-at-the-camera.jpg?id=67880303&amp;width=2000&amp;height=1500&amp;coordinates=0%2C0%2C0%2C0",
-      "url": "https://robotsguide.com/learn/a-day-in-the-life-of-a-roboticist-charlie-kemp",
-      "published_at": "Mon, 28 Sep 2026 21:48:56 +0000",
-      "importance": 3,
-      "source_name": "IEEE Robotics",
-      "translated_title": "A Day in the Life of a Roboticist: Charlie Kemp"
-    },
-    {
-      "id": 519,
-      "category": "Mechanical",
-      "title": "The Robot I Didn’t Expect to Build",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/author-jonathan-hurst-a-tall-slim-white-man-wearing-a-black-long-sleeve-shirt-and-dark-jeans-stands-next-to-his-digit-5-humano.jpg?id=68441166&amp;wid",
-      "url": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
-      "published_at": "Mon, 19 Oct 2026 13:00:03 +0000",
-      "importance": 3,
-      "source_name": "IEEE Robotics",
-      "translated_title": "The Robot I Didn’t Expect to Build"
-    },
-    {
-      "id": 509,
-      "category": "Mechanical",
-      "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/remedy-robotics-n1-prototype-console-lower-left-sits-ready-to-guide-a-catheter-through-blood-vessels-using-a-ct-scan-overlai.jpg?id=68671534&amp;width",
-      "url": "https://spectrum.ieee.org/telesurgery-stroke",
-      "published_at": "Mon, 16 Nov 2026 14:00:02 +0000",
-      "importance": 5,
-      "source_name": "IEEE Robotics",
-      "translated_title": "Can Robots Bring Stroke Surgery to Remote Hospitals?"
-    },
-    {
-      "id": 510,
-      "category": "Mechanical",
-      "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-massive-swirling-storm-over-a-modern-city-walkway.jpg?id=68562173&amp;width=2000&amp;height=1500&amp;coordinates=200%2",
-      "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
-      "published_at": "Mon, 16 Nov 2026 10:00:01 +0000",
-      "importance": 5,
-      "source_name": "IEEE Robotics",
-      "translated_title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?"
-    },
-    {
-      "id": 513,
-      "category": "Mechanical",
-      "title": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/3d-rendering-of-a-scara-robotic-arm-carefully-dropping-a-syringe-into-a-sharps-box.jpg?id=68618830&amp;width=2000&amp;height=1500&amp;coordinates=0%2C",
-      "url": "https://spectrum.ieee.org/agentic-robotics",
-      "published_at": "Mon, 09 Nov 2026 14:00:02 +0000",
-      "importance": 5,
-      "source_name": "IEEE Robotics",
-      "translated_title": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?"
-    },
-    {
-      "id": 624,
-      "category": "Global",
-      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan | UN News - UN News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rTnlweDJNRU1SNk9CMHV5OVVacmo5d0FLVF9PWlRUWnBGNkF0RnY1bnR2QUxIS3B2eng2eWxDZHQxZV9jZWJLalh5TXlaalRILWN3YllWQQ?oc=5\" target=\"_blank\">World New",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rTnlweDJNRU1SNk9CMHV5OVVacmo5d0FLVF9PWlRUWnBGNkF0RnY1bnR2QUxIS3B2eng2eWxDZHQxZV9jZWJLalh5TXlaalRILWN3YllWQQ?oc=5",
-      "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan | UN News - UN News"
-    },
-    {
-      "id": 658,
-      "category": "Global",
-      "title": "Graduate class introduces little-known Dutch artworks to the world - MIT News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOZHFJNThtdzdOWGwzdHB2NGh1N2RfdUozMDVDTG14VGVvZTRoVWlsM2o2OEdEMl9fODg0Ml9aaEdRbTZfcWdGQTZveU5kS0EyQWZpUFZRZHhXNTE0Q08wbjNlTjBBR0kxRFNJSjhlVz",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHFJNThtdzdOWGwzdHB2NGh1N2RfdUozMDVDTG14VGVvZTRoVWlsM2o2OEdEMl9fODg0Ml9aaEdRbTZfcWdGQTZveU5kS0EyQWZpUFZRZHhXNTE0Q08wbjNlTjBBR0kxRFNJSjhlVzV6dU1DUjlLWENBT1RfR0dnNFdkLTYyUG9yMVVNVF9tOXBlNU5HZ1BSTHBMMGpkQQ?oc=5",
-      "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Graduate class introduces little-known Dutch artworks to the world - MIT News"
-    },
-    {
-      "id": 688,
-      "category": "Global",
-      "title": "What does it mean to be a scientist in a world with AI? - MIT News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGExbUpvLWRJbmFxYzhLd2RLa0trZUNjU1FoRjZkMGhJLXB1MnQyNlRFY3dqdDAzMC1lSXNkRVVoTzJTTUdSbVo3WnlGRDdnMGVyWGhaSl9ta2ZfUGs3c3dRcFV3Wlh4NjJHRVBsT1",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGExbUpvLWRJbmFxYzhLd2RLa0trZUNjU1FoRjZkMGhJLXB1MnQyNlRFY3dqdDAzMC1lSXNkRVVoTzJTTUdSbVo3WnlGRDdnMGVyWGhaSl9ta2ZfUGs3c3dRcFV3Wlh4NjJHRVBsT1FaWDZIWGZpdEVwdkZQbDRlZjFpVjNTMFc1eF9MTjBR?oc=5",
-      "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "What does it mean to be a scientist in a world with AI? - MIT News"
-    },
-    {
-      "id": 689,
-      "category": "Global",
-      "title": "Trump threatens removal of US troops from around the world if government shuts down - ABC News - Breaking News, Latest News and Videos",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cl",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cldySzBZNjNJNzRwdnJyX05ibWo5bVFUUTNnQkx6aTRaaElDUlBHd1hRNk9xcElKUDh3eXU1ZTVLTdIBrAFBVV95cUxPcjJLaXRwUGlBVTI3RHE2a0swZmtwMU5FTldIX1BxbEdjUTJ3cUsxcmo2MXRwSlRRMU9kMFpXX1NfSUlYU0l6MVltQS1iTkctcnd4TUNsMmtWajh5dFpTOEx6YWFQNHlrbE5iRmJqNnpTRUljNE1NUHkzQlZrQ1I1d0ZXY1F3UVJWQUltVmZCX2RJdnRtRnpBRXdCd1JvdDFQUzdFVTBfYmllZGdr?oc=5",
-      "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Trump threatens removal of US troops from around the world if government shuts down - ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-      "id": 516,
-      "category": "Mechanical",
-      "title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/colorful-boston-dynamics-robot-dog-plays-with-a-tire-on-an-outdoor-basketball-court-while-someone-with-a-hockey-stick-interferes.webp?id=68558917&amp;",
-      "url": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
-      "published_at": "Fri, 30 Oct 2026 16:30:03 +0000",
-      "importance": 3,
-      "source_name": "IEEE Robotics",
-      "translated_title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation"
-    },
-    {
-      "id": 667,
-      "category": "Global",
-      "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry | UN News - UN News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPUWFidmtINHBacUlYZVduaGhzM3hETU8zbVNBY1ZwU1JaQXB2OV9YU1lxVktSSUlIdHJlcUxBblBLTTZqQUtPdHUya3Q0aUFIejQzQWMyMA?oc=5\" target=\"_blank\">World New",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPUWFidmtINHBacUlYZVduaGhzM3hETU8zbVNBY1ZwU1JaQXB2OV9YU1lxVktSSUlIdHJlcUxBblBLTTZqQUtPdHUya3Q0aUFIejQzQWMyMA?oc=5",
-      "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry | UN News - UN News"
-    },
-    {
-      "id": 528,
-      "category": "Mechanical",
-      "title": "Video Friday: Life’s Better With a Little Robot Goose",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/mobile-assistive-robot-with-articulated-arm-beside-coffee-table-in-cozy-living-room.png?id=67853191&amp;width=2000&amp;height=1500&amp;coordinates=240",
-      "url": "https://spectrum.ieee.org/video-friday-goose-household-robots",
-      "published_at": "Fri, 25 Sep 2026 16:00:04 +0000",
-      "importance": 5,
-      "source_name": "IEEE Robotics",
-      "translated_title": "Video Friday: Life’s Better With a Little Robot Goose"
-    },
-    {
-      "id": 518,
-      "category": "Mechanical",
-      "title": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/red-quadruped-robot-facing-a-large-rubik-s-cube-on-an-outdoor-tiled-surface.png?id=68512950&amp;width=2000&amp;height=1500&amp;coordinates=240%2C0%2C2",
-      "url": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
-      "published_at": "Fri, 23 Oct 2026 15:30:02 +0000",
-      "importance": 5,
-      "source_name": "IEEE Robotics",
-      "translated_title": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself"
-    },
-    {
-      "id": 508,
-      "category": "Mechanical",
-      "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
-      "summary": "<img src=\"https://spectrum.ieee.org/media-library/small-quadrotor-drone-with-glowing-leds-squeezes-itself-to-slip-through-a-rectangular-hole-in-a-wooden-wall.gif?id=68705683&amp;width=2000&amp;height=",
-      "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
-      "published_at": "Fri, 20 Nov 2026 17:30:03 +0000",
-      "importance": 3,
-      "source_name": "IEEE Robotics",
-      "translated_title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces"
-    },
-    {
-      "id": 483,
-      "category": "AI/IT",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "published_at": "Fri, 18 Dec 2026 23:43:27 +0000",
-      "importance": 3,
-      "source_name": "TechCrunch",
-      "translated_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
-    },
-    {
-      "id": 709,
-      "category": "News",
-      "title": "駐屯地の「指導」で７年間後輩隊員に殴打や足蹴り、２等陸曹を処分…当初は暴行を否定 - 読売新聞",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbGptMXJsbDltc01INU9jb0sybTg4SE5hWmVGbUQ0eUlCMl9FUFNHQV9EYU1nUGxOcE5tREVzRWZTZGhXUlhpNkwtdE1LMFdHZjlacmVaZ1BQVnMxU1Z2NnhUVzRzSEstMm",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbGptMXJsbDltc01INU9jb0sybTg4SE5hWmVGbUQ0eUlCMl9FUFNHQV9EYU1nUGxOcE5tREVzRWZTZGhXUlhpNkwtdE1LMFdHZjlacmVaZ1BQVnMxU1Z2NnhUVzRzSEstMmc2N3BSa1Z2dw?oc=5",
-      "published_at": "Fri, 18 Dec 2026 23:39:00 GMT",
-      "importance": 3,
-      "source_name": "Google News JP",
-      "translated_title": "駐屯地の「指導」で７年間後輩隊員に殴打や足蹴り、２等陸曹を処分…当初は暴行を否定 - 読売新聞"
-    },
-    {
-      "id": 616,
-      "category": "Global",
-      "title": "Makerspace moment - Northeastern Global News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBaQksyTWZ0MUJPQVdROXhXME1yUUVSblQ3U2FKMVFfRGF0TDNFS1dEbDNCSVhHTGh5N01EYUpBZkxCVWkxeEZ0cDR2NmxpR2xCV1NVRk5oLTJfM0g1RTFoRFpBbHUzeFdiXzVZ?oc=5\"",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaQksyTWZ0MUJPQVdROXhXME1yUUVSblQ3U2FKMVFfRGF0TDNFS1dEbDNCSVhHTGh5N01EYUpBZkxCVWkxeEZ0cDR2NmxpR2xCV1NVRk5oLTJfM0g1RTFoRFpBbHUzeFdiXzVZ?oc=5",
-      "published_at": "Fri, 18 Dec 2026 23:19:48 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Makerspace moment - Northeastern Global News"
-    },
-    {
-      "id": 723,
-      "category": "News",
-      "title": "「我が家」杉山裕之さん不起訴 事務所は契約解除を発表（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0wSEc5UW5MQnd1NnJJOHhCQ1Niblg2NnoyZXNSLWVCYWFpNUVhSGRobWMyN1VnR3NoVDRVNEJidS1PSjJ1cHAzZXY3cHpOOE1HZFBsNEVFN2VVanE0UDdGRlZSbmhEZ0RXZk",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wSEc5UW5MQnd1NnJJOHhCQ1Niblg2NnoyZXNSLWVCYWFpNUVhSGRobWMyN1VnR3NoVDRVNEJidS1PSjJ1cHAzZXY3cHpOOE1HZFBsNEVFN2VVanE0UDdGRlZSbmhEZ0RXZk10Q04wX0ZsdW81Y1dlMGlhdlFrTDA?oc=5",
-      "published_at": "Fri, 18 Dec 2026 23:17:19 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "「我が家」杉山裕之さん不起訴 事務所は契約解除を発表（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース"
-    },
-    {
-      "id": 718,
-      "category": "News",
-      "title": "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も - Reuters",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWFmRkE5bU05YzhzRWxhZzhBWHFZRXZyMnZ4a0FIa1F6bmxoUF9MVTNrTmphcHhfamI4WDhSOEE1RWVIYVpIaFExcnczZldWajVOVjh0S3NGa1lobHV1U0E5c1JLZU9XMG",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWFmRkE5bU05YzhzRWxhZzhBWHFZRXZyMnZ4a0FIa1F6bmxoUF9MVTNrTmphcHhfamI4WDhSOEE1RWVIYVpIaFExcnczZldWajVOVjh0S3NGa1lobHV1U0E5c1JLZU9XMGhKVF9yUXZGZEExZTZyallpU1NzWkpLc3lTbHdYdw?oc=5",
-      "published_at": "Fri, 18 Dec 2026 23:11:28 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も - Reuters"
-    },
-    {
-      "id": 631,
-      "category": "Global",
-      "title": "Luigi Mangione sentenced to 35 years in prison - news8000.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTzlxUVIxazlVdlBwM3l0QTNUNDdNb2hiRm9YWmlNalEtWXN6eEMxeUJ0VXhfLUdnUzFnMWNVVFhvRGVOcVlJMkctZVhpNC15aWNSVG1MZzZqb1pkcU83Q21BRjBRbWg4QkJCOFluaz",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTzlxUVIxazlVdlBwM3l0QTNUNDdNb2hiRm9YWmlNalEtWXN6eEMxeUJ0VXhfLUdnUzFnMWNVVFhvRGVOcVlJMkctZVhpNC15aWNSVG1MZzZqb1pkcU83Q21BRjBRbWg4QkJCOFluazNpd0xfaW16Um5mQXNVTVBDNVJoQVpacU9KVG4tQTVWc2FNZ0M4b0ZsTkdlV09hekJCTGNERm1TU2l2emJJMEdIWGtKYzRpcGg5QlRXcXFZOEMxOGlPanpyMU1QdzhCdllpQmZYNUx3S0I?oc=5",
-      "published_at": "Fri, 18 Dec 2026 23:09:48 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "Luigi Mangione sentenced to 35 years in prison - news8000.com"
-    },
-    {
-      "id": 613,
-      "category": "Global",
-      "title": "US data centre developer to evaluate Xe-100 deployment - World Nuclear News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWZid241RlBfX3RWSDJaY1hmeHR2VmgxT3VZM01MbmxrMUZDQWxuTFRxU3FENU0zekdxbGNmbG5CYVlabmg5cm9qblgzdUZjbmxhcndnRE9lQjdwVkdtWEE2aGtudkExSzNjS0xPYW",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWZid241RlBfX3RWSDJaY1hmeHR2VmgxT3VZM01MbmxrMUZDQWxuTFRxU3FENU0zekdxbGNmbG5CYVlabmg5cm9qblgzdUZjbmxhcndnRE9lQjdwVkdtWEE2aGtudkExSzNjS0xPYWFIbENSXzZLNVdYWmljT21TWkJFcklINm85UXNnRzBRYzR0dDBSRXJ5NlhR?oc=5",
-      "published_at": "Fri, 18 Dec 2026 23:08:08 GMT",
-      "importance": 1,
-      "source_name": "Google News World",
-      "translated_title": "US data centre developer to evaluate Xe-100 deployment - World Nuclear News"
-    },
-    {
-      "id": 627,
-      "category": "Global",
-      "title": "Taipower applies to restart second nuclear power plant - World Nuclear News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQbi1CN3k4WHRLR0gxU0szMGRJaUhTUzJaREVDMGU2alE1RmhJQjlocVBCQmpCZTV4YXdSZ2tVd251SnNuS2IyTEpiMThsTkRVM0NKbG9vczZ1R2N0ZWdTRnhjWmxlYmtKVWdFa2hFdk",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbi1CN3k4WHRLR0gxU0szMGRJaUhTUzJaREVDMGU2alE1RmhJQjlocVBCQmpCZTV4YXdSZ2tVd251SnNuS2IyTEpiMThsTkRVM0NKbG9vczZ1R2N0ZWdTRnhjWmxlYmtKVWdFa2hFdkRmdHEwdzhGU0F5a3ZjY2xiWHRGN0VLLTE4TnZXOEdIQTVDVi1qQ0d5ZzVn?oc=5",
-      "published_at": "Fri, 18 Dec 2026 23:08:06 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Taipower applies to restart second nuclear power plant - World Nuclear News"
-    },
-    {
-      "id": 639,
-      "category": "Global",
-      "title": "Joshua Wong: The letters from a jailed young Hong Kong activist to his friends - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE03cU9XY1RHeG81TEd1SlF4Qk9USHlwOEdXSzM4YmZvZ0ZFTEtnZ2VHQTBZUVgtaXd5QzRMT1pDV19mTzdzTkQ1cXEzSzNFT2ZKN3VvNURQNGh1dkE?oc=5\" target=\"_blank\">Josh",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03cU9XY1RHeG81TEd1SlF4Qk9USHlwOEdXSzM4YmZvZ0ZFTEtnZ2VHQTBZUVgtaXd5QzRMT1pDV19mTzdzTkQ1cXEzSzNFT2ZKN3VvNURQNGh1dkE?oc=5",
-      "published_at": "Fri, 18 Dec 2026 23:01:59 GMT",
-      "importance": 3,
-      "source_name": "Google News World",
-      "translated_title": "Joshua Wong: The letters from a jailed young Hong Kong activist to his friends - BBC"
-    },
-    {
-      "id": 586,
-      "category": "Product",
-      "title": "品川区、ごみ収集状況をリアタイで見える化。「あ、間に合わなかった…」にさよなら",
-      "summary": "品川区は2027年1月11日から、ごみ収集車の現在地や収集状況をスマホやPCでリアルタイム確認できるサービスを開始、東京23区で初の取り組みです。",
-      "url": "https://www.gizmodo.jp/article/2612-shinagawa-garbage-collection-realtime/",
-      "published_at": "Fri, 18 Dec 2026 23:00:00 GMT",
-      "importance": 1,
-      "source_name": "Gizmodo JP",
-      "translated_title": "品川区、ごみ収集状況をリアタイで見える化。「あ、間に合わなかった…」にさよなら"
-    },
-    {
-      "id": 725,
-      "category": "News",
-      "title": "テレビ東京 河合郁人出演の「バス旅」放送見送り発表…２６日は過去の「バス旅」や別番組に差し替えへ - Yahoo!ニュース",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FcnpwWGN2VkRYd1BOOVloVHM1VXhLaUR6SlJsbmtFRXl4YTNOM0lOX3lzSkd5d3RVTHJQRjBwbFE4N3AzTDkyQ1N6T1BEb2N2?oc=5\" target=\"_blank\">テレビ東京 河合郁人出",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FcnpwWGN2VkRYd1BOOVloVHM1VXhLaUR6SlJsbmtFRXl4YTNOM0lOX3lzSkd5d3RVTHJQRjBwbFE4N3AzTDkyQ1N6T1BEb2N2?oc=5",
-      "published_at": "Fri, 18 Dec 2026 22:36:39 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "テレビ東京 河合郁人出演の「バス旅」放送見送り発表…２６日は過去の「バス旅」や別番組に差し替えへ - Yahoo!ニュース"
-    },
-    {
-      "id": 484,
-      "category": "AI/IT",
-      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-      "published_at": "Fri, 18 Dec 2026 22:30:13 +0000",
-      "importance": 1,
-      "source_name": "TechCrunch",
-      "translated_title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates"
-    },
-    {
-      "id": 712,
-      "category": "News",
-      "title": "独仏など8カ国外相、商船攻撃の停止要求 ベルリンで共同声明 - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQak9BXzhSS3UwU1V1RVNmcUJNWW0xM2IwaTIwSzlxWi01VXBIQi1LOXVQN0xzbmdfSzRsc00xLVhLUERMQ1BKcERxbkxRT0JHZHBSZWNoUTM0QUZxamlxTGR5SFlqNjduZWdFNmxyTm",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQak9BXzhSS3UwU1V1RVNmcUJNWW0xM2IwaTIwSzlxWi01VXBIQi1LOXVQN0xzbmdfSzRsc00xLVhLUERMQ1BKcERxbkxRT0JHZHBSZWNoUTM0QUZxamlxTGR5SFlqNjduZWdFNmxyTmdLSHRVaUVKMUhTV2s0ZXdIWGNQNnE?oc=5",
-      "published_at": "Fri, 18 Dec 2026 22:24:21 GMT",
-      "importance": 1,
-      "source_name": "Google News JP",
-      "translated_title": "独仏など8カ国外相、商船攻撃の停止要求 ベルリンで共同声明 - Reuters"
-    },
-    {
-      "id": 485,
-      "category": "AI/IT",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "published_at": "Fri, 18 Dec 2026 22:19:44 +0000",
-      "importance": 5,
-      "source_name": "TechCrunch",
-      "translated_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
     }
   ],
   "trends": [
     "news",
-    "world",
     "ニュ",
+    "world",
     "yahoo",
-    "robot",
     "trump",
-    "brief",
-    "drone",
-    "attacks",
+    "nhk",
     "bbc",
+    "guardian",
+    "japan",
+    "robot",
     "russia",
-    "robotics"
+    "brief"
   ]
 }
